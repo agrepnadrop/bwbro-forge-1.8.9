@@ -1,0 +1,28 @@
+Compiled from "ShopManager.java"
+public class com.dimchig.bedwarsbro.stuff.ShopManager$BuyQuee {
+  public int window_id;
+
+  public int slot_id;
+
+  public int click_mode;
+
+  final com.dimchig.bedwarsbro.stuff.ShopManager this$0;
+
+  public com.dimchig.bedwarsbro.stuff.ShopManager$BuyQuee(com.dimchig.bedwarsbro.stuff.ShopManager, int, int, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+       5: aload_0
+       6: invokespecial #21                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: iload_2
+      11: putfield      #23                 // Field window_id:I
+      14: aload_0
+      15: iload_3
+      16: putfield      #25                 // Field slot_id:I
+      19: aload_0
+      20: iload         4
+      22: putfield      #27                 // Field click_mode:I
+      25: return
+}

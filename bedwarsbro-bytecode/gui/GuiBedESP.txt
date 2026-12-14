@@ -1,0 +1,287 @@
+Compiled from "GuiBedESP.java"
+public class com.dimchig.bedwarsbro.gui.GuiBedESP {
+  static net.minecraft.client.Minecraft mc;
+
+  public static boolean STATE;
+
+  public com.dimchig.bedwarsbro.gui.GuiBedESP();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: aload_0
+      11: invokevirtual #29                 // Method updateBooleans:()V
+      14: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: pop
+       2: invokestatic  #37                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBedESPActive:()Z
+       5: putstatic     #39                 // Field STATE:Z
+       8: return
+
+  public void onRenderWorldLastEvent(net.minecraftforge.client.event.RenderWorldLastEvent);
+    Code:
+       0: getstatic     #39                 // Field STATE:Z
+       3: ifne          7
+       6: return
+       7: new           #44                 // class java/util/ArrayList
+      10: dup
+      11: invokespecial #45                 // Method java/util/ArrayList."<init>":()V
+      14: astore_2
+      15: getstatic     #51                 // Field com/dimchig/bedwarsbro/Main.minimap:Lcom/dimchig/bedwarsbro/gui/GuiMinimap;
+      18: pop
+      19: getstatic     #55                 // Field com/dimchig/bedwarsbro/gui/GuiMinimap.bedsFound:Ljava/util/ArrayList;
+      22: ifnull        38
+      25: getstatic     #51                 // Field com/dimchig/bedwarsbro/Main.minimap:Lcom/dimchig/bedwarsbro/gui/GuiMinimap;
+      28: pop
+      29: getstatic     #55                 // Field com/dimchig/bedwarsbro/gui/GuiMinimap.bedsFound:Ljava/util/ArrayList;
+      32: invokevirtual #59                 // Method java/util/ArrayList.size:()I
+      35: ifne          39
+      38: return
+      39: aload_2
+      40: getstatic     #51                 // Field com/dimchig/bedwarsbro/Main.minimap:Lcom/dimchig/bedwarsbro/gui/GuiMinimap;
+      43: pop
+      44: getstatic     #55                 // Field com/dimchig/bedwarsbro/gui/GuiMinimap.bedsFound:Ljava/util/ArrayList;
+      47: invokevirtual #63                 // Method java/util/ArrayList.addAll:(Ljava/util/Collection;)Z
+      50: pop
+      51: aload_1
+      52: getfield      #69                 // Field net/minecraftforge/client/event/RenderWorldLastEvent.partialTicks:F
+      55: fstore_3
+      56: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      59: getfield      #73                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      62: astore        4
+      64: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      67: getfield      #77                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      70: astore        5
+      72: aload         4
+      74: ifnull        82
+      77: aload         5
+      79: ifnonnull     83
+      82: return
+      83: aload         4
+      85: getfield      #85                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      88: aload         4
+      90: getfield      #88                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+      93: aload         4
+      95: getfield      #85                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      98: dsub
+      99: fload_3
+     100: f2d
+     101: dmul
+     102: dadd
+     103: dstore        6
+     105: aload         4
+     107: getfield      #91                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+     110: aload         4
+     112: getfield      #94                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+     115: aload         4
+     117: getfield      #91                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+     120: dsub
+     121: fload_3
+     122: f2d
+     123: dmul
+     124: dadd
+     125: dstore        8
+     127: aload         4
+     129: getfield      #97                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+     132: aload         4
+     134: getfield      #100                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     137: aload         4
+     139: getfield      #97                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+     142: dsub
+     143: fload_3
+     144: f2d
+     145: dmul
+     146: dadd
+     147: dstore        10
+     149: new           #102                // class net/minecraft/util/Vec3
+     152: dup
+     153: dload         6
+     155: dload         8
+     157: dload         10
+     159: invokespecial #105                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     162: astore        12
+     164: invokestatic  #110                // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     167: sipush        8192
+     170: invokestatic  #114                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+     173: aload         12
+     175: getfield      #117                // Field net/minecraft/util/Vec3.field_72450_a:D
+     178: dneg
+     179: aload         12
+     181: getfield      #120                // Field net/minecraft/util/Vec3.field_72448_b:D
+     184: dneg
+     185: aload         12
+     187: getfield      #123                // Field net/minecraft/util/Vec3.field_72449_c:D
+     190: dneg
+     191: invokestatic  #126                // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     194: sipush        2896
+     197: invokestatic  #129                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     200: sipush        3553
+     203: invokestatic  #129                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     206: sipush        2929
+     209: invokestatic  #129                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     212: invokestatic  #134                // Method net/minecraft/client/renderer/GlStateManager.func_179084_k:()V
+     215: fconst_1
+     216: invokestatic  #138                // Method org/lwjgl/opengl/GL11.glLineWidth:(F)V
+     219: aload_2
+     220: ifnull        522
+     223: aload_2
+     224: invokevirtual #59                 // Method java/util/ArrayList.size:()I
+     227: ifle          522
+     230: aload_2
+     231: invokevirtual #142                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     234: astore        13
+     236: aload         13
+     238: invokeinterface #147,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     243: ifeq          522
+     246: aload         13
+     248: invokeinterface #151,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     253: checkcast     #7                  // class com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed
+     256: astore        14
+     258: aload         14
+     260: getfield      #155                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos:Lnet/minecraft/util/BlockPos;
+     263: invokevirtual #160                // Method net/minecraft/util/BlockPos.func_177958_n:()I
+     266: i2d
+     267: dstore        15
+     269: aload         14
+     271: getfield      #155                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos:Lnet/minecraft/util/BlockPos;
+     274: invokevirtual #163                // Method net/minecraft/util/BlockPos.func_177956_o:()I
+     277: i2d
+     278: dstore        17
+     280: aload         14
+     282: getfield      #155                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos:Lnet/minecraft/util/BlockPos;
+     285: invokevirtual #166                // Method net/minecraft/util/BlockPos.func_177952_p:()I
+     288: i2d
+     289: dstore        19
+     291: aload         14
+     293: getfield      #169                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos_feet:Lnet/minecraft/util/BlockPos;
+     296: invokevirtual #160                // Method net/minecraft/util/BlockPos.func_177958_n:()I
+     299: i2d
+     300: dstore        21
+     302: aload         14
+     304: getfield      #169                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos_feet:Lnet/minecraft/util/BlockPos;
+     307: invokevirtual #163                // Method net/minecraft/util/BlockPos.func_177956_o:()I
+     310: i2d
+     311: dstore        23
+     313: aload         14
+     315: getfield      #169                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos_feet:Lnet/minecraft/util/BlockPos;
+     318: invokevirtual #166                // Method net/minecraft/util/BlockPos.func_177952_p:()I
+     321: i2d
+     322: dstore        25
+     324: fconst_1
+     325: fconst_0
+     326: fconst_0
+     327: fconst_1
+     328: invokestatic  #173                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     331: aload         14
+     333: getfield      #176                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.isPlayersBed:Z
+     336: ifeq          346
+     339: fconst_0
+     340: fconst_1
+     341: fconst_0
+     342: fconst_1
+     343: invokestatic  #173                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     346: getstatic     #180                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     349: dload         15
+     351: dload         17
+     353: dload         19
+     355: dload         21
+     357: dconst_1
+     358: dadd
+     359: dload         23
+     361: ldc2_w        #181                // double 0.56d
+     364: dadd
+     365: dload         25
+     367: dconst_1
+     368: dadd
+     369: invokevirtual #188                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.drawBox:(DDDDDD)V
+     372: aload         14
+     374: getfield      #191                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.obsidianPoses:Ljava/util/ArrayList;
+     377: astore        27
+     379: aload         27
+     381: invokevirtual #59                 // Method java/util/ArrayList.size:()I
+     384: ifle          519
+     387: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     390: getfield      #73                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     393: dload         15
+     395: dload         17
+     397: dload         19
+     399: invokevirtual #195                // Method net/minecraft/client/entity/EntityPlayerSP.func_70011_f:(DDD)D
+     402: ldc2_w        #196                // double 10.0d
+     405: dcmpl
+     406: ifle          519
+     409: fconst_0
+     410: fconst_1
+     411: fconst_1
+     412: fconst_1
+     413: invokestatic  #173                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     416: aload         27
+     418: invokevirtual #142                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     421: astore        28
+     423: aload         28
+     425: invokeinterface #147,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     430: ifeq          519
+     433: aload         28
+     435: invokeinterface #151,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     440: checkcast     #157                // class net/minecraft/util/BlockPos
+     443: astore        29
+     445: aload         29
+     447: invokevirtual #160                // Method net/minecraft/util/BlockPos.func_177958_n:()I
+     450: i2d
+     451: dstore        30
+     453: aload         29
+     455: invokevirtual #163                // Method net/minecraft/util/BlockPos.func_177956_o:()I
+     458: i2d
+     459: dstore        32
+     461: aload         29
+     463: invokevirtual #166                // Method net/minecraft/util/BlockPos.func_177952_p:()I
+     466: i2d
+     467: dstore        34
+     469: ldc2_w        #198                // double 0.02d
+     472: dstore        36
+     474: getstatic     #180                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     477: dload         30
+     479: dload         36
+     481: dadd
+     482: dload         32
+     484: dload         36
+     486: dadd
+     487: dload         34
+     489: dload         36
+     491: dadd
+     492: dload         30
+     494: dconst_1
+     495: dadd
+     496: dload         36
+     498: dsub
+     499: dload         32
+     501: dconst_1
+     502: dadd
+     503: dload         36
+     505: dsub
+     506: dload         34
+     508: dconst_1
+     509: dadd
+     510: dload         36
+     512: dsub
+     513: invokevirtual #188                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.drawBox:(DDDDDD)V
+     516: goto          423
+     519: goto          236
+     522: fconst_1
+     523: fconst_1
+     524: fconst_1
+     525: fconst_1
+     526: invokestatic  #173                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     529: invokestatic  #202                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     532: invokestatic  #205                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     535: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #39                 // Field STATE:Z
+       4: return
+}

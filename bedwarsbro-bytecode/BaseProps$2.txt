@@ -1,0 +1,173 @@
+Compiled from "BaseProps.java"
+class com.dimchig.bedwarsbro.BaseProps$2 implements java.lang.Runnable {
+  final com.dimchig.bedwarsbro.BaseProps this$0;
+
+  com.dimchig.bedwarsbro.BaseProps$2(com.dimchig.bedwarsbro.BaseProps);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+       5: aload_0
+       6: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       9: return
+
+  public void run();
+    Code:
+       0: getstatic     #31                 // Field com/dimchig/bedwarsbro/Main.mySerializer:Lcom/dimchig/bedwarsbro/serializer/MySerializer;
+       3: pop
+       4: invokestatic  #36                 // Method com/dimchig/bedwarsbro/serializer/MySerializer.readProps:()Ljava/lang/String;
+       7: astore_1
+       8: aload_1
+       9: ifnonnull     13
+      12: return
+      13: aload_1
+      14: getstatic     #42                 // Field com/dimchig/bedwarsbro/serializer/MySerializer.separator:Ljava/lang/String;
+      17: invokevirtual #46                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      20: astore_2
+      21: aload_2
+      22: arraylength
+      23: bipush        7
+      25: if_icmpge     29
+      28: return
+      29: aload_0
+      30: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+      33: aload_2
+      34: iconst_0
+      35: aaload
+      36: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+      39: invokestatic  #55                 // Method com/dimchig/bedwarsbro/BaseProps.access$002:(Lcom/dimchig/bedwarsbro/BaseProps;Ljava/lang/String;)Ljava/lang/String;
+      42: pop
+      43: aload_0
+      44: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+      47: aload_2
+      48: iconst_1
+      49: aaload
+      50: ldc           #57                 // String xyzqwerty
+      52: ldc           #59                 // String .
+      54: invokevirtual #63                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      57: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+      60: invokestatic  #66                 // Method com/dimchig/bedwarsbro/BaseProps.access$102:(Lcom/dimchig/bedwarsbro/BaseProps;Ljava/lang/String;)Ljava/lang/String;
+      63: pop
+      64: aload_0
+      65: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+      68: aload_2
+      69: iconst_2
+      70: aaload
+      71: ldc           #57                 // String xyzqwerty
+      73: ldc           #59                 // String .
+      75: invokevirtual #63                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      78: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+      81: invokestatic  #69                 // Method com/dimchig/bedwarsbro/BaseProps.access$202:(Lcom/dimchig/bedwarsbro/BaseProps;Ljava/lang/String;)Ljava/lang/String;
+      84: pop
+      85: aload_0
+      86: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+      89: aload_2
+      90: iconst_3
+      91: aaload
+      92: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+      95: invokestatic  #72                 // Method com/dimchig/bedwarsbro/BaseProps.access$302:(Lcom/dimchig/bedwarsbro/BaseProps;Ljava/lang/String;)Ljava/lang/String;
+      98: pop
+      99: aload_0
+     100: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+     103: aload_2
+     104: iconst_4
+     105: aaload
+     106: ldc           #74                 // String x.y.z
+     108: ldc           #76                 // String &
+     110: invokevirtual #63                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     113: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+     116: invokestatic  #79                 // Method com/dimchig/bedwarsbro/BaseProps.access$402:(Lcom/dimchig/bedwarsbro/BaseProps;Ljava/lang/String;)Ljava/lang/String;
+     119: pop
+     120: aload_0
+     121: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+     124: invokestatic  #83                 // Method com/dimchig/bedwarsbro/BaseProps.access$500:(Lcom/dimchig/bedwarsbro/BaseProps;)Ljava/util/ArrayList;
+     127: invokevirtual #88                 // Method java/util/ArrayList.clear:()V
+     130: aload_2
+     131: iconst_5
+     132: aaload
+     133: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+     136: getstatic     #31                 // Field com/dimchig/bedwarsbro/Main.mySerializer:Lcom/dimchig/bedwarsbro/serializer/MySerializer;
+     139: pop
+     140: getstatic     #91                 // Field com/dimchig/bedwarsbro/serializer/MySerializer.separator_secondary:Ljava/lang/String;
+     143: invokevirtual #46                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     146: astore_3
+     147: aload_3
+     148: astore        4
+     150: aload         4
+     152: arraylength
+     153: istore        5
+     155: iconst_0
+     156: istore        6
+     158: iload         6
+     160: iload         5
+     162: if_icmpge     206
+     165: aload         4
+     167: iload         6
+     169: aaload
+     170: astore        7
+     172: aload         7
+     174: invokevirtual #95                 // Method java/lang/String.length:()I
+     177: iconst_1
+     178: if_icmpgt     184
+     181: goto          200
+     184: aload_0
+     185: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+     188: invokestatic  #83                 // Method com/dimchig/bedwarsbro/BaseProps.access$500:(Lcom/dimchig/bedwarsbro/BaseProps;)Ljava/util/ArrayList;
+     191: aload         7
+     193: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+     196: invokevirtual #99                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     199: pop
+     200: iinc          6, 1
+     203: goto          158
+     206: aload_0
+     207: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+     210: invokestatic  #102                // Method com/dimchig/bedwarsbro/BaseProps.access$600:(Lcom/dimchig/bedwarsbro/BaseProps;)Ljava/util/ArrayList;
+     213: invokevirtual #88                 // Method java/util/ArrayList.clear:()V
+     216: aload_2
+     217: bipush        6
+     219: aaload
+     220: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+     223: getstatic     #31                 // Field com/dimchig/bedwarsbro/Main.mySerializer:Lcom/dimchig/bedwarsbro/serializer/MySerializer;
+     226: pop
+     227: getstatic     #91                 // Field com/dimchig/bedwarsbro/serializer/MySerializer.separator_secondary:Ljava/lang/String;
+     230: invokevirtual #46                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     233: astore        4
+     235: aload         4
+     237: astore        5
+     239: aload         5
+     241: arraylength
+     242: istore        6
+     244: iconst_0
+     245: istore        7
+     247: iload         7
+     249: iload         6
+     251: if_icmpge     295
+     254: aload         5
+     256: iload         7
+     258: aaload
+     259: astore        8
+     261: aload         8
+     263: invokevirtual #95                 // Method java/lang/String.length:()I
+     266: iconst_1
+     267: if_icmpgt     273
+     270: goto          289
+     273: aload_0
+     274: getfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+     277: invokestatic  #102                // Method com/dimchig/bedwarsbro/BaseProps.access$600:(Lcom/dimchig/bedwarsbro/BaseProps;)Ljava/util/ArrayList;
+     280: aload         8
+     282: invokevirtual #51                 // Method java/lang/String.trim:()Ljava/lang/String;
+     285: invokevirtual #99                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     288: pop
+     289: iinc          7, 1
+     292: goto          247
+     295: invokestatic  #105                // Method com/dimchig/bedwarsbro/Main.updateAllBooleans:()V
+     298: goto          303
+     301: astore_1
+     302: return
+     303: return
+    Exception table:
+       from    to  target type
+           0    12   301   Class java/lang/Exception
+          13    28   301   Class java/lang/Exception
+          29   298   301   Class java/lang/Exception
+}

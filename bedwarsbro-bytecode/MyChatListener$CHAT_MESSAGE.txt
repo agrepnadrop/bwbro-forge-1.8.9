@@ -1,0 +1,958 @@
+Compiled from "MyChatListener.java"
+final class com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE extends java.lang.Enum<com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE> {
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE NONE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LEFT_GAME;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_STARTED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_BEDWARS_GAME_STARTED_TIPS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_JOINED_MIDGAME;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_JOINED_PREGAME;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LEFT_PREGAME;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_SUICIDE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_SUICIDE_VOID;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_KILLED_BY_VOID;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_KILLED_BY_PLAYER;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TEAM_DESTROYED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TEAM_BED_BROKEN;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TEAM_COLOR_CHOSEN;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TEAM_ALREADY_CHOSEN;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TEAM_IS_FULL;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_SHOP_ITEM_BOUGHT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_SHOP_NOT_ENOUGH_RESOURCES;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_UPGRADE_BOUGHT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GENERATOR_DIAMOND_LEVELED_UP;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GENERATOR_EMERALD_LEVELED_UP;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TRAP_ACTIVATED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_SERVER_RESTART;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_TELEPORTATION_TO_HUB;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_CONNECTING_TO_LOBBY;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_HUB_CHAT_PLAYER_MESSAGE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_YOU_WERE_KICKED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_ADS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_STARTS_IN_SECONDS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_CHAT_LOCAL;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_CHAT_GLOBAL;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_CHAT_SPECTATOR;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_CHAT_PREGAME;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_PREGAME_FASTSTART_REJECT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_DONATER_GREETING;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_PLAYER_BANNED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_PREGAME_NOT_ENOUGH_PLAYERS_TO_START;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_BEDWARS_END_TEAM_WON;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_BEDWARS_END_TOP_KILLER;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_BEDWARS_END_TOP_KILLER_UNKNOWN;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_INVITE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_INVITE_REJECTED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_WARP;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_PLAYER_OFFLINE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_DISBANDED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_ALREADY_IN_PARTY;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_OFFLINE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_YOU_ARE_NOT_IN_PARTY;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_PLAYER_KICKED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_PLAYER_LEFT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_CHAT_ENTER_MESSAGE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_CHAT_MESSAGE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_NO_PERMISSION;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_DISBAND_REQUEST;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_NOT_ENOUGH_SPACE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_REQUEST_ALREADY_SENT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_YOU_WERE_WARPED;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_OWNER_LEFT;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_REQUEST;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_YOU_ACCEPTED_REQUEST;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_NEW_LEADER;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_COMMANDS_DONT_WORK_IN_LOBBY;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_INFO;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_PARTY_JOIN_REQUEST;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_STATS_PLAYER;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_LOBBY_STATS_CATEGORY;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_PARTY_ON_CREATE;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_CANT_USE_COMMANDS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_WAIT_SECONDS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_YOU_CANT_USE_COLORS;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_YOU_CANT_USE_COLOR;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_GAME_ANTI_CHEAT_KICK;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_HUB_ANTIFLOOD;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAT_YOU_ARE_TELEPORTED_TO_LOBBY_DUE_TO_FULL_ARENA;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE CHAY_YOU_ALREADY_ON_SERVER;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE LOGIN_WITH_PASSWORD;
+
+  public static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE LOGIN_WITH_PASSWORD_CHEATMINE;
+
+  private static final com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE[] values();
+    Code:
+       0: getstatic     #93                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+       3: invokevirtual #98                 // Method "[Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;".clone:()Ljava/lang/Object;
+       6: checkcast     #94                 // class "[Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+       2: aload_0
+       3: invokestatic  #103                // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+       9: areturn
+
+  private com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #109                // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+       3: dup
+       4: ldc           #113                // String NONE
+       6: iconst_0
+       7: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #116                // Field NONE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      13: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      16: dup
+      17: ldc           #117                // String CHAT_LEFT_GAME
+      19: iconst_1
+      20: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #119                // Field CHAT_LEFT_GAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      26: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      29: dup
+      30: ldc           #120                // String CHAT_GAME_STARTED
+      32: iconst_2
+      33: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #122                // Field CHAT_GAME_STARTED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      39: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      42: dup
+      43: ldc           #123                // String CHAT_BEDWARS_GAME_STARTED_TIPS
+      45: iconst_3
+      46: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #125                // Field CHAT_BEDWARS_GAME_STARTED_TIPS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      52: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      55: dup
+      56: ldc           #126                // String CHAT_JOINED_MIDGAME
+      58: iconst_4
+      59: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #128                // Field CHAT_JOINED_MIDGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      65: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      68: dup
+      69: ldc           #129                // String CHAT_JOINED_PREGAME
+      71: iconst_5
+      72: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #131                // Field CHAT_JOINED_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      78: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      81: dup
+      82: ldc           #132                // String CHAT_LEFT_PREGAME
+      84: bipush        6
+      86: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #134                // Field CHAT_LEFT_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+      92: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+      95: dup
+      96: ldc           #135                // String CHAT_SUICIDE
+      98: bipush        7
+     100: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #137                // Field CHAT_SUICIDE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     106: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     109: dup
+     110: ldc           #138                // String CHAT_SUICIDE_VOID
+     112: bipush        8
+     114: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #140                // Field CHAT_SUICIDE_VOID:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     120: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     123: dup
+     124: ldc           #141                // String CHAT_KILLED_BY_VOID
+     126: bipush        9
+     128: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     131: putstatic     #143                // Field CHAT_KILLED_BY_VOID:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     134: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     137: dup
+     138: ldc           #144                // String CHAT_KILLED_BY_PLAYER
+     140: bipush        10
+     142: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     145: putstatic     #146                // Field CHAT_KILLED_BY_PLAYER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     148: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     151: dup
+     152: ldc           #147                // String CHAT_TEAM_DESTROYED
+     154: bipush        11
+     156: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     159: putstatic     #149                // Field CHAT_TEAM_DESTROYED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     162: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     165: dup
+     166: ldc           #150                // String CHAT_TEAM_BED_BROKEN
+     168: bipush        12
+     170: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     173: putstatic     #152                // Field CHAT_TEAM_BED_BROKEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     176: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     179: dup
+     180: ldc           #153                // String CHAT_TEAM_COLOR_CHOSEN
+     182: bipush        13
+     184: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     187: putstatic     #155                // Field CHAT_TEAM_COLOR_CHOSEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     190: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     193: dup
+     194: ldc           #156                // String CHAT_TEAM_ALREADY_CHOSEN
+     196: bipush        14
+     198: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     201: putstatic     #158                // Field CHAT_TEAM_ALREADY_CHOSEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     204: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     207: dup
+     208: ldc           #159                // String CHAT_TEAM_IS_FULL
+     210: bipush        15
+     212: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     215: putstatic     #161                // Field CHAT_TEAM_IS_FULL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     218: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     221: dup
+     222: ldc           #162                // String CHAT_SHOP_ITEM_BOUGHT
+     224: bipush        16
+     226: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     229: putstatic     #164                // Field CHAT_SHOP_ITEM_BOUGHT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     232: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     235: dup
+     236: ldc           #165                // String CHAT_SHOP_NOT_ENOUGH_RESOURCES
+     238: bipush        17
+     240: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     243: putstatic     #167                // Field CHAT_SHOP_NOT_ENOUGH_RESOURCES:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     246: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     249: dup
+     250: ldc           #168                // String CHAT_UPGRADE_BOUGHT
+     252: bipush        18
+     254: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     257: putstatic     #170                // Field CHAT_UPGRADE_BOUGHT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     260: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     263: dup
+     264: ldc           #171                // String CHAT_GENERATOR_DIAMOND_LEVELED_UP
+     266: bipush        19
+     268: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     271: putstatic     #173                // Field CHAT_GENERATOR_DIAMOND_LEVELED_UP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     274: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     277: dup
+     278: ldc           #174                // String CHAT_GENERATOR_EMERALD_LEVELED_UP
+     280: bipush        20
+     282: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     285: putstatic     #176                // Field CHAT_GENERATOR_EMERALD_LEVELED_UP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     288: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     291: dup
+     292: ldc           #177                // String CHAT_TRAP_ACTIVATED
+     294: bipush        21
+     296: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     299: putstatic     #179                // Field CHAT_TRAP_ACTIVATED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     302: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     305: dup
+     306: ldc           #180                // String CHAT_SERVER_RESTART
+     308: bipush        22
+     310: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     313: putstatic     #182                // Field CHAT_SERVER_RESTART:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     316: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     319: dup
+     320: ldc           #183                // String CHAT_TELEPORTATION_TO_HUB
+     322: bipush        23
+     324: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     327: putstatic     #185                // Field CHAT_TELEPORTATION_TO_HUB:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     330: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     333: dup
+     334: ldc           #186                // String CHAT_CONNECTING_TO_LOBBY
+     336: bipush        24
+     338: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     341: putstatic     #188                // Field CHAT_CONNECTING_TO_LOBBY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     344: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     347: dup
+     348: ldc           #189                // String CHAT_HUB_CHAT_PLAYER_MESSAGE
+     350: bipush        25
+     352: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     355: putstatic     #191                // Field CHAT_HUB_CHAT_PLAYER_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     358: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     361: dup
+     362: ldc           #192                // String CHAT_YOU_WERE_KICKED
+     364: bipush        26
+     366: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     369: putstatic     #194                // Field CHAT_YOU_WERE_KICKED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     372: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     375: dup
+     376: ldc           #195                // String CHAT_ADS
+     378: bipush        27
+     380: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     383: putstatic     #197                // Field CHAT_ADS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     386: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     389: dup
+     390: ldc           #198                // String CHAT_GAME_STARTS_IN_SECONDS
+     392: bipush        28
+     394: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     397: putstatic     #200                // Field CHAT_GAME_STARTS_IN_SECONDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     400: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     403: dup
+     404: ldc           #201                // String CHAT_GAME_CHAT_LOCAL
+     406: bipush        29
+     408: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     411: putstatic     #203                // Field CHAT_GAME_CHAT_LOCAL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     414: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     417: dup
+     418: ldc           #204                // String CHAT_GAME_CHAT_GLOBAL
+     420: bipush        30
+     422: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     425: putstatic     #206                // Field CHAT_GAME_CHAT_GLOBAL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     428: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     431: dup
+     432: ldc           #207                // String CHAT_GAME_CHAT_SPECTATOR
+     434: bipush        31
+     436: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     439: putstatic     #209                // Field CHAT_GAME_CHAT_SPECTATOR:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     442: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     445: dup
+     446: ldc           #210                // String CHAT_GAME_CHAT_PREGAME
+     448: bipush        32
+     450: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     453: putstatic     #212                // Field CHAT_GAME_CHAT_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     456: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     459: dup
+     460: ldc           #213                // String CHAT_PREGAME_FASTSTART_REJECT
+     462: bipush        33
+     464: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     467: putstatic     #215                // Field CHAT_PREGAME_FASTSTART_REJECT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     470: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     473: dup
+     474: ldc           #216                // String CHAT_LOBBY_DONATER_GREETING
+     476: bipush        34
+     478: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     481: putstatic     #218                // Field CHAT_LOBBY_DONATER_GREETING:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     484: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     487: dup
+     488: ldc           #219                // String CHAT_PLAYER_BANNED
+     490: bipush        35
+     492: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     495: putstatic     #221                // Field CHAT_PLAYER_BANNED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     498: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     501: dup
+     502: ldc           #222                // String CHAT_PREGAME_NOT_ENOUGH_PLAYERS_TO_START
+     504: bipush        36
+     506: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     509: putstatic     #224                // Field CHAT_PREGAME_NOT_ENOUGH_PLAYERS_TO_START:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     512: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     515: dup
+     516: ldc           #225                // String CHAT_BEDWARS_END_TEAM_WON
+     518: bipush        37
+     520: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     523: putstatic     #227                // Field CHAT_BEDWARS_END_TEAM_WON:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     526: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     529: dup
+     530: ldc           #228                // String CHAT_BEDWARS_END_TOP_KILLER
+     532: bipush        38
+     534: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     537: putstatic     #230                // Field CHAT_BEDWARS_END_TOP_KILLER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     540: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     543: dup
+     544: ldc           #231                // String CHAT_BEDWARS_END_TOP_KILLER_UNKNOWN
+     546: bipush        39
+     548: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     551: putstatic     #233                // Field CHAT_BEDWARS_END_TOP_KILLER_UNKNOWN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     554: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     557: dup
+     558: ldc           #234                // String CHAT_LOBBY_PARTY_INVITE
+     560: bipush        40
+     562: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     565: putstatic     #236                // Field CHAT_LOBBY_PARTY_INVITE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     568: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     571: dup
+     572: ldc           #237                // String CHAT_LOBBY_PARTY_INVITE_REJECTED
+     574: bipush        41
+     576: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     579: putstatic     #239                // Field CHAT_LOBBY_PARTY_INVITE_REJECTED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     582: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     585: dup
+     586: ldc           #240                // String CHAT_LOBBY_PARTY_WARP
+     588: bipush        42
+     590: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     593: putstatic     #242                // Field CHAT_LOBBY_PARTY_WARP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     596: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     599: dup
+     600: ldc           #243                // String CHAT_LOBBY_PARTY_PLAYER_OFFLINE
+     602: bipush        43
+     604: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     607: putstatic     #245                // Field CHAT_LOBBY_PARTY_PLAYER_OFFLINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     610: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     613: dup
+     614: ldc           #246                // String CHAT_LOBBY_PARTY_DISBANDED
+     616: bipush        44
+     618: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     621: putstatic     #248                // Field CHAT_LOBBY_PARTY_DISBANDED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     624: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     627: dup
+     628: ldc           #249                // String CHAT_LOBBY_PARTY_ALREADY_IN_PARTY
+     630: bipush        45
+     632: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     635: putstatic     #251                // Field CHAT_LOBBY_PARTY_ALREADY_IN_PARTY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     638: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     641: dup
+     642: ldc           #252                // String CHAT_LOBBY_PARTY_OFFLINE
+     644: bipush        46
+     646: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     649: putstatic     #254                // Field CHAT_LOBBY_PARTY_OFFLINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     652: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     655: dup
+     656: ldc           #255                // String CHAT_LOBBY_PARTY_YOU_ARE_NOT_IN_PARTY
+     658: bipush        47
+     660: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     663: putstatic     #257                // Field CHAT_LOBBY_PARTY_YOU_ARE_NOT_IN_PARTY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     666: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     669: dup
+     670: ldc_w         #258                // String CHAT_LOBBY_PARTY_PLAYER_KICKED
+     673: bipush        48
+     675: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     678: putstatic     #260                // Field CHAT_LOBBY_PARTY_PLAYER_KICKED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     681: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     684: dup
+     685: ldc_w         #261                // String CHAT_LOBBY_PARTY_PLAYER_LEFT
+     688: bipush        49
+     690: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     693: putstatic     #263                // Field CHAT_LOBBY_PARTY_PLAYER_LEFT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     696: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     699: dup
+     700: ldc_w         #264                // String CHAT_LOBBY_PARTY_CHAT_ENTER_MESSAGE
+     703: bipush        50
+     705: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     708: putstatic     #266                // Field CHAT_LOBBY_PARTY_CHAT_ENTER_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     711: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     714: dup
+     715: ldc_w         #267                // String CHAT_LOBBY_PARTY_CHAT_MESSAGE
+     718: bipush        51
+     720: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     723: putstatic     #269                // Field CHAT_LOBBY_PARTY_CHAT_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     726: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     729: dup
+     730: ldc_w         #270                // String CHAT_LOBBY_PARTY_NO_PERMISSION
+     733: bipush        52
+     735: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     738: putstatic     #272                // Field CHAT_LOBBY_PARTY_NO_PERMISSION:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     741: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     744: dup
+     745: ldc_w         #273                // String CHAT_LOBBY_PARTY_DISBAND_REQUEST
+     748: bipush        53
+     750: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     753: putstatic     #275                // Field CHAT_LOBBY_PARTY_DISBAND_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     756: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     759: dup
+     760: ldc_w         #276                // String CHAT_LOBBY_PARTY_NOT_ENOUGH_SPACE
+     763: bipush        54
+     765: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     768: putstatic     #278                // Field CHAT_LOBBY_PARTY_NOT_ENOUGH_SPACE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     771: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     774: dup
+     775: ldc_w         #279                // String CHAT_LOBBY_PARTY_REQUEST_ALREADY_SENT
+     778: bipush        55
+     780: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     783: putstatic     #281                // Field CHAT_LOBBY_PARTY_REQUEST_ALREADY_SENT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     786: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     789: dup
+     790: ldc_w         #282                // String CHAT_LOBBY_PARTY_YOU_WERE_WARPED
+     793: bipush        56
+     795: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     798: putstatic     #284                // Field CHAT_LOBBY_PARTY_YOU_WERE_WARPED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     801: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     804: dup
+     805: ldc_w         #285                // String CHAT_LOBBY_PARTY_OWNER_LEFT
+     808: bipush        57
+     810: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     813: putstatic     #287                // Field CHAT_LOBBY_PARTY_OWNER_LEFT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     816: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     819: dup
+     820: ldc_w         #288                // String CHAT_LOBBY_PARTY_REQUEST
+     823: bipush        58
+     825: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     828: putstatic     #290                // Field CHAT_LOBBY_PARTY_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     831: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     834: dup
+     835: ldc_w         #291                // String CHAT_LOBBY_PARTY_YOU_ACCEPTED_REQUEST
+     838: bipush        59
+     840: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     843: putstatic     #293                // Field CHAT_LOBBY_PARTY_YOU_ACCEPTED_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     846: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     849: dup
+     850: ldc_w         #294                // String CHAT_LOBBY_PARTY_NEW_LEADER
+     853: bipush        60
+     855: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     858: putstatic     #296                // Field CHAT_LOBBY_PARTY_NEW_LEADER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     861: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     864: dup
+     865: ldc_w         #297                // String CHAT_LOBBY_PARTY_COMMANDS_DONT_WORK_IN_LOBBY
+     868: bipush        61
+     870: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     873: putstatic     #299                // Field CHAT_LOBBY_PARTY_COMMANDS_DONT_WORK_IN_LOBBY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     876: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     879: dup
+     880: ldc_w         #300                // String CHAT_LOBBY_PARTY_INFO
+     883: bipush        62
+     885: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     888: putstatic     #302                // Field CHAT_LOBBY_PARTY_INFO:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     891: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     894: dup
+     895: ldc_w         #303                // String CHAT_LOBBY_PARTY_JOIN_REQUEST
+     898: bipush        63
+     900: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     903: putstatic     #305                // Field CHAT_LOBBY_PARTY_JOIN_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     906: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     909: dup
+     910: ldc_w         #306                // String CHAT_LOBBY_STATS_PLAYER
+     913: bipush        64
+     915: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     918: putstatic     #308                // Field CHAT_LOBBY_STATS_PLAYER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     921: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     924: dup
+     925: ldc_w         #309                // String CHAT_LOBBY_STATS_CATEGORY
+     928: bipush        65
+     930: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     933: putstatic     #311                // Field CHAT_LOBBY_STATS_CATEGORY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     936: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     939: dup
+     940: ldc_w         #312                // String CHAT_PARTY_ON_CREATE
+     943: bipush        66
+     945: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     948: putstatic     #314                // Field CHAT_PARTY_ON_CREATE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     951: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     954: dup
+     955: ldc_w         #315                // String CHAT_GAME_CANT_USE_COMMANDS
+     958: bipush        67
+     960: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     963: putstatic     #317                // Field CHAT_GAME_CANT_USE_COMMANDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     966: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     969: dup
+     970: ldc_w         #318                // String CHAT_GAME_WAIT_SECONDS
+     973: bipush        68
+     975: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     978: putstatic     #320                // Field CHAT_GAME_WAIT_SECONDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     981: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     984: dup
+     985: ldc_w         #321                // String CHAT_GAME_YOU_CANT_USE_COLORS
+     988: bipush        69
+     990: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+     993: putstatic     #323                // Field CHAT_GAME_YOU_CANT_USE_COLORS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+     996: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+     999: dup
+    1000: ldc_w         #324                // String CHAT_GAME_YOU_CANT_USE_COLOR
+    1003: bipush        70
+    1005: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1008: putstatic     #326                // Field CHAT_GAME_YOU_CANT_USE_COLOR:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1011: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1014: dup
+    1015: ldc_w         #327                // String CHAT_GAME_ANTI_CHEAT_KICK
+    1018: bipush        71
+    1020: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1023: putstatic     #329                // Field CHAT_GAME_ANTI_CHEAT_KICK:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1026: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1029: dup
+    1030: ldc_w         #330                // String CHAT_HUB_ANTIFLOOD
+    1033: bipush        72
+    1035: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1038: putstatic     #332                // Field CHAT_HUB_ANTIFLOOD:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1041: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1044: dup
+    1045: ldc_w         #333                // String CHAT_YOU_ARE_TELEPORTED_TO_LOBBY_DUE_TO_FULL_ARENA
+    1048: bipush        73
+    1050: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1053: putstatic     #335                // Field CHAT_YOU_ARE_TELEPORTED_TO_LOBBY_DUE_TO_FULL_ARENA:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1056: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1059: dup
+    1060: ldc_w         #336                // String CHAY_YOU_ALREADY_ON_SERVER
+    1063: bipush        74
+    1065: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1068: putstatic     #338                // Field CHAY_YOU_ALREADY_ON_SERVER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1071: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1074: dup
+    1075: ldc_w         #339                // String LOGIN_WITH_PASSWORD
+    1078: bipush        75
+    1080: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1083: putstatic     #341                // Field LOGIN_WITH_PASSWORD:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1086: new           #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1089: dup
+    1090: ldc_w         #342                // String LOGIN_WITH_PASSWORD_CHEATMINE
+    1093: bipush        76
+    1095: invokespecial #114                // Method "<init>":(Ljava/lang/String;I)V
+    1098: putstatic     #344                // Field LOGIN_WITH_PASSWORD_CHEATMINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1101: bipush        77
+    1103: anewarray     #2                  // class com/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE
+    1106: dup
+    1107: iconst_0
+    1108: getstatic     #116                // Field NONE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1111: aastore
+    1112: dup
+    1113: iconst_1
+    1114: getstatic     #119                // Field CHAT_LEFT_GAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1117: aastore
+    1118: dup
+    1119: iconst_2
+    1120: getstatic     #122                // Field CHAT_GAME_STARTED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1123: aastore
+    1124: dup
+    1125: iconst_3
+    1126: getstatic     #125                // Field CHAT_BEDWARS_GAME_STARTED_TIPS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1129: aastore
+    1130: dup
+    1131: iconst_4
+    1132: getstatic     #128                // Field CHAT_JOINED_MIDGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1135: aastore
+    1136: dup
+    1137: iconst_5
+    1138: getstatic     #131                // Field CHAT_JOINED_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1141: aastore
+    1142: dup
+    1143: bipush        6
+    1145: getstatic     #134                // Field CHAT_LEFT_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1148: aastore
+    1149: dup
+    1150: bipush        7
+    1152: getstatic     #137                // Field CHAT_SUICIDE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1155: aastore
+    1156: dup
+    1157: bipush        8
+    1159: getstatic     #140                // Field CHAT_SUICIDE_VOID:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1162: aastore
+    1163: dup
+    1164: bipush        9
+    1166: getstatic     #143                // Field CHAT_KILLED_BY_VOID:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1169: aastore
+    1170: dup
+    1171: bipush        10
+    1173: getstatic     #146                // Field CHAT_KILLED_BY_PLAYER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1176: aastore
+    1177: dup
+    1178: bipush        11
+    1180: getstatic     #149                // Field CHAT_TEAM_DESTROYED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1183: aastore
+    1184: dup
+    1185: bipush        12
+    1187: getstatic     #152                // Field CHAT_TEAM_BED_BROKEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1190: aastore
+    1191: dup
+    1192: bipush        13
+    1194: getstatic     #155                // Field CHAT_TEAM_COLOR_CHOSEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1197: aastore
+    1198: dup
+    1199: bipush        14
+    1201: getstatic     #158                // Field CHAT_TEAM_ALREADY_CHOSEN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1204: aastore
+    1205: dup
+    1206: bipush        15
+    1208: getstatic     #161                // Field CHAT_TEAM_IS_FULL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1211: aastore
+    1212: dup
+    1213: bipush        16
+    1215: getstatic     #164                // Field CHAT_SHOP_ITEM_BOUGHT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1218: aastore
+    1219: dup
+    1220: bipush        17
+    1222: getstatic     #167                // Field CHAT_SHOP_NOT_ENOUGH_RESOURCES:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1225: aastore
+    1226: dup
+    1227: bipush        18
+    1229: getstatic     #170                // Field CHAT_UPGRADE_BOUGHT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1232: aastore
+    1233: dup
+    1234: bipush        19
+    1236: getstatic     #173                // Field CHAT_GENERATOR_DIAMOND_LEVELED_UP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1239: aastore
+    1240: dup
+    1241: bipush        20
+    1243: getstatic     #176                // Field CHAT_GENERATOR_EMERALD_LEVELED_UP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1246: aastore
+    1247: dup
+    1248: bipush        21
+    1250: getstatic     #179                // Field CHAT_TRAP_ACTIVATED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1253: aastore
+    1254: dup
+    1255: bipush        22
+    1257: getstatic     #182                // Field CHAT_SERVER_RESTART:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1260: aastore
+    1261: dup
+    1262: bipush        23
+    1264: getstatic     #185                // Field CHAT_TELEPORTATION_TO_HUB:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1267: aastore
+    1268: dup
+    1269: bipush        24
+    1271: getstatic     #188                // Field CHAT_CONNECTING_TO_LOBBY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1274: aastore
+    1275: dup
+    1276: bipush        25
+    1278: getstatic     #191                // Field CHAT_HUB_CHAT_PLAYER_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1281: aastore
+    1282: dup
+    1283: bipush        26
+    1285: getstatic     #194                // Field CHAT_YOU_WERE_KICKED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1288: aastore
+    1289: dup
+    1290: bipush        27
+    1292: getstatic     #197                // Field CHAT_ADS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1295: aastore
+    1296: dup
+    1297: bipush        28
+    1299: getstatic     #200                // Field CHAT_GAME_STARTS_IN_SECONDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1302: aastore
+    1303: dup
+    1304: bipush        29
+    1306: getstatic     #203                // Field CHAT_GAME_CHAT_LOCAL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1309: aastore
+    1310: dup
+    1311: bipush        30
+    1313: getstatic     #206                // Field CHAT_GAME_CHAT_GLOBAL:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1316: aastore
+    1317: dup
+    1318: bipush        31
+    1320: getstatic     #209                // Field CHAT_GAME_CHAT_SPECTATOR:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1323: aastore
+    1324: dup
+    1325: bipush        32
+    1327: getstatic     #212                // Field CHAT_GAME_CHAT_PREGAME:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1330: aastore
+    1331: dup
+    1332: bipush        33
+    1334: getstatic     #215                // Field CHAT_PREGAME_FASTSTART_REJECT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1337: aastore
+    1338: dup
+    1339: bipush        34
+    1341: getstatic     #218                // Field CHAT_LOBBY_DONATER_GREETING:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1344: aastore
+    1345: dup
+    1346: bipush        35
+    1348: getstatic     #221                // Field CHAT_PLAYER_BANNED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1351: aastore
+    1352: dup
+    1353: bipush        36
+    1355: getstatic     #224                // Field CHAT_PREGAME_NOT_ENOUGH_PLAYERS_TO_START:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1358: aastore
+    1359: dup
+    1360: bipush        37
+    1362: getstatic     #227                // Field CHAT_BEDWARS_END_TEAM_WON:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1365: aastore
+    1366: dup
+    1367: bipush        38
+    1369: getstatic     #230                // Field CHAT_BEDWARS_END_TOP_KILLER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1372: aastore
+    1373: dup
+    1374: bipush        39
+    1376: getstatic     #233                // Field CHAT_BEDWARS_END_TOP_KILLER_UNKNOWN:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1379: aastore
+    1380: dup
+    1381: bipush        40
+    1383: getstatic     #236                // Field CHAT_LOBBY_PARTY_INVITE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1386: aastore
+    1387: dup
+    1388: bipush        41
+    1390: getstatic     #239                // Field CHAT_LOBBY_PARTY_INVITE_REJECTED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1393: aastore
+    1394: dup
+    1395: bipush        42
+    1397: getstatic     #242                // Field CHAT_LOBBY_PARTY_WARP:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1400: aastore
+    1401: dup
+    1402: bipush        43
+    1404: getstatic     #245                // Field CHAT_LOBBY_PARTY_PLAYER_OFFLINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1407: aastore
+    1408: dup
+    1409: bipush        44
+    1411: getstatic     #248                // Field CHAT_LOBBY_PARTY_DISBANDED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1414: aastore
+    1415: dup
+    1416: bipush        45
+    1418: getstatic     #251                // Field CHAT_LOBBY_PARTY_ALREADY_IN_PARTY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1421: aastore
+    1422: dup
+    1423: bipush        46
+    1425: getstatic     #254                // Field CHAT_LOBBY_PARTY_OFFLINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1428: aastore
+    1429: dup
+    1430: bipush        47
+    1432: getstatic     #257                // Field CHAT_LOBBY_PARTY_YOU_ARE_NOT_IN_PARTY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1435: aastore
+    1436: dup
+    1437: bipush        48
+    1439: getstatic     #260                // Field CHAT_LOBBY_PARTY_PLAYER_KICKED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1442: aastore
+    1443: dup
+    1444: bipush        49
+    1446: getstatic     #263                // Field CHAT_LOBBY_PARTY_PLAYER_LEFT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1449: aastore
+    1450: dup
+    1451: bipush        50
+    1453: getstatic     #266                // Field CHAT_LOBBY_PARTY_CHAT_ENTER_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1456: aastore
+    1457: dup
+    1458: bipush        51
+    1460: getstatic     #269                // Field CHAT_LOBBY_PARTY_CHAT_MESSAGE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1463: aastore
+    1464: dup
+    1465: bipush        52
+    1467: getstatic     #272                // Field CHAT_LOBBY_PARTY_NO_PERMISSION:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1470: aastore
+    1471: dup
+    1472: bipush        53
+    1474: getstatic     #275                // Field CHAT_LOBBY_PARTY_DISBAND_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1477: aastore
+    1478: dup
+    1479: bipush        54
+    1481: getstatic     #278                // Field CHAT_LOBBY_PARTY_NOT_ENOUGH_SPACE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1484: aastore
+    1485: dup
+    1486: bipush        55
+    1488: getstatic     #281                // Field CHAT_LOBBY_PARTY_REQUEST_ALREADY_SENT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1491: aastore
+    1492: dup
+    1493: bipush        56
+    1495: getstatic     #284                // Field CHAT_LOBBY_PARTY_YOU_WERE_WARPED:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1498: aastore
+    1499: dup
+    1500: bipush        57
+    1502: getstatic     #287                // Field CHAT_LOBBY_PARTY_OWNER_LEFT:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1505: aastore
+    1506: dup
+    1507: bipush        58
+    1509: getstatic     #290                // Field CHAT_LOBBY_PARTY_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1512: aastore
+    1513: dup
+    1514: bipush        59
+    1516: getstatic     #293                // Field CHAT_LOBBY_PARTY_YOU_ACCEPTED_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1519: aastore
+    1520: dup
+    1521: bipush        60
+    1523: getstatic     #296                // Field CHAT_LOBBY_PARTY_NEW_LEADER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1526: aastore
+    1527: dup
+    1528: bipush        61
+    1530: getstatic     #299                // Field CHAT_LOBBY_PARTY_COMMANDS_DONT_WORK_IN_LOBBY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1533: aastore
+    1534: dup
+    1535: bipush        62
+    1537: getstatic     #302                // Field CHAT_LOBBY_PARTY_INFO:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1540: aastore
+    1541: dup
+    1542: bipush        63
+    1544: getstatic     #305                // Field CHAT_LOBBY_PARTY_JOIN_REQUEST:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1547: aastore
+    1548: dup
+    1549: bipush        64
+    1551: getstatic     #308                // Field CHAT_LOBBY_STATS_PLAYER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1554: aastore
+    1555: dup
+    1556: bipush        65
+    1558: getstatic     #311                // Field CHAT_LOBBY_STATS_CATEGORY:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1561: aastore
+    1562: dup
+    1563: bipush        66
+    1565: getstatic     #314                // Field CHAT_PARTY_ON_CREATE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1568: aastore
+    1569: dup
+    1570: bipush        67
+    1572: getstatic     #317                // Field CHAT_GAME_CANT_USE_COMMANDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1575: aastore
+    1576: dup
+    1577: bipush        68
+    1579: getstatic     #320                // Field CHAT_GAME_WAIT_SECONDS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1582: aastore
+    1583: dup
+    1584: bipush        69
+    1586: getstatic     #323                // Field CHAT_GAME_YOU_CANT_USE_COLORS:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1589: aastore
+    1590: dup
+    1591: bipush        70
+    1593: getstatic     #326                // Field CHAT_GAME_YOU_CANT_USE_COLOR:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1596: aastore
+    1597: dup
+    1598: bipush        71
+    1600: getstatic     #329                // Field CHAT_GAME_ANTI_CHEAT_KICK:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1603: aastore
+    1604: dup
+    1605: bipush        72
+    1607: getstatic     #332                // Field CHAT_HUB_ANTIFLOOD:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1610: aastore
+    1611: dup
+    1612: bipush        73
+    1614: getstatic     #335                // Field CHAT_YOU_ARE_TELEPORTED_TO_LOBBY_DUE_TO_FULL_ARENA:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1617: aastore
+    1618: dup
+    1619: bipush        74
+    1621: getstatic     #338                // Field CHAY_YOU_ALREADY_ON_SERVER:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1624: aastore
+    1625: dup
+    1626: bipush        75
+    1628: getstatic     #341                // Field LOGIN_WITH_PASSWORD:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1631: aastore
+    1632: dup
+    1633: bipush        76
+    1635: getstatic     #344                // Field LOGIN_WITH_PASSWORD_CHEATMINE:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1638: aastore
+    1639: putstatic     #93                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+    1642: return
+}

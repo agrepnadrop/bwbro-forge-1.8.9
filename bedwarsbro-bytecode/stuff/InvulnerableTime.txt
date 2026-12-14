@@ -1,0 +1,284 @@
+Compiled from "InvulnerableTime.java"
+public class com.dimchig.bedwarsbro.stuff.InvulnerableTime extends net.minecraft.client.gui.Gui {
+  static net.minecraft.client.Minecraft mc;
+
+  public static int INVULNERABLE_TICKS_AMOUNT;
+
+  public static long time_last_sound;
+
+  public com.dimchig.bedwarsbro.stuff.InvulnerableTime();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method net/minecraft/client/gui/Gui."<init>":()V
+       4: invokestatic  #21                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #23                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: return
+
+  public static void scan(java.util.List<net.minecraft.entity.player.EntityPlayer>, net.minecraft.util.Vec3, float, boolean);
+    Code:
+       0: getstatic     #23                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #31                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: astore        4
+       8: aload_0
+       9: invokeinterface #37,  1           // InterfaceMethod java/util/List.size:()I
+      14: iconst_2
+      15: if_icmplt     23
+      18: aload         4
+      20: ifnonnull     24
+      23: return
+      24: getstatic     #45                 // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+      27: astore        5
+      29: aload         5
+      31: ifnull        69
+      34: aload         4
+      36: aload         5
+      38: getfield      #50                 // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posX:I
+      41: i2d
+      42: aload         5
+      44: getfield      #53                 // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posY:I
+      47: i2d
+      48: aload         5
+      50: getfield      #56                 // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posZ:I
+      53: i2d
+      54: invokevirtual #60                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70011_f:(DDD)D
+      57: dstore        6
+      59: dload         6
+      61: ldc2_w        #61                 // double 30.0d
+      64: dcmpg
+      65: ifge          69
+      68: return
+      69: aload_0
+      70: invokeinterface #66,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      75: astore        6
+      77: aload         6
+      79: invokeinterface #72,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      84: ifeq          497
+      87: aload         6
+      89: invokeinterface #76,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      94: checkcast     #78                 // class net/minecraft/entity/player/EntityPlayer
+      97: astore        7
+      99: aload         7
+     101: aload         4
+     103: if_acmpeq     77
+     106: aload         7
+     108: invokevirtual #82                 // Method net/minecraft/entity/player/EntityPlayer.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+     111: aload         4
+     113: invokevirtual #83                 // Method net/minecraft/client/entity/EntityPlayerSP.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+     116: if_acmpeq     77
+     119: aload         7
+     121: getfield      #87                 // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     124: ldc2_w        #88                 // double 100.0d
+     127: dcmpl
+     128: ifle          134
+     131: goto          77
+     134: aload         7
+     136: getfield      #92                 // Field net/minecraft/entity/player/EntityPlayer.field_70173_aa:I
+     139: getstatic     #94                 // Field INVULNERABLE_TICKS_AMOUNT:I
+     142: if_icmpgt     494
+     145: aload         4
+     147: getfield      #97                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+     150: aload         7
+     152: getfield      #98                 // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     155: dsub
+     156: ldc2_w        #99                 // double 2.0d
+     159: invokestatic  #106                // Method java/lang/Math.pow:(DD)D
+     162: aload         4
+     164: getfield      #109                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     167: aload         7
+     169: getfield      #110                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     172: dsub
+     173: ldc2_w        #99                 // double 2.0d
+     176: invokestatic  #106                // Method java/lang/Math.pow:(DD)D
+     179: dadd
+     180: invokestatic  #114                // Method java/lang/Math.sqrt:(D)D
+     183: dstore        8
+     185: dload         8
+     187: ldc2_w        #115                // double 15.0d
+     190: dcmpl
+     191: ifle          197
+     194: goto          77
+     197: getstatic     #122                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     200: ldc           #124                // String ?????????? ??
+     202: invokevirtual #130                // Method com/dimchig/bedwarsbro/stuff/ShopManager.findItemInInventory:(Ljava/lang/String;)I
+     205: iconst_m1
+     206: if_icmpeq     210
+     209: return
+     210: aload         7
+     212: getfield      #133                // Field net/minecraft/entity/player/EntityPlayer.field_70169_q:D
+     215: aload         7
+     217: getfield      #98                 // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     220: aload         7
+     222: getfield      #133                // Field net/minecraft/entity/player/EntityPlayer.field_70169_q:D
+     225: dsub
+     226: fload_2
+     227: f2d
+     228: dmul
+     229: dadd
+     230: dstore        10
+     232: aload         7
+     234: getfield      #136                // Field net/minecraft/entity/player/EntityPlayer.field_70167_r:D
+     237: aload         7
+     239: getfield      #87                 // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     242: aload         7
+     244: getfield      #136                // Field net/minecraft/entity/player/EntityPlayer.field_70167_r:D
+     247: dsub
+     248: fload_2
+     249: f2d
+     250: dmul
+     251: dadd
+     252: dstore        12
+     254: aload         7
+     256: getfield      #139                // Field net/minecraft/entity/player/EntityPlayer.field_70166_s:D
+     259: aload         7
+     261: getfield      #110                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     264: aload         7
+     266: getfield      #139                // Field net/minecraft/entity/player/EntityPlayer.field_70166_s:D
+     269: dsub
+     270: fload_2
+     271: f2d
+     272: dmul
+     273: dadd
+     274: dstore        14
+     276: dload         12
+     278: aload         7
+     280: getfield      #143                // Field net/minecraft/entity/player/EntityPlayer.field_70131_O:F
+     283: f2d
+     284: ldc2_w        #144                // double 1.3d
+     287: dadd
+     288: dadd
+     289: dstore        12
+     291: iload_3
+     292: ifeq          438
+     295: ldc           #147                // String note.hat
+     297: astore        16
+     299: new           #149                // class java/util/Date
+     302: dup
+     303: invokespecial #150                // Method java/util/Date."<init>":()V
+     306: invokevirtual #154                // Method java/util/Date.getTime:()J
+     309: lstore        17
+     311: lload         17
+     313: getstatic     #156                // Field time_last_sound:J
+     316: lsub
+     317: ldc2_w        #157                // long 100l
+     320: lcmp
+     321: ifle          438
+     324: aload         7
+     326: getfield      #92                 // Field net/minecraft/entity/player/EntityPlayer.field_70173_aa:I
+     329: iconst_2
+     330: if_icmpne     363
+     333: getstatic     #23                 // Field mc:Lnet/minecraft/client/Minecraft;
+     336: getfield      #162                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     339: dload         10
+     341: dload         12
+     343: dload         14
+     345: aload         16
+     347: ldc           #163                // float 0.5f
+     349: ldc           #164                // float 0.6f
+     351: iconst_0
+     352: invokevirtual #170                // Method net/minecraft/client/multiplayer/WorldClient.func_72980_b:(DDDLjava/lang/String;FFZ)V
+     355: lload         17
+     357: putstatic     #156                // Field time_last_sound:J
+     360: goto          438
+     363: aload         7
+     365: getfield      #92                 // Field net/minecraft/entity/player/EntityPlayer.field_70173_aa:I
+     368: bipush        20
+     370: if_icmpne     402
+     373: getstatic     #23                 // Field mc:Lnet/minecraft/client/Minecraft;
+     376: getfield      #162                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     379: dload         10
+     381: dload         12
+     383: dload         14
+     385: aload         16
+     387: ldc           #175                // float 0.75f
+     389: fconst_1
+     390: iconst_0
+     391: invokevirtual #170                // Method net/minecraft/client/multiplayer/WorldClient.func_72980_b:(DDDLjava/lang/String;FFZ)V
+     394: lload         17
+     396: putstatic     #156                // Field time_last_sound:J
+     399: goto          438
+     402: aload         7
+     404: getfield      #92                 // Field net/minecraft/entity/player/EntityPlayer.field_70173_aa:I
+     407: bipush        40
+     409: if_icmpne     438
+     412: getstatic     #23                 // Field mc:Lnet/minecraft/client/Minecraft;
+     415: getfield      #162                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     418: dload         10
+     420: dload         12
+     422: dload         14
+     424: aload         16
+     426: fconst_1
+     427: ldc           #176                // float 1.4f
+     429: iconst_0
+     430: invokevirtual #170                // Method net/minecraft/client/multiplayer/WorldClient.func_72980_b:(DDDLjava/lang/String;FFZ)V
+     433: lload         17
+     435: putstatic     #156                // Field time_last_sound:J
+     438: getstatic     #94                 // Field INVULNERABLE_TICKS_AMOUNT:I
+     441: aload         7
+     443: getfield      #92                 // Field net/minecraft/entity/player/EntityPlayer.field_70173_aa:I
+     446: isub
+     447: istore        16
+     449: new           #178                // class java/text/DecimalFormat
+     452: dup
+     453: ldc           #180                // String 0.0
+     455: invokespecial #183                // Method java/text/DecimalFormat."<init>":(Ljava/lang/String;)V
+     458: iload         16
+     460: i2f
+     461: ldc           #184                // float 20.0f
+     463: fdiv
+     464: f2d
+     465: invokevirtual #188                // Method java/text/DecimalFormat.format:(D)Ljava/lang/String;
+     468: astore        17
+     470: aload_1
+     471: new           #172                // class net/minecraft/util/Vec3
+     474: dup
+     475: dload         10
+     477: dload         12
+     479: dload         14
+     481: invokespecial #191                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     484: aload         4
+     486: iload         16
+     488: i2f
+     489: aload         17
+     491: invokestatic  #195                // Method drawText:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;Lnet/minecraft/client/entity/EntityPlayerSP;FLjava/lang/String;)V
+     494: goto          77
+     497: return
+
+  static void drawText(net.minecraft.util.Vec3, net.minecraft.util.Vec3, net.minecraft.client.entity.EntityPlayerSP, float, java.lang.String);
+    Code:
+       0: getstatic     #94                 // Field INVULNERABLE_TICKS_AMOUNT:I
+       3: i2f
+       4: fload_3
+       5: fsub
+       6: getstatic     #94                 // Field INVULNERABLE_TICKS_AMOUNT:I
+       9: i2f
+      10: fdiv
+      11: fconst_1
+      12: invokestatic  #220                // Method java/lang/Math.min:(FF)F
+      15: fstore        5
+      17: new           #222                // class java/awt/Color
+      20: dup
+      21: fconst_1
+      22: fload         5
+      24: fsub
+      25: fload         5
+      27: fconst_0
+      28: invokespecial #225                // Method java/awt/Color."<init>":(FFF)V
+      31: astore        6
+      33: getstatic     #229                // Field com/dimchig/bedwarsbro/Main.draw3DText:Lcom/dimchig/bedwarsbro/gui/Draw3DText;
+      36: aload_0
+      37: aload_1
+      38: aload_2
+      39: aload         4
+      41: aload         6
+      43: invokevirtual #232                // Method java/awt/Color.getRGB:()I
+      46: invokevirtual #237                // Method com/dimchig/bedwarsbro/gui/Draw3DText.drawText:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;Lnet/minecraft/client/entity/EntityPlayerSP;Ljava/lang/String;I)V
+      49: return
+
+  static {};
+    Code:
+       0: bipush        40
+       2: putstatic     #94                 // Field INVULNERABLE_TICKS_AMOUNT:I
+       5: ldc2_w        #243                // long -1l
+       8: putstatic     #156                // Field time_last_sound:J
+      11: return
+}

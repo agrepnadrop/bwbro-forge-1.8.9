@@ -1,0 +1,252 @@
+Compiled from "AutoWaterDrop.java"
+public class com.dimchig.bedwarsbro.AutoWaterDrop {
+  static net.minecraft.client.Minecraft mc;
+
+  public boolean isPressed;
+
+  public boolean isWaterDropStarted;
+
+  net.minecraft.client.settings.KeyBinding keyUse;
+
+  private int delay_cnt;
+
+  public com.dimchig.bedwarsbro.AutoWaterDrop();
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #25                 // Field isPressed:Z
+       9: aload_0
+      10: iconst_0
+      11: putfield      #27                 // Field isWaterDropStarted:Z
+      14: aload_0
+      15: iconst_m1
+      16: putfield      #29                 // Field delay_cnt:I
+      19: invokestatic  #35                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      22: putstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      25: aload_0
+      26: iconst_0
+      27: putfield      #25                 // Field isPressed:Z
+      30: aload_0
+      31: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      34: getfield      #41                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      37: getfield      #46                 // Field net/minecraft/client/settings/GameSettings.field_74313_G:Lnet/minecraft/client/settings/KeyBinding;
+      40: putfield      #48                 // Field keyUse:Lnet/minecraft/client/settings/KeyBinding;
+      43: return
+
+  public void check(net.minecraft.client.entity.EntityPlayerSP, net.minecraft.util.Vec3);
+    Code:
+       0: aload_1
+       1: getfield      #58                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70181_x:D
+       4: ldc2_w        #59                 // double -1.0d
+       7: dcmpg
+       8: ifge          369
+      11: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      14: getfield      #64                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      17: astore_3
+      18: ldc2_w        #59                 // double -1.0d
+      21: dstore        4
+      23: aload_2
+      24: getfield      #69                 // Field net/minecraft/util/Vec3.field_72448_b:D
+      27: d2i
+      28: iconst_1
+      29: isub
+      30: istore        6
+      32: iload         6
+      34: ifle          92
+      37: aload_3
+      38: new           #73                 // class net/minecraft/util/BlockPos
+      41: dup
+      42: aload_2
+      43: getfield      #76                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      46: d2i
+      47: iload         6
+      49: aload_2
+      50: getfield      #79                 // Field net/minecraft/util/Vec3.field_72449_c:D
+      53: d2i
+      54: invokespecial #82                 // Method net/minecraft/util/BlockPos."<init>":(III)V
+      57: invokevirtual #86                 // Method net/minecraft/world/World.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+      60: invokeinterface #92,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+      65: getstatic     #98                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+      68: if_acmpeq     86
+      71: aload_2
+      72: getfield      #69                 // Field net/minecraft/util/Vec3.field_72448_b:D
+      75: iload         6
+      77: i2d
+      78: dsub
+      79: dconst_1
+      80: dsub
+      81: dstore        4
+      83: goto          92
+      86: iinc          6, -1
+      89: goto          32
+      92: dload         4
+      94: ldc2_w        #59                 // double -1.0d
+      97: dcmpl
+      98: ifne          102
+     101: return
+     102: iconst_0
+     103: istore        6
+     105: aload_1
+     106: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     109: ifnull        266
+     112: aload_1
+     113: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     116: getfield      #108                // Field net/minecraft/entity/player/InventoryPlayer.field_70462_a:[Lnet/minecraft/item/ItemStack;
+     119: ifnull        266
+     122: aload_1
+     123: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     126: invokevirtual #112                // Method net/minecraft/entity/player/InventoryPlayer.func_70448_g:()Lnet/minecraft/item/ItemStack;
+     129: ifnull        148
+     132: aload_1
+     133: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     136: invokevirtual #112                // Method net/minecraft/entity/player/InventoryPlayer.func_70448_g:()Lnet/minecraft/item/ItemStack;
+     139: invokevirtual #118                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     142: getstatic     #124                // Field net/minecraft/init/Items.field_151131_as:Lnet/minecraft/item/Item;
+     145: if_acmpeq     237
+     148: iconst_0
+     149: istore        7
+     151: iload         7
+     153: aload_1
+     154: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     157: pop
+     158: invokestatic  #128                // Method net/minecraft/entity/player/InventoryPlayer.func_70451_h:()I
+     161: if_icmpge     234
+     164: aload_1
+     165: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     168: getfield      #108                // Field net/minecraft/entity/player/InventoryPlayer.field_70462_a:[Lnet/minecraft/item/ItemStack;
+     171: iload         7
+     173: aaload
+     174: astore        8
+     176: aload         8
+     178: ifnonnull     184
+     181: goto          228
+     184: aload         8
+     186: invokevirtual #118                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     189: astore        9
+     191: aload         9
+     193: ifnull        228
+     196: aload         9
+     198: getstatic     #124                // Field net/minecraft/init/Items.field_151131_as:Lnet/minecraft/item/Item;
+     201: if_acmpne     228
+     204: dload         4
+     206: ldc2_w        #129                // double 20.0d
+     209: dcmpg
+     210: ifge          222
+     213: aload_1
+     214: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     217: iload         7
+     219: putfield      #133                // Field net/minecraft/entity/player/InventoryPlayer.field_70461_c:I
+     222: iconst_1
+     223: istore        6
+     225: goto          234
+     228: iinc          7, 1
+     231: goto          151
+     234: goto          266
+     237: aload_1
+     238: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     241: invokevirtual #112                // Method net/minecraft/entity/player/InventoryPlayer.func_70448_g:()Lnet/minecraft/item/ItemStack;
+     244: ifnull        266
+     247: aload_1
+     248: getfield      #102                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     251: invokevirtual #112                // Method net/minecraft/entity/player/InventoryPlayer.func_70448_g:()Lnet/minecraft/item/ItemStack;
+     254: invokevirtual #118                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     257: getstatic     #124                // Field net/minecraft/init/Items.field_151131_as:Lnet/minecraft/item/Item;
+     260: if_acmpne     266
+     263: iconst_1
+     264: istore        6
+     266: iload         6
+     268: ifne          272
+     271: return
+     272: aload_0
+     273: getfield      #27                 // Field isWaterDropStarted:Z
+     276: ifne          313
+     279: aload_0
+     280: iconst_1
+     281: putfield      #27                 // Field isWaterDropStarted:Z
+     284: aload_0
+     285: iconst_0
+     286: putfield      #25                 // Field isPressed:Z
+     289: new           #137                // class java/lang/StringBuilder
+     292: dup
+     293: invokespecial #138                // Method java/lang/StringBuilder."<init>":()V
+     296: getstatic     #144                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_WATER_DROP:Ljava/lang/String;
+     299: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     302: ldc           #150                // String &f???????????
+     304: invokevirtual #148                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     307: invokevirtual #154                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     310: invokestatic  #160                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     313: dload         4
+     315: ldc2_w        #161                // double 10.0d
+     318: dcmpg
+     319: ifge          366
+     322: aload_1
+     323: aload_1
+     324: getfield      #166                // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+     327: ldc           #167                // float 90.0f
+     329: invokestatic  #173                // Method com/dimchig/bedwarsbro/stuff/HintsFinder.rotateTo:(Lnet/minecraft/entity/Entity;FF)V
+     332: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+     335: getfield      #177                // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+     338: astore        7
+     340: aload         7
+     342: getfield      #181                // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     345: getstatic     #184                // Field net/minecraft/util/MovingObjectPosition$MovingObjectType.BLOCK:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+     348: if_acmpne     366
+     351: aload         7
+     353: getfield      #188                // Field net/minecraft/util/MovingObjectPosition.field_178784_b:Lnet/minecraft/util/EnumFacing;
+     356: getstatic     #193                // Field net/minecraft/util/EnumFacing.UP:Lnet/minecraft/util/EnumFacing;
+     359: if_acmpne     366
+     362: aload_0
+     363: invokevirtual #196                // Method placeWater:()V
+     366: goto          418
+     369: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+     372: getfield      #200                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     375: getfield      #203                // Field net/minecraft/client/entity/EntityPlayerSP.field_70122_E:Z
+     378: ifeq          418
+     381: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+     384: getfield      #200                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     387: getfield      #58                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70181_x:D
+     390: ldc2_w        #204                // double -0.05d
+     393: dcmpl
+     394: ifle          418
+     397: aload_0
+     398: getfield      #27                 // Field isWaterDropStarted:Z
+     401: ifeq          418
+     404: aload_0
+     405: iconst_0
+     406: putfield      #27                 // Field isWaterDropStarted:Z
+     409: aload_0
+     410: invokevirtual #196                // Method placeWater:()V
+     413: aload_0
+     414: iconst_0
+     415: putfield      #25                 // Field isPressed:Z
+     418: return
+
+  void placeWater();
+    Code:
+       0: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #200                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: invokevirtual #221                // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+       9: ifnonnull     13
+      12: return
+      13: aload_0
+      14: iconst_1
+      15: putfield      #25                 // Field isPressed:Z
+      18: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      21: getfield      #225                // Field net/minecraft/client/Minecraft.field_71442_b:Lnet/minecraft/client/multiplayer/PlayerControllerMP;
+      24: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      27: getfield      #200                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      30: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      33: getfield      #64                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      36: getstatic     #37                 // Field mc:Lnet/minecraft/client/Minecraft;
+      39: getfield      #200                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      42: invokevirtual #221                // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+      45: invokevirtual #231                // Method net/minecraft/client/multiplayer/PlayerControllerMP.func_78769_a:(Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;Lnet/minecraft/item/ItemStack;)Z
+      48: pop
+      49: return
+
+  void pressUp();
+    Code:
+       0: return
+}

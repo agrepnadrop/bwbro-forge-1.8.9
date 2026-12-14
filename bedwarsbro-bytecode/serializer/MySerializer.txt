@@ -1,0 +1,163 @@
+Compiled from "MySerializer.java"
+public class com.dimchig.bedwarsbro.serializer.MySerializer {
+  public static java.lang.String url_origin;
+
+  public static java.lang.String url_messages;
+
+  public static java.lang.String separator;
+
+  public static java.lang.String separator_secondary;
+
+  public com.dimchig.bedwarsbro.serializer.MySerializer();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.lang.String readProps();
+    Code:
+       0: getstatic     #20                 // Field url_origin:Ljava/lang/String;
+       3: invokestatic  #24                 // Method readContentByUrl:(Ljava/lang/String;)Ljava/lang/String;
+       6: invokestatic  #27                 // Method extractMyData:(Ljava/lang/String;)Ljava/lang/String;
+       9: areturn
+
+  public static java.lang.String readMessages();
+    Code:
+       0: getstatic     #30                 // Field url_messages:Ljava/lang/String;
+       3: invokestatic  #24                 // Method readContentByUrl:(Ljava/lang/String;)Ljava/lang/String;
+       6: invokestatic  #27                 // Method extractMyData:(Ljava/lang/String;)Ljava/lang/String;
+       9: areturn
+
+  public static java.lang.String extractMyData(java.lang.String);
+    Code:
+       0: ldc           #34                 // String BWBROTAGSTART
+       2: astore_1
+       3: ldc           #36                 // String BWBROTAGEND
+       5: astore_2
+       6: aload_0
+       7: ifnull        35
+      10: aload_0
+      11: invokevirtual #42                 // Method java/lang/String.length:()I
+      14: bipush        10
+      16: if_icmplt     35
+      19: aload_0
+      20: aload_1
+      21: invokevirtual #46                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      24: ifeq          35
+      27: aload_0
+      28: aload_2
+      29: invokevirtual #46                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      32: ifne          37
+      35: aconst_null
+      36: areturn
+      37: aload_0
+      38: aload_2
+      39: invokevirtual #50                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      42: iconst_0
+      43: aaload
+      44: invokevirtual #53                 // Method java/lang/String.trim:()Ljava/lang/String;
+      47: astore_3
+      48: aload_3
+      49: aload_1
+      50: invokevirtual #46                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      53: ifne          58
+      56: aconst_null
+      57: areturn
+      58: aload_3
+      59: aload_1
+      60: invokevirtual #50                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      63: astore        4
+      65: aload         4
+      67: arraylength
+      68: ifne          73
+      71: aconst_null
+      72: areturn
+      73: aload         4
+      75: aload         4
+      77: arraylength
+      78: iconst_1
+      79: isub
+      80: aaload
+      81: ldc           #57                 // String UTF-8
+      83: invokestatic  #63                 // Method java/net/URLDecoder.decode:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      86: astore_3
+      87: aload_3
+      88: areturn
+      89: astore_3
+      90: aconst_null
+      91: areturn
+    Exception table:
+       from    to  target type
+           6    36    89   Class java/lang/Exception
+          37    57    89   Class java/lang/Exception
+          58    72    89   Class java/lang/Exception
+          73    88    89   Class java/lang/Exception
+
+  public static java.lang.String readContentByUrl(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokestatic  #73                 // Method getText:(Ljava/lang/String;)Ljava/lang/String;
+       4: astore_1
+       5: aload_1
+       6: areturn
+       7: astore_2
+       8: aload_2
+       9: invokevirtual #76                 // Method java/lang/Exception.printStackTrace:()V
+      12: aconst_null
+      13: areturn
+    Exception table:
+       from    to  target type
+           0     6     7   Class java/lang/Exception
+
+  public static java.lang.String getText(java.lang.String) throws java.lang.Exception;
+    Code:
+       0: new           #79                 // class java/net/URL
+       3: dup
+       4: aload_0
+       5: invokespecial #82                 // Method java/net/URL."<init>":(Ljava/lang/String;)V
+       8: astore_1
+       9: aload_1
+      10: invokevirtual #86                 // Method java/net/URL.openConnection:()Ljava/net/URLConnection;
+      13: astore_2
+      14: new           #88                 // class java/io/BufferedReader
+      17: dup
+      18: new           #90                 // class java/io/InputStreamReader
+      21: dup
+      22: aload_2
+      23: invokevirtual #96                 // Method java/net/URLConnection.getInputStream:()Ljava/io/InputStream;
+      26: getstatic     #102                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      29: invokespecial #105                // Method java/io/InputStreamReader."<init>":(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V
+      32: invokespecial #108                // Method java/io/BufferedReader."<init>":(Ljava/io/Reader;)V
+      35: astore_3
+      36: new           #110                // class java/lang/StringBuilder
+      39: dup
+      40: invokespecial #111                // Method java/lang/StringBuilder."<init>":()V
+      43: astore        4
+      45: aload_3
+      46: invokevirtual #114                // Method java/io/BufferedReader.readLine:()Ljava/lang/String;
+      49: dup
+      50: astore        5
+      52: ifnull        66
+      55: aload         4
+      57: aload         5
+      59: invokevirtual #118                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: pop
+      63: goto          45
+      66: aload_3
+      67: invokevirtual #121                // Method java/io/BufferedReader.close:()V
+      70: aload         4
+      72: invokevirtual #124                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      75: areturn
+
+  static {};
+    Code:
+       0: ldc           #136                // String https://t.me/bedwarsbro_minecraft/4?embed=1
+       2: putstatic     #20                 // Field url_origin:Ljava/lang/String;
+       5: ldc           #138                // String https://t.me/bedwarsbro_minecraft/3?embed=1
+       7: putstatic     #30                 // Field url_messages:Ljava/lang/String;
+      10: ldc           #140                // String ;==BWBRO==;
+      12: putstatic     #142                // Field separator:Ljava/lang/String;
+      15: ldc           #144                // String ;=BRO=;
+      17: putstatic     #146                // Field separator_secondary:Ljava/lang/String;
+      20: return
+}

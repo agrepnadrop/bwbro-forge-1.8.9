@@ -1,0 +1,28 @@
+Compiled from "MyChatListener.java"
+public class com.dimchig.bedwarsbro.MyChatListener$GameRecovery {
+  public long time_started;
+
+  public com.dimchig.bedwarsbro.stuff.BWBed game_bed;
+
+  public java.util.ArrayList<com.dimchig.bedwarsbro.gui.GuiMinimap$MyBed> minimap_beds;
+
+  public com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning last_lightning;
+
+  public com.dimchig.bedwarsbro.MyChatListener$GameRecovery(long, com.dimchig.bedwarsbro.stuff.BWBed, java.util.ArrayList<com.dimchig.bedwarsbro.gui.GuiMinimap$MyBed>, com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning);
+    Code:
+       0: aload_0
+       1: invokespecial #32                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: lload_1
+       6: putfield      #34                 // Field time_started:J
+       9: aload_0
+      10: aload_3
+      11: putfield      #36                 // Field game_bed:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+      14: aload_0
+      15: aload         4
+      17: putfield      #38                 // Field minimap_beds:Ljava/util/ArrayList;
+      20: aload_0
+      21: aload         5
+      23: putfield      #40                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+      26: return
+}

@@ -1,0 +1,57 @@
+Compiled from "AutoSprint.java"
+public class com.dimchig.bedwarsbro.AutoSprint {
+  private net.minecraft.client.Minecraft mc;
+
+  private int sprintKeyBind;
+
+  private boolean isAutoSprintActive;
+
+  public com.dimchig.bedwarsbro.AutoSprint();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #22                 // Field isAutoSprintActive:Z
+       9: aload_0
+      10: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      13: putfield      #30                 // Field mc:Lnet/minecraft/client/Minecraft;
+      16: aload_0
+      17: invokevirtual #33                 // Method updateBooleans:()V
+      20: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: invokestatic  #40                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isAutoSprintActive:()Z
+       4: putfield      #22                 // Field isAutoSprintActive:Z
+       7: aload_0
+       8: aload_0
+       9: getfield      #22                 // Field isAutoSprintActive:Z
+      12: invokevirtual #44                 // Method setSprint:(Z)V
+      15: return
+
+  public void onKeyInput(net.minecraftforge.fml.common.gameevent.InputEvent$KeyInputEvent);
+    Code:
+       0: aload_0
+       1: getfield      #22                 // Field isAutoSprintActive:Z
+       4: ifeq          12
+       7: aload_0
+       8: iconst_1
+       9: invokevirtual #44                 // Method setSprint:(Z)V
+      12: return
+
+  public void setSprint(boolean);
+    Code:
+       0: aload_0
+       1: invokestatic  #28                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       4: getfield      #53                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+       7: getfield      #59                 // Field net/minecraft/client/settings/GameSettings.field_151444_V:Lnet/minecraft/client/settings/KeyBinding;
+      10: invokevirtual #65                 // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+      13: putfield      #67                 // Field sprintKeyBind:I
+      16: aload_0
+      17: getfield      #67                 // Field sprintKeyBind:I
+      20: iload_1
+      21: invokestatic  #71                 // Method net/minecraft/client/settings/KeyBinding.func_74510_a:(IZ)V
+      24: return
+}

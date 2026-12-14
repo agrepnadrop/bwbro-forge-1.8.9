@@ -1,0 +1,180 @@
+Compiled from "ParticleTrail.java"
+public class com.dimchig.bedwarsbro.particles.ParticleTrail {
+  public static com.dimchig.bedwarsbro.particles.ParticleController particleController;
+
+  public static boolean isRainbowAlways;
+
+  net.minecraft.client.Minecraft mc;
+
+  public com.dimchig.bedwarsbro.particles.ParticleTrail();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokevirtual #23                 // Method updateBooleans:()V
+       8: aload_0
+       9: invokestatic  #29                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      12: putfield      #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+      15: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: pop
+       2: invokestatic  #39                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isParticleTrailRainbowActive:()Z
+       5: putstatic     #41                 // Field isRainbowAlways:Z
+       8: return
+
+  public void drawPlayerTrail();
+    Code:
+       0: aload_0
+       1: getfield      #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+       4: getfield      #46                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       7: astore_1
+       8: aload_1
+       9: getfield      #52                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      12: ldc           #53                 // float 50.0f
+      14: fcmpl
+      15: ifle          19
+      18: return
+      19: aload_1
+      20: getfield      #57                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70142_S:D
+      23: ldc2_w        #58                 // double 4.0d
+      26: dadd
+      27: dstore_2
+      28: aload_1
+      29: getfield      #62                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70137_T:D
+      32: aload_1
+      33: invokevirtual #66                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+      36: f2d
+      37: dadd
+      38: aload_0
+      39: getfield      #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+      42: getfield      #70                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      45: getfield      #76                 // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+      48: invokevirtual #81                 // Method java/util/Random.nextFloat:()F
+      51: f2d
+      52: ldc2_w        #82                 // double 0.5d
+      55: dmul
+      56: dsub
+      57: dstore        4
+      59: aload_1
+      60: getfield      #86                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70136_U:D
+      63: dstore        6
+      65: aload_1
+      66: getfield      #89                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+      69: ldc           #90                 // float 90.0f
+      71: fsub
+      72: f2d
+      73: invokestatic  #96                 // Method java/lang/Math.toRadians:(D)D
+      76: dstore        8
+      78: ldc2_w        #97                 // double 0.6d
+      81: dstore        10
+      83: dload         10
+      85: dload         8
+      87: invokestatic  #101                // Method java/lang/Math.cos:(D)D
+      90: dmul
+      91: d2f
+      92: f2d
+      93: dload_2
+      94: dadd
+      95: ldc2_w        #58                 // double 4.0d
+      98: dsub
+      99: dstore_2
+     100: dload         10
+     102: dload         8
+     104: invokestatic  #104                // Method java/lang/Math.sin:(D)D
+     107: dmul
+     108: d2f
+     109: f2d
+     110: dload         6
+     112: dadd
+     113: dstore        6
+     115: aload_1
+     116: getfield      #107                // Field net/minecraft/client/entity/EntityPlayerSP.field_70159_w:D
+     119: dconst_0
+     120: dcmpl
+     121: ifne          133
+     124: aload_1
+     125: getfield      #110                // Field net/minecraft/client/entity/EntityPlayerSP.field_70179_y:D
+     128: dconst_0
+     129: dcmpl
+     130: ifeq          144
+     133: aload_1
+     134: getfield      #113                // Field net/minecraft/client/entity/EntityPlayerSP.field_70181_x:D
+     137: ldc2_w        #114                // double -2.0d
+     140: dcmpg
+     141: ifge          145
+     144: return
+     145: new           #117                // class java/awt/Color
+     148: dup
+     149: iconst_0
+     150: iconst_0
+     151: iconst_0
+     152: invokespecial #120                // Method java/awt/Color."<init>":(III)V
+     155: astore        12
+     157: fconst_0
+     158: fstore        13
+     160: fconst_0
+     161: fstore        14
+     163: fconst_0
+     164: fstore        15
+     166: aload_1
+     167: invokestatic  #126                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     170: astore        16
+     172: getstatic     #41                 // Field isRainbowAlways:Z
+     175: ifne          196
+     178: aload         16
+     180: getstatic     #130                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     183: if_acmpeq     196
+     186: aload         16
+     188: invokestatic  #136                // Method com/dimchig/bedwarsbro/particles/ParticleController.getParticleColorForTeam:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/awt/Color;
+     191: astore        12
+     193: goto          204
+     196: getstatic     #142                // Field com/dimchig/bedwarsbro/Main.rainbowColorSynchronizer:Lcom/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer;
+     199: invokevirtual #148                // Method com/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer.getColor:()Ljava/awt/Color;
+     202: astore        12
+     204: aload         12
+     206: invokevirtual #152                // Method java/awt/Color.getRed:()I
+     209: i2f
+     210: ldc           #153                // float 255.0f
+     212: fdiv
+     213: fstore        13
+     215: aload         12
+     217: invokevirtual #156                // Method java/awt/Color.getGreen:()I
+     220: i2f
+     221: ldc           #153                // float 255.0f
+     223: fdiv
+     224: fstore        14
+     226: aload         12
+     228: invokevirtual #159                // Method java/awt/Color.getBlue:()I
+     231: i2f
+     232: ldc           #153                // float 255.0f
+     234: fdiv
+     235: fstore        15
+     237: getstatic     #161                // Field particleController:Lcom/dimchig/bedwarsbro/particles/ParticleController;
+     240: pop
+     241: ldc2_w        #162                // double -1000.0d
+     244: ldc2_w        #164                // double 0.05d
+     247: dload_2
+     248: dload         4
+     250: dload         6
+     252: aload_0
+     253: getfield      #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+     256: getfield      #70                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     259: getfield      #76                 // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     262: fload         13
+     264: fload         14
+     266: fload         15
+     268: iconst_0
+     269: invokestatic  #169                // Method com/dimchig/bedwarsbro/particles/ParticleController.spawnColorParticle:(DDDDDLjava/util/Random;FFFZ)V
+     272: return
+
+  static {};
+    Code:
+       0: getstatic     #183                // Field com/dimchig/bedwarsbro/Main.particleController:Lcom/dimchig/bedwarsbro/particles/ParticleController;
+       3: putstatic     #161                // Field particleController:Lcom/dimchig/bedwarsbro/particles/ParticleController;
+       6: iconst_0
+       7: putstatic     #41                 // Field isRainbowAlways:Z
+      10: return
+}

@@ -1,0 +1,158 @@
+Compiled from "CommandFindPlayerByName.java"
+public class com.dimchig.bedwarsbro.commands.CommandFindPlayerByName extends net.minecraft.command.CommandBase {
+  public static java.lang.String command_text;
+
+  public com.dimchig.bedwarsbro.commands.CommandFindPlayerByName();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       9: ldc           #15                 // String /
+      11: ldc           #17                 // String
+      13: invokevirtual #23                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      16: putstatic     #13                 // Field command_text:Ljava/lang/String;
+      19: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #35                 // String Find player by name
+       2: areturn
+
+  public void work(java.lang.String);
+    Code:
+       0: invokestatic  #43                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: getfield      #47                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+       6: getfield      #53                 // Field net/minecraft/client/multiplayer/WorldClient.field_73010_i:Ljava/util/List;
+       9: astore_2
+      10: aload_2
+      11: invokeinterface #59,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      16: astore_3
+      17: aload_3
+      18: invokeinterface #65,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      23: ifeq          154
+      26: aload_3
+      27: invokeinterface #69,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      32: checkcast     #71                 // class net/minecraft/entity/player/EntityPlayer
+      35: astore        4
+      37: aload         4
+      39: invokevirtual #74                 // Method net/minecraft/entity/player/EntityPlayer.func_70005_c_:()Ljava/lang/String;
+      42: aload_1
+      43: invokevirtual #78                 // Method java/lang/String.equalsIgnoreCase:(Ljava/lang/String;)Z
+      46: ifeq          151
+      49: getstatic     #84                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      52: pop
+      53: ldc           #17                 // String
+      55: putstatic     #89                 // Field com/dimchig/bedwarsbro/OnMyTickEvent.FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+      58: getstatic     #93                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      61: pop
+      62: getstatic     #93                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      65: pop
+      66: getstatic     #98                 // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_PARTY_CHAT:Ljava/lang/String;
+      69: invokestatic  #101                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+      72: new           #103                // class java/lang/StringBuilder
+      75: dup
+      76: invokespecial #104                // Method java/lang/StringBuilder."<init>":()V
+      79: ldc           #106                // String &f?????? &e
+      81: invokevirtual #110                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      84: aload         4
+      86: invokevirtual #74                 // Method net/minecraft/entity/player/EntityPlayer.func_70005_c_:()Ljava/lang/String;
+      89: invokevirtual #110                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: invokevirtual #113                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      95: invokestatic  #118                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      98: invokestatic  #43                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     101: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     104: astore        5
+     106: aload         5
+     108: getfield      #128                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+     111: aload         5
+     113: getfield      #131                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+     116: aload         5
+     118: getfield      #134                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     121: aload         4
+     123: getfield      #135                // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     126: aload         4
+     128: getfield      #136                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     131: aload         4
+     133: getfield      #137                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     136: invokestatic  #143                // Method com/dimchig/bedwarsbro/stuff/HintsFinder.lookAtPlayer:(DDDDDD)V
+     139: invokestatic  #43                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     142: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     145: dconst_0
+     146: dconst_0
+     147: dconst_0
+     148: invokevirtual #147                // Method net/minecraft/client/entity/EntityPlayerSP.func_70016_h:(DDD)V
+     151: goto          17
+     154: return
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: aload_2
+       1: arraylength
+       2: iconst_1
+       3: if_icmpeq     7
+       6: return
+       7: aload_2
+       8: iconst_0
+       9: aaload
+      10: invokevirtual #162                // Method java/lang/String.trim:()Ljava/lang/String;
+      13: astore_3
+      14: getstatic     #84                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      17: pop
+      18: getstatic     #89                 // Field com/dimchig/bedwarsbro/OnMyTickEvent.FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+      21: aload_3
+      22: invokevirtual #166                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      25: ifne          80
+      28: new           #103                // class java/lang/StringBuilder
+      31: dup
+      32: invokespecial #104                // Method java/lang/StringBuilder."<init>":()V
+      35: ldc           #168                // String &f????? &e
+      37: invokevirtual #110                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      40: aload_3
+      41: invokevirtual #110                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: ldc           #170                // String &f...
+      46: invokevirtual #110                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      49: invokevirtual #113                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      52: invokestatic  #118                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      55: getstatic     #84                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      58: pop
+      59: aload_3
+      60: putstatic     #89                 // Field com/dimchig/bedwarsbro/OnMyTickEvent.FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+      63: getstatic     #84                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      66: pop
+      67: new           #172                // class java/util/Date
+      70: dup
+      71: invokespecial #173                // Method java/util/Date."<init>":()V
+      74: invokevirtual #177                // Method java/util/Date.getTime:()J
+      77: putstatic     #181                // Field com/dimchig/bedwarsbro/OnMyTickEvent.FIND_PLAYER_COMMAND_SEARCH_TIME:J
+      80: aload_0
+      81: aload_3
+      82: invokevirtual #183                // Method work:(Ljava/lang/String;)V
+      85: goto          94
+      88: astore_3
+      89: ldc           #189                // String &cInvalid arguments!
+      91: invokestatic  #118                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      94: return
+    Exception table:
+       from    to  target type
+           7    85    88   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: ldc           #195                // String /findplayer
+       2: putstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: return
+}

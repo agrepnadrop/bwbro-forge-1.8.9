@@ -1,0 +1,591 @@
+Compiled from "FireballSpread.java"
+public class com.dimchig.bedwarsbro.stuff.FireballSpread {
+  static net.minecraft.client.Minecraft mc;
+
+  public boolean isActive;
+
+  public boolean isOffsetActive;
+
+  private static double MAIN_CALCULATED_VARIABLE;
+
+  private static double MAIN_CALCULATED_RADIUS_MAX;
+
+  private static double MAIN_CALCULATED_RADIUS_MID;
+
+  private static double MAIN_CALCULATED_RADIUS_MIN;
+
+  private static java.awt.Color color_zone_max;
+
+  private static java.awt.Color color_zone_mid;
+
+  private static java.awt.Color color_zone_min;
+
+  private static double PI_TIMES_2;
+
+  private static double RADIANS_180;
+
+  net.minecraft.client.renderer.Tessellator tessellator;
+
+  net.minecraft.client.renderer.WorldRenderer worldRenderer;
+
+  public com.dimchig.bedwarsbro.stuff.FireballSpread();
+    Code:
+       0: aload_0
+       1: invokespecial #34                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #36                 // Field isActive:Z
+       9: aload_0
+      10: iconst_0
+      11: putfield      #38                 // Field isOffsetActive:Z
+      14: invokestatic  #44                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      17: putstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+      20: aload_0
+      21: invokevirtual #49                 // Method updateBooleans:()V
+      24: aload_0
+      25: invokestatic  #55                 // Method net/minecraft/client/renderer/Tessellator.func_178181_a:()Lnet/minecraft/client/renderer/Tessellator;
+      28: putfield      #57                 // Field tessellator:Lnet/minecraft/client/renderer/Tessellator;
+      31: aload_0
+      32: aload_0
+      33: getfield      #57                 // Field tessellator:Lnet/minecraft/client/renderer/Tessellator;
+      36: invokevirtual #61                 // Method net/minecraft/client/renderer/Tessellator.func_178180_c:()Lnet/minecraft/client/renderer/WorldRenderer;
+      39: putfield      #63                 // Field worldRenderer:Lnet/minecraft/client/renderer/WorldRenderer;
+      42: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: getstatic     #69                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.FIREBALL_SPREAD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       4: invokestatic  #73                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       7: putfield      #36                 // Field isActive:Z
+      10: aload_0
+      11: getstatic     #76                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.FIREBALL_SPREAD_OFFSET_X:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      14: invokestatic  #73                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+      17: putfield      #38                 // Field isOffsetActive:Z
+      20: return
+
+  public void onRenderWorldLastEvent(net.minecraftforge.client.event.RenderWorldLastEvent);
+    Code:
+       0: aload_0
+       1: getfield      #36                 // Field isActive:Z
+       4: ifne          8
+       7: return
+       8: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+      11: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      14: astore_2
+      15: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+      18: getfield      #87                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      21: getfield      #93                 // Field net/minecraft/client/settings/GameSettings.field_74320_O:I
+      24: ifeq          28
+      27: return
+      28: aload_2
+      29: invokevirtual #99                 // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+      32: ifnull        48
+      35: aload_2
+      36: invokevirtual #99                 // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+      39: invokevirtual #105                // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      42: getstatic     #111                // Field net/minecraft/init/Items.field_151059_bz:Lnet/minecraft/item/Item;
+      45: if_acmpeq     49
+      48: return
+      49: aload_2
+      50: getfield      #115                // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+      53: ldc           #116                // float 360.0f
+      55: frem
+      56: ldc           #116                // float 360.0f
+      58: fadd
+      59: ldc           #116                // float 360.0f
+      61: frem
+      62: fstore_3
+      63: aload_2
+      64: getfield      #119                // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      67: fstore        4
+      69: invokestatic  #124                // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      72: sipush        8192
+      75: invokestatic  #128                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+      78: sipush        2896
+      81: invokestatic  #131                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      84: sipush        3553
+      87: invokestatic  #131                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      90: sipush        2929
+      93: invokestatic  #131                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+      96: ldc           #132                // float 3.0f
+      98: invokestatic  #136                // Method org/lwjgl/opengl/GL11.glLineWidth:(F)V
+     101: aload_2
+     102: getfield      #115                // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+     105: fneg
+     106: fconst_0
+     107: fconst_1
+     108: fconst_0
+     109: invokestatic  #142                // Method com/dimchig/bedwarsbro/CustomHelper.setupSpreadMatrix:(FFFF)V
+     112: dconst_0
+     113: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+     116: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     119: invokevirtual #146                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+     122: f2d
+     123: dconst_0
+     124: invokestatic  #150                // Method com/dimchig/bedwarsbro/CustomHelper.dummyTranslate:(DDD)V
+     127: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+     130: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     133: getfield      #119                // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+     136: f2d
+     137: dconst_1
+     138: dconst_0
+     139: dconst_0
+     140: invokestatic  #154                // Method com/dimchig/bedwarsbro/CustomHelper.dummyRotate:(DDDD)V
+     143: dconst_0
+     144: dconst_0
+     145: dconst_1
+     146: invokestatic  #150                // Method com/dimchig/bedwarsbro/CustomHelper.dummyTranslate:(DDD)V
+     149: sipush        3042
+     152: invokestatic  #157                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     155: sipush        2884
+     158: invokestatic  #157                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     161: sipush        770
+     164: sipush        771
+     167: invokestatic  #161                // Method org/lwjgl/opengl/GL11.glBlendFunc:(II)V
+     170: ldc2_w        #162                // double 0.01d
+     173: dstore        5
+     175: ldc2_w        #164                // double 0.1d
+     178: dstore        7
+     180: dconst_0
+     181: dstore        9
+     183: dconst_0
+     184: dstore        11
+     186: bipush        40
+     188: istore        13
+     190: dconst_0
+     191: dstore        14
+     193: dconst_0
+     194: dstore        16
+     196: dconst_0
+     197: dstore        18
+     199: ldc2_w        #166                // double -0.002d
+     202: dstore        20
+     204: dconst_0
+     205: dstore        22
+     207: aload_0
+     208: getfield      #38                 // Field isOffsetActive:Z
+     211: ifeq          224
+     214: ldc2_w        #168                // double -0.004d
+     217: dstore        20
+     219: ldc2_w        #166                // double -0.002d
+     222: dstore        22
+     224: aload_0
+     225: dload         20
+     227: dload         22
+     229: dconst_0
+     230: ldc2_w        #172                // double 64.0d
+     233: getstatic     #175                // Field MAIN_CALCULATED_RADIUS_MAX:D
+     236: getstatic     #177                // Field MAIN_CALCULATED_VARIABLE:D
+     239: dmul
+     240: getstatic     #179                // Field color_zone_max:Ljava/awt/Color;
+     243: invokevirtual #183                // Method drawCircle:(DDDDDLjava/awt/Color;)V
+     246: aload_0
+     247: dload         20
+     249: dload         22
+     251: dconst_0
+     252: ldc2_w        #184                // double 32.0d
+     255: getstatic     #187                // Field MAIN_CALCULATED_RADIUS_MID:D
+     258: getstatic     #177                // Field MAIN_CALCULATED_VARIABLE:D
+     261: dmul
+     262: getstatic     #189                // Field color_zone_mid:Ljava/awt/Color;
+     265: invokevirtual #183                // Method drawCircle:(DDDDDLjava/awt/Color;)V
+     268: aload_0
+     269: dload         20
+     271: dload         22
+     273: dconst_0
+     274: ldc2_w        #190                // double 16.0d
+     277: getstatic     #193                // Field MAIN_CALCULATED_RADIUS_MIN:D
+     280: getstatic     #177                // Field MAIN_CALCULATED_VARIABLE:D
+     283: dmul
+     284: getstatic     #195                // Field color_zone_min:Ljava/awt/Color;
+     287: invokevirtual #183                // Method drawCircle:(DDDDDLjava/awt/Color;)V
+     290: invokestatic  #198                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     293: invokestatic  #201                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     296: return
+
+  public void drawCircle(double, double, double, double, double, java.awt.Color);
+    Code:
+       0: aload         11
+       2: invokevirtual #222                // Method java/awt/Color.getRed:()I
+       5: i2f
+       6: ldc           #223                // float 255.0f
+       8: fdiv
+       9: aload         11
+      11: invokevirtual #226                // Method java/awt/Color.getGreen:()I
+      14: i2f
+      15: ldc           #223                // float 255.0f
+      17: fdiv
+      18: aload         11
+      20: invokevirtual #229                // Method java/awt/Color.getBlue:()I
+      23: i2f
+      24: ldc           #223                // float 255.0f
+      26: fdiv
+      27: aload         11
+      29: invokevirtual #232                // Method java/awt/Color.getAlpha:()I
+      32: i2f
+      33: ldc           #223                // float 255.0f
+      35: fdiv
+      36: invokestatic  #235                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+      39: aload_0
+      40: getfield      #63                 // Field worldRenderer:Lnet/minecraft/client/renderer/WorldRenderer;
+      43: bipush        6
+      45: getstatic     #241                // Field net/minecraft/client/renderer/vertex/DefaultVertexFormats.field_181705_e:Lnet/minecraft/client/renderer/vertex/VertexFormat;
+      48: invokevirtual #247                // Method net/minecraft/client/renderer/WorldRenderer.func_181668_a:(ILnet/minecraft/client/renderer/vertex/VertexFormat;)V
+      51: aload_0
+      52: getfield      #63                 // Field worldRenderer:Lnet/minecraft/client/renderer/WorldRenderer;
+      55: dload_1
+      56: dload_3
+      57: dload         5
+      59: invokevirtual #251                // Method net/minecraft/client/renderer/WorldRenderer.func_181662_b:(DDD)Lnet/minecraft/client/renderer/WorldRenderer;
+      62: invokevirtual #254                // Method net/minecraft/client/renderer/WorldRenderer.func_181675_d:()V
+      65: iconst_0
+      66: istore        12
+      68: iload         12
+      70: i2d
+      71: dload         7
+      73: dcmpg
+      74: ifgt          131
+      77: getstatic     #256                // Field PI_TIMES_2:D
+      80: iload         12
+      82: i2d
+      83: dmul
+      84: dload         7
+      86: ddiv
+      87: getstatic     #258                // Field RADIANS_180:D
+      90: dadd
+      91: dstore        13
+      93: aload_0
+      94: getfield      #63                 // Field worldRenderer:Lnet/minecraft/client/renderer/WorldRenderer;
+      97: dload_1
+      98: dload         13
+     100: invokestatic  #264                // Method java/lang/Math.sin:(D)D
+     103: dload         9
+     105: dmul
+     106: dadd
+     107: dload_3
+     108: dload         13
+     110: invokestatic  #267                // Method java/lang/Math.cos:(D)D
+     113: dload         9
+     115: dmul
+     116: dadd
+     117: dload         5
+     119: invokevirtual #251                // Method net/minecraft/client/renderer/WorldRenderer.func_181662_b:(DDD)Lnet/minecraft/client/renderer/WorldRenderer;
+     122: invokevirtual #254                // Method net/minecraft/client/renderer/WorldRenderer.func_181675_d:()V
+     125: iinc          12, 1
+     128: goto          68
+     131: aload_0
+     132: getfield      #57                 // Field tessellator:Lnet/minecraft/client/renderer/Tessellator;
+     135: invokevirtual #270                // Method net/minecraft/client/renderer/Tessellator.func_78381_a:()V
+     138: return
+
+  private void drawSquare(int, net.minecraft.client.entity.EntityPlayerSP, net.minecraft.util.Vec3, float);
+    Code:
+       0: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: getfield      #115                // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+       9: fstore        5
+      11: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+      14: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      17: getfield      #119                // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      20: fstore        6
+      22: fconst_0
+      23: fstore        5
+      25: fconst_0
+      26: fstore        6
+      28: dconst_0
+      29: dstore        7
+      31: fconst_0
+      32: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+      35: getfield      #83                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      38: invokevirtual #146                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+      41: fadd
+      42: f2d
+      43: dstore        9
+      45: dconst_0
+      46: dstore        11
+      48: fload         5
+      50: f2d
+      51: dstore        13
+      53: fload         6
+      55: f2d
+      56: dstore        15
+      58: fload         6
+      60: fconst_0
+      61: fadd
+      62: f2d
+      63: dstore        17
+      65: dload         13
+      67: ldc2_w        #277                // double 0.01745329238474369d
+      70: dmul
+      71: d2f
+      72: invokestatic  #284                // Method net/minecraft/util/MathHelper.func_76126_a:(F)F
+      75: fneg
+      76: dload         15
+      78: ldc2_w        #277                // double 0.01745329238474369d
+      81: dmul
+      82: d2f
+      83: invokestatic  #287                // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+      86: fmul
+      87: f2d
+      88: dstore        19
+      90: dload         17
+      92: ldc2_w        #277                // double 0.01745329238474369d
+      95: dmul
+      96: d2f
+      97: invokestatic  #284                // Method net/minecraft/util/MathHelper.func_76126_a:(F)F
+     100: fneg
+     101: f2d
+     102: dstore        21
+     104: dload         13
+     106: ldc2_w        #277                // double 0.01745329238474369d
+     109: dmul
+     110: d2f
+     111: invokestatic  #287                // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+     114: dload         15
+     116: ldc2_w        #277                // double 0.01745329238474369d
+     119: dmul
+     120: d2f
+     121: invokestatic  #287                // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+     124: fmul
+     125: f2d
+     126: dstore        23
+     128: iload_1
+     129: i2d
+     130: dstore        25
+     132: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+     135: getfield      #291                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     138: getfield      #297                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     141: invokevirtual #303                // Method java/util/Random.nextGaussian:()D
+     144: ldc2_w        #304                // double 0.4d
+     147: dmul
+     148: dstore        27
+     150: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+     153: getfield      #291                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     156: getfield      #297                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     159: invokevirtual #303                // Method java/util/Random.nextGaussian:()D
+     162: ldc2_w        #304                // double 0.4d
+     165: dmul
+     166: dstore        29
+     168: getstatic     #46                 // Field mc:Lnet/minecraft/client/Minecraft;
+     171: getfield      #291                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     174: getfield      #297                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     177: invokevirtual #303                // Method java/util/Random.nextGaussian:()D
+     180: ldc2_w        #304                // double 0.4d
+     183: dmul
+     184: dstore        31
+     186: iload_1
+     187: iconst_1
+     188: if_icmpne     209
+     191: ldc2_w        #306                // double 8.0d
+     194: dstore        27
+     196: dconst_0
+     197: dstore        29
+     199: dconst_0
+     200: dstore        31
+     202: fconst_1
+     203: fconst_0
+     204: fconst_0
+     205: fconst_1
+     206: invokestatic  #235                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     209: dload         27
+     211: dload         27
+     213: dmul
+     214: dload         29
+     216: dload         29
+     218: dmul
+     219: dadd
+     220: dload         31
+     222: dload         31
+     224: dmul
+     225: dadd
+     226: invokestatic  #313                // Method net/minecraft/util/MathHelper.func_76133_a:(D)F
+     229: f2d
+     230: dstore        33
+     232: dload         27
+     234: dload         33
+     236: ddiv
+     237: ldc2_w        #164                // double 0.1d
+     240: dmul
+     241: dstore        35
+     243: dload         29
+     245: dload         33
+     247: ddiv
+     248: ldc2_w        #164                // double 0.1d
+     251: dmul
+     252: dstore        37
+     254: dload         31
+     256: dload         33
+     258: ddiv
+     259: ldc2_w        #164                // double 0.1d
+     262: dmul
+     263: dstore        39
+     265: iload_1
+     266: iconst_1
+     267: if_icmpne     273
+     270: dconst_0
+     271: dstore        35
+     273: dload         7
+     275: dload         35
+     277: dadd
+     278: dstore        7
+     280: dload         9
+     282: dload         37
+     284: dadd
+     285: dstore        9
+     287: dload         11
+     289: dconst_1
+     290: dadd
+     291: dstore        11
+     293: new           #309                // class net/minecraft/util/Vec3
+     296: dup
+     297: dload         7
+     299: dload         9
+     301: dload         11
+     303: invokespecial #315                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     306: astore        41
+     308: aload         41
+     310: ifnull        375
+     313: aload         41
+     315: getfield      #318                // Field net/minecraft/util/Vec3.field_72450_a:D
+     318: dstore        42
+     320: aload         41
+     322: getfield      #321                // Field net/minecraft/util/Vec3.field_72448_b:D
+     325: dstore        44
+     327: aload         41
+     329: getfield      #324                // Field net/minecraft/util/Vec3.field_72449_c:D
+     332: dstore        46
+     334: ldc2_w        #325                // double 0.005d
+     337: dstore        48
+     339: getstatic     #330                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     342: dload         42
+     344: dload         48
+     346: dsub
+     347: dload         44
+     349: dload         48
+     351: dsub
+     352: dload         46
+     354: dload         48
+     356: dsub
+     357: dload         42
+     359: dload         48
+     361: dadd
+     362: dload         44
+     364: dload         48
+     366: dadd
+     367: dload         46
+     369: dload         48
+     371: dadd
+     372: invokevirtual #336                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.drawBox:(DDDDDD)V
+     375: return
+
+  private double myMap(double, double, double, double, double);
+    Code:
+       0: dload         5
+       2: dload_3
+       3: dsub
+       4: dstore        11
+       6: dload         9
+       8: dload         7
+      10: dsub
+      11: dstore        13
+      13: dload_1
+      14: dload_3
+      15: dsub
+      16: dload         11
+      18: ddiv
+      19: dstore        15
+      21: dload         7
+      23: dload         15
+      25: dload         13
+      27: dmul
+      28: dadd
+      29: dreturn
+
+  private net.minecraft.util.Vec3 getVectorWithPartialTicks(net.minecraft.entity.Entity, float);
+    Code:
+       0: aload_1
+       1: getfield      #381                // Field net/minecraft/entity/Entity.field_70169_q:D
+       4: aload_1
+       5: getfield      #384                // Field net/minecraft/entity/Entity.field_70165_t:D
+       8: aload_1
+       9: getfield      #381                // Field net/minecraft/entity/Entity.field_70169_q:D
+      12: dsub
+      13: fload_2
+      14: f2d
+      15: dmul
+      16: dadd
+      17: dstore_3
+      18: aload_1
+      19: getfield      #387                // Field net/minecraft/entity/Entity.field_70167_r:D
+      22: aload_1
+      23: getfield      #390                // Field net/minecraft/entity/Entity.field_70163_u:D
+      26: aload_1
+      27: getfield      #387                // Field net/minecraft/entity/Entity.field_70167_r:D
+      30: dsub
+      31: fload_2
+      32: f2d
+      33: dmul
+      34: dadd
+      35: dstore        5
+      37: aload_1
+      38: getfield      #393                // Field net/minecraft/entity/Entity.field_70166_s:D
+      41: aload_1
+      42: getfield      #396                // Field net/minecraft/entity/Entity.field_70161_v:D
+      45: aload_1
+      46: getfield      #393                // Field net/minecraft/entity/Entity.field_70166_s:D
+      49: dsub
+      50: fload_2
+      51: f2d
+      52: dmul
+      53: dadd
+      54: dstore        7
+      56: new           #309                // class net/minecraft/util/Vec3
+      59: dup
+      60: dload_3
+      61: dload         5
+      63: dload         7
+      65: invokespecial #315                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      68: areturn
+
+  static {};
+    Code:
+       0: ldc2_w        #400                // double 0.00115d
+       3: putstatic     #177                // Field MAIN_CALCULATED_VARIABLE:D
+       6: ldc2_w        #402                // double 100.0d
+       9: putstatic     #175                // Field MAIN_CALCULATED_RADIUS_MAX:D
+      12: ldc2_w        #404                // double 50.0d
+      15: putstatic     #187                // Field MAIN_CALCULATED_RADIUS_MID:D
+      18: ldc2_w        #406                // double 25.0d
+      21: putstatic     #193                // Field MAIN_CALCULATED_RADIUS_MIN:D
+      24: new           #218                // class java/awt/Color
+      27: dup
+      28: fconst_1
+      29: fconst_0
+      30: fconst_0
+      31: ldc_w         #408                // float 0.2f
+      34: invokespecial #410                // Method java/awt/Color."<init>":(FFFF)V
+      37: putstatic     #179                // Field color_zone_max:Ljava/awt/Color;
+      40: new           #218                // class java/awt/Color
+      43: dup
+      44: fconst_1
+      45: fconst_1
+      46: fconst_0
+      47: ldc_w         #411                // float 0.25f
+      50: invokespecial #410                // Method java/awt/Color."<init>":(FFFF)V
+      53: putstatic     #189                // Field color_zone_mid:Ljava/awt/Color;
+      56: new           #218                // class java/awt/Color
+      59: dup
+      60: fconst_0
+      61: fconst_1
+      62: fconst_0
+      63: ldc_w         #412                // float 0.3f
+      66: invokespecial #410                // Method java/awt/Color."<init>":(FFFF)V
+      69: putstatic     #195                // Field color_zone_min:Ljava/awt/Color;
+      72: ldc2_w        #413                // double 6.283185307179586d
+      75: putstatic     #256                // Field PI_TIMES_2:D
+      78: ldc2_w        #415                // double 180.0d
+      81: invokestatic  #419                // Method java/lang/Math.toRadians:(D)D
+      84: putstatic     #258                // Field RADIANS_180:D
+      87: return
+}

@@ -1,0 +1,377 @@
+Compiled from "HintsValidator.java"
+public class com.dimchig.bedwarsbro.stuff.HintsValidator {
+  public com.dimchig.bedwarsbro.stuff.HintsValidator();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean isPasswordCorrect();
+    Code:
+       0: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: ifnull        15
+       6: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       9: getfield      #28                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      12: ifnonnull     17
+      15: iconst_0
+      16: ireturn
+      17: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      20: getfield      #28                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      23: invokevirtual #34                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70005_c_:()Ljava/lang/String;
+      26: invokestatic  #38                 // Method com/dimchig/bedwarsbro/Main.isPropUserBanned:(Ljava/lang/String;)Z
+      29: ifeq          34
+      32: iconst_0
+      33: ireturn
+      34: invokestatic  #41                 // Method com/dimchig/bedwarsbro/Main.getPropModLastVersion:()Ljava/lang/String;
+      37: astore_0
+      38: aload_0
+      39: ifnull        56
+      42: ldc           #43                 // String 2.6
+      44: aload_0
+      45: invokevirtual #49                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      48: ifne          56
+      51: invokestatic  #54                 // Method com/dimchig/bedwarsbro/MyChatListener.sendUpdateModMessage:()V
+      54: iconst_0
+      55: ireturn
+      56: iconst_1
+      57: ireturn
+
+  public static boolean isBedScannerActive();
+    Code:
+       0: invokestatic  #59                 // Method isPasswordCorrect:()Z
+       3: ireturn
+
+  public static boolean isBedESPActive();
+    Code:
+       0: getstatic     #64                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BED_ESP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBedAutoToolActive();
+    Code:
+       0: getstatic     #72                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BED_AUTOTOOL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBedScannerChatMessage();
+    Code:
+       0: getstatic     #76                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BED_SCANNER_SEND_TEAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isRadarActive();
+    Code:
+       0: getstatic     #80                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isHintsRadarPlayersActive();
+    Code:
+       0: getstatic     #84                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_PLAYERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isRadarIconActive();
+    Code:
+       0: getstatic     #88                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_ICON:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isItemCounterActive();
+    Code:
+       0: getstatic     #92                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.ITEM_COUNTER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBlockCounterActive();
+    Code:
+       0: getstatic     #96                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.ITEM_COUNTER_BLOCKS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isFinderActive();
+    Code:
+       0: invokestatic  #59                 // Method isPasswordCorrect:()Z
+       3: ireturn
+
+  public static boolean isResourceFinderActive();
+    Code:
+       0: invokestatic  #59                 // Method isPasswordCorrect:()Z
+       3: ireturn
+
+  public static boolean isWinEmoteActive();
+    Code:
+       0: getstatic     #102                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.WIN_EMOTE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isMinimapActive();
+    Code:
+       0: getstatic     #106                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.MINIMAP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isParticlesActive();
+    Code:
+       0: getstatic     #110                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.CUSTOM_PARTICLES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isPotionEffectsTrackerActive();
+    Code:
+       0: getstatic     #114                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.POTION_TRACKER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isPotionEffectsTrackerSoundsActive();
+    Code:
+       0: getstatic     #118                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.POTION_TRACKER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isDangerAlertActive();
+    Code:
+       0: getstatic     #122                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.DANGER_ALERT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isAutoSprintActive();
+    Code:
+       0: getstatic     #126                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.AUTO_SPRINT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isAutoWaterDropActive();
+    Code:
+       0: getstatic     #130                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.AUTO_WATER_DROP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBedwarsMeowActive();
+    Code:
+       0: getstatic     #134                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BEDWARS_MEOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBedwarsMeowColorsActive();
+    Code:
+       0: getstatic     #138                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BEDWARS_MEOW_WITH_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isBetterShopActive();
+    Code:
+       0: getstatic     #142                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BETTER_SHOP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isParticleTrailActive();
+    Code:
+       0: getstatic     #146                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.PARTICLE_TRAIL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+
+  public static boolean isParticleTrailRainbowActive();
+    Code:
+       0: getstatic     #150                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.PARTICLE_TRAIL_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+
+  public static boolean isInvulnerableTimerActive();
+    Code:
+       0: getstatic     #154                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.INVULNERABLE_TIMER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isInvulnerableTimerSoundsActive();
+    Code:
+       0: getstatic     #158                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.INVULNERABLE_TIMER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isNamePlateActive();
+    Code:
+       0: getstatic     #162                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.NAMEPLATE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+
+  public static boolean isNamePlateRainbowActive();
+    Code:
+       0: getstatic     #166                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.NAMEPLATE_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+
+  public static boolean isResourcesHologramActive();
+    Code:
+       0: getstatic     #170                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RESOURCES_HOLOGRAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+
+  public static boolean isRadarChatMessage();
+    Code:
+       0: getstatic     #174                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static boolean isCrosshairBlocksActive();
+    Code:
+       0: getstatic     #178                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.CROSSHAIR_BLOCKS_COUNT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ifeq          19
+       9: invokestatic  #59                 // Method isPasswordCorrect:()Z
+      12: ifeq          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static int getRainbowSpeed();
+    Code:
+       0: getstatic     #183                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_SPEED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #187                // Method com/dimchig/bedwarsbro/Main.getConfigInt:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)I
+       6: ireturn
+
+  public static java.lang.String getNamePlateCustomColor();
+    Code:
+       0: getstatic     #191                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.NAMEPLATE_RAINBOW_CONSTANT_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #195                // Method com/dimchig/bedwarsbro/Main.getConfigString:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Ljava/lang/String;
+       6: areturn
+
+  public static boolean getNamePlateTeamColor();
+    Code:
+       0: getstatic     #199                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.NAMEPLATE_TEAM_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #68                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: ireturn
+}

@@ -1,0 +1,1203 @@
+Compiled from "Main.java"
+public final class com.dimchig.bedwarsbro.Main$CONFIG_MSG extends java.lang.Enum<com.dimchig.bedwarsbro.Main$CONFIG_MSG> {
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ENABLE_BETTER_CHAT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ENABLE_BETTER_CHAT_STATISTIC_PREFIX;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG SCOREBOARD_ENGLISH;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG AUTO_SPRINT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_FRAME;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_X;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_Y;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_SIZE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_ADDITIONAL_INFORMTAION;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_SHOW_HEIGHT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MINIMAP_HIDE_PLAYERS_ON_SHIFT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR_PLAYERS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR_ICON;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR_MESSAGES;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR_RANGE_SECOND;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RADAR_RANGE_FIRST;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_ESP;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_AUTOTOOL;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_SCANNER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_SCANNER_ANIMATION;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_SCANNER_ANIMATION_DELAY;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BED_SCANNER_SEND_TEAM;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG PLAYER_FINDER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ITEM_COUNTER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ITEM_COUNTER_BLOCKS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BEDWARS_MEOW;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BEDWARS_MEOW_WITH_COLORS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG POTION_TRACKER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG POTION_TRACKER_SOUNDS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG DANGER_ALERT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG DANGER_ALERT_SOUND;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS_GAME_TIME;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS_ADVANCED;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS_POSITION;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS_TIMELINE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG GENERATOR_TIMERS_TIMELINE_WIDTH;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BETTER_SHOP;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG REMOVE_BUY_MESSAGE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH_HEIGHT_TRESHOLD;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH_FALL_CHECK;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH_HEALTH_TRESHOLD;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH_HEALTH_CHECK_NEARBY;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ZERO_DEATH_WRITE_IN_CHAT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ROTATE_BIND_DEGREES;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG ROTATE_BIND_SPEED;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG NAMEPLATE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG NAMEPLATE_RAINBOW;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG NAMEPLATE_RAINBOW_CONSTANT_COLOR;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG NAMEPLATE_TEAM_COLOR;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG CUSTOM_PARTICLES;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG PARTICLE_TRAIL;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG PARTICLE_TRAIL_RAINBOW;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_SPEED;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_MESSAGE_COMMAND;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_MESSAGE_MODE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_MESSAGE_GLOBAL;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_MESSAGE_COLORS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RAINBOW_MESSAGE_REPLACE_CHARS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG WIN_EMOTE;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG INVULNERABLE_TIMER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG INVULNERABLE_TIMER_SOUNDS;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BRIDGE_AUTOANGLE_PITCH;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BRIDGE_AUTOANGLE_MESSAGES;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG AUTO_WATER_DROP;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG RESOURCES_HOLOGRAM;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG MAP_AUTO_SELECTER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG CROSSHAIR_BLOCKS_COUNT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG TAKE_BLOCKS_FROM_MAX_SLOT;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG PEARL_PREDICTION;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG FIREBALL_PREDICTION;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG FIREBALL_SPREAD;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG FIREBALL_SPREAD_OFFSET_X;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG NICK_CHANGER;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG AUTO_LOGIN_PWD;
+
+  public static final com.dimchig.bedwarsbro.Main$CONFIG_MSG BETTER_TAB_CROSSED_NICKNAMES;
+
+  public final int id;
+
+  public final int sort_idx;
+
+  public final java.lang.String text;
+
+  private static final com.dimchig.bedwarsbro.Main$CONFIG_MSG[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.Main$CONFIG_MSG[] values();
+    Code:
+       0: getstatic     #100                // Field $VALUES:[Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokevirtual #105                // Method "[Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;".clone:()Ljava/lang/Object;
+       6: checkcast     #101                // class "[Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.Main$CONFIG_MSG valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+       2: aload_0
+       3: invokestatic  #110                // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+       9: areturn
+
+  private com.dimchig.bedwarsbro.Main$CONFIG_MSG(int, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #116                // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: iload_3
+       8: putfield      #118                // Field id:I
+      11: aload_0
+      12: invokestatic  #122                // Method com/dimchig/bedwarsbro/Main.access$000:()I
+      15: putfield      #124                // Field sort_idx:I
+      18: invokestatic  #127                // Method com/dimchig/bedwarsbro/Main.access$008:()I
+      21: pop
+      22: ldc           #128                // int 57344
+      24: aload_0
+      25: getfield      #124                // Field sort_idx:I
+      28: iadd
+      29: istore        5
+      31: new           #130                // class java/lang/StringBuilder
+      34: dup
+      35: invokespecial #133                // Method java/lang/StringBuilder."<init>":()V
+      38: ldc           #135                // String &0
+      40: invokevirtual #139                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      43: iload         5
+      45: i2c
+      46: invokevirtual #142                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      49: ldc           #144                // String &f
+      51: invokevirtual #139                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      54: aload         4
+      56: invokevirtual #139                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: invokevirtual #148                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      62: astore        6
+      64: aload_0
+      65: aload         6
+      67: invokestatic  #154                // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+      70: putfield      #156                // Field text:Ljava/lang/String;
+      73: return
+
+  public java.lang.String getName();
+    Code:
+       0: aload_0
+       1: getfield      #156                // Field text:Ljava/lang/String;
+       4: iconst_3
+       5: invokevirtual #166                // Method java/lang/String.substring:(I)Ljava/lang/String;
+       8: astore_1
+       9: aload_1
+      10: aload_1
+      11: invokevirtual #169                // Method java/lang/String.length:()I
+      14: iconst_1
+      15: isub
+      16: invokevirtual #173                // Method java/lang/String.charAt:(I)C
+      19: bipush        42
+      21: if_icmpne     36
+      24: aload_1
+      25: iconst_0
+      26: aload_1
+      27: invokevirtual #169                // Method java/lang/String.length:()I
+      30: iconst_3
+      31: isub
+      32: invokevirtual #176                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      35: astore_1
+      36: aload_1
+      37: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+       3: dup
+       4: ldc           #179                // String ENABLE_BETTER_CHAT
+       6: iconst_0
+       7: iconst_2
+       8: ldc           #181                // String &e?????????? ???
+      10: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      13: putstatic     #185                // Field ENABLE_BETTER_CHAT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      16: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+      19: dup
+      20: ldc           #186                // String ENABLE_BETTER_CHAT_STATISTIC_PREFIX
+      22: iconst_1
+      23: bipush        47
+      25: ldc           #188                // String &e?????????? ??? &7? &f?????????? ? ?????? ?????????
+      27: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      30: putstatic     #190                // Field ENABLE_BETTER_CHAT_STATISTIC_PREFIX:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      33: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+      36: dup
+      37: ldc           #191                // String SCOREBOARD_ENGLISH
+      39: iconst_2
+      40: bipush        55
+      42: ldc           #193                // String &eEnglish scoreboard &7(??????? ?? ????.)
+      44: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      47: putstatic     #195                // Field SCOREBOARD_ENGLISH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      50: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+      53: dup
+      54: ldc           #196                // String AUTO_SPRINT
+      56: iconst_3
+      57: iconst_3
+      58: ldc           #198                // String ???? &d?????? &7(?????? ???)
+      60: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      63: putstatic     #200                // Field AUTO_SPRINT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      66: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+      69: dup
+      70: ldc           #201                // String MINIMAP
+      72: iconst_4
+      73: iconst_4
+      74: ldc           #203                // String &6?????????
+      76: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      79: putstatic     #205                // Field MINIMAP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      82: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+      85: dup
+      86: ldc           #206                // String MINIMAP_FRAME
+      88: iconst_5
+      89: bipush        90
+      91: ldc           #208                // String &6????????? &7? &f?????
+      93: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+      96: putstatic     #210                // Field MINIMAP_FRAME:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      99: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     102: dup
+     103: ldc           #211                // String MINIMAP_X
+     105: bipush        6
+     107: iconst_5
+     108: ldc           #213                // String &6????????? &7? &cX &7????????? ?? ??????????? <-->&c*
+     110: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     113: putstatic     #215                // Field MINIMAP_X:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     116: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     119: dup
+     120: ldc           #216                // String MINIMAP_Y
+     122: bipush        7
+     124: bipush        6
+     126: ldc           #218                // String &6????????? &7? &bY &7????????? ?? ????????? ||
+     128: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     131: putstatic     #220                // Field MINIMAP_Y:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     134: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     137: dup
+     138: ldc           #221                // String MINIMAP_SIZE
+     140: bipush        8
+     142: bipush        7
+     144: ldc           #223                // String &6????????? &7? &f??????
+     146: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     149: putstatic     #225                // Field MINIMAP_SIZE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     152: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     155: dup
+     156: ldc           #226                // String MINIMAP_ADDITIONAL_INFORMTAION
+     158: bipush        9
+     160: bipush        68
+     162: ldc           #228                // String &6????????? &7? &f??? ???? ??? ???????&c*
+     164: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     167: putstatic     #230                // Field MINIMAP_ADDITIONAL_INFORMTAION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     170: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     173: dup
+     174: ldc           #231                // String MINIMAP_SHOW_HEIGHT
+     176: bipush        10
+     178: bipush        8
+     180: ldc           #233                // String &6????????? &7? &f?????????? ??????? ? ??????
+     182: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     185: putstatic     #235                // Field MINIMAP_SHOW_HEIGHT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     188: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     191: dup
+     192: ldc           #236                // String MINIMAP_HIDE_PLAYERS_ON_SHIFT
+     194: bipush        11
+     196: bipush        49
+     198: ldc           #238                // String &6????????? &7? &f?????? ??????? ?? ?????&c*
+     200: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     203: putstatic     #240                // Field MINIMAP_HIDE_PLAYERS_ON_SHIFT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     206: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     209: dup
+     210: ldc           #241                // String RADAR
+     212: bipush        12
+     214: bipush        9
+     216: ldc           #243                // String &a?????
+     218: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     221: putstatic     #245                // Field RADAR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     224: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     227: dup
+     228: ldc           #246                // String RADAR_PLAYERS
+     230: bipush        13
+     232: bipush        60
+     234: ldc           #248                // String &a????? &7? &f????? ???????&c*
+     236: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     239: putstatic     #250                // Field RADAR_PLAYERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     242: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     245: dup
+     246: ldc           #251                // String RADAR_ICON
+     248: bipush        14
+     250: bipush        57
+     252: ldc           #253                // String &a????? &7? &f?????????? ??????&c*
+     254: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     257: putstatic     #255                // Field RADAR_ICON:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     260: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     263: dup
+     264: ldc_w         #256                // String RADAR_MESSAGES
+     267: bipush        15
+     269: bipush        10
+     271: ldc_w         #258                // String &a????? &7? &f?????????? ????????? ?????????&c*
+     274: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     277: putstatic     #260                // Field RADAR_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     280: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     283: dup
+     284: ldc_w         #261                // String RADAR_RANGE_SECOND
+     287: bipush        16
+     289: bipush        83
+     291: ldc_w         #263                // String &a????? &7? &f?????? ???????????? ?? ???&c*
+     294: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     297: putstatic     #265                // Field RADAR_RANGE_SECOND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     300: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     303: dup
+     304: ldc_w         #266                // String RADAR_RANGE_FIRST
+     307: bipush        17
+     309: bipush        84
+     311: ldc_w         #268                // String &a????? &7? &f?????? ???????????? ?? ???????&c*
+     314: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     317: putstatic     #270                // Field RADAR_RANGE_FIRST:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     320: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     323: dup
+     324: ldc_w         #271                // String BED_ESP
+     327: bipush        18
+     329: bipush        56
+     331: ldc_w         #273                // String &b????????? ???????? &7(bed ESP)
+     334: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     337: putstatic     #275                // Field BED_ESP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     340: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     343: dup
+     344: ldc_w         #276                // String BED_AUTOTOOL
+     347: bipush        19
+     349: bipush        63
+     351: ldc_w         #278                // String &b??????? ??????? &7? &f????????? ????????????&c*
+     354: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     357: putstatic     #280                // Field BED_AUTOTOOL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     360: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     363: dup
+     364: ldc_w         #281                // String BED_SCANNER
+     367: bipush        20
+     369: bipush        12
+     371: ldc_w         #283                // String &b?????? ???????&c*
+     374: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     377: putstatic     #285                // Field BED_SCANNER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     380: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     383: dup
+     384: ldc_w         #286                // String BED_SCANNER_ANIMATION
+     387: bipush        21
+     389: bipush        13
+     391: ldc_w         #288                // String &b?????? ??????? &7? &f???????? ?? ?????&c*
+     394: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     397: putstatic     #290                // Field BED_SCANNER_ANIMATION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     400: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     403: dup
+     404: ldc_w         #291                // String BED_SCANNER_ANIMATION_DELAY
+     407: bipush        22
+     409: bipush        14
+     411: ldc_w         #293                // String &b?????? ??????? &7? &f???????? ???????? (????????????)
+     414: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     417: putstatic     #295                // Field BED_SCANNER_ANIMATION_DELAY:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     420: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     423: dup
+     424: ldc_w         #296                // String BED_SCANNER_SEND_TEAM
+     427: bipush        23
+     429: bipush        72
+     431: ldc_w         #298                // String &b?????? ??????? &7? &f?????????? ????????? ?????????&c*
+     434: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     437: putstatic     #300                // Field BED_SCANNER_SEND_TEAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     440: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     443: dup
+     444: ldc_w         #301                // String PLAYER_FINDER
+     447: bipush        24
+     449: bipush        15
+     451: ldc_w         #303                // String &9????? ???????&c*
+     454: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     457: putstatic     #305                // Field PLAYER_FINDER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     460: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     463: dup
+     464: ldc_w         #306                // String ITEM_COUNTER
+     467: bipush        25
+     469: bipush        17
+     471: ldc_w         #308                // String &f?????????? &a????????? &f? &b??????? &f? ???? ??????
+     474: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     477: putstatic     #310                // Field ITEM_COUNTER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     480: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     483: dup
+     484: ldc_w         #311                // String ITEM_COUNTER_BLOCKS
+     487: bipush        26
+     489: bipush        69
+     491: ldc_w         #313                // String &f?????????? &a?????? &f? ???? ?????? (???????)
+     494: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     497: putstatic     #315                // Field ITEM_COUNTER_BLOCKS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     500: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     503: dup
+     504: ldc_w         #316                // String BEDWARS_MEOW
+     507: bipush        27
+     509: bipush        18
+     511: ldc_w         #318                // String &eMeow &7? &f????-????????? ????? &c????&f, &e??????&f, &a??????? &f? &d????????&c*
+     514: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     517: putstatic     #320                // Field BEDWARS_MEOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     520: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     523: dup
+     524: ldc_w         #321                // String BEDWARS_MEOW_WITH_COLORS
+     527: bipush        28
+     529: bipush        19
+     531: ldc_w         #323                // String &eMeow &7? &f???????????? ????? &7(?????? ??? &c?&6?&e?&a?&b?&9?&d?&c?&6?&7)
+     534: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     537: putstatic     #325                // Field BEDWARS_MEOW_WITH_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     540: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     543: dup
+     544: ldc_w         #326                // String POTION_TRACKER
+     547: bipush        29
+     549: bipush        21
+     551: ldc_w         #328                // String &a??????? &f?? ????? &7? &f????????????&c*
+     554: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     557: putstatic     #330                // Field POTION_TRACKER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     560: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     563: dup
+     564: ldc_w         #331                // String POTION_TRACKER_SOUNDS
+     567: bipush        30
+     569: bipush        22
+     571: ldc_w         #333                // String &a??????? &f?? ????? &7? &f?????&c*
+     574: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     577: putstatic     #335                // Field POTION_TRACKER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     580: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     583: dup
+     584: ldc_w         #336                // String DANGER_ALERT
+     587: bipush        31
+     589: bipush        23
+     591: ldc_w         #338                // String ?????????????? ??? &6??????? &f? &c???&c*
+     594: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     597: putstatic     #340                // Field DANGER_ALERT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     600: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     603: dup
+     604: ldc_w         #341                // String DANGER_ALERT_SOUND
+     607: bipush        32
+     609: bipush        24
+     611: ldc_w         #343                // String ?????????????? ??? &6??????? &f? &c??? &7? &f?????
+     614: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     617: putstatic     #345                // Field DANGER_ALERT_SOUND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     620: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     623: dup
+     624: ldc_w         #346                // String GENERATOR_TIMERS
+     627: bipush        33
+     629: bipush        50
+     631: ldc_w         #348                // String &6??????? ??? ???????????
+     634: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     637: putstatic     #350                // Field GENERATOR_TIMERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     640: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     643: dup
+     644: ldc_w         #351                // String GENERATOR_TIMERS_GAME_TIME
+     647: bipush        34
+     649: bipush        61
+     651: ldc_w         #353                // String &6??????? ??? ??????????? &7? &f????? ????? ????
+     654: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     657: putstatic     #355                // Field GENERATOR_TIMERS_GAME_TIME:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     660: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     663: dup
+     664: ldc_w         #356                // String GENERATOR_TIMERS_ADVANCED
+     667: bipush        35
+     669: bipush        51
+     671: ldc_w         #358                // String &6??????? ??? ??????????? &7? &f??????????? ??????????&c*
+     674: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     677: putstatic     #360                // Field GENERATOR_TIMERS_ADVANCED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     680: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     683: dup
+     684: ldc_w         #361                // String GENERATOR_TIMERS_POSITION
+     687: bipush        36
+     689: bipush        52
+     691: ldc_w         #363                // String &6??????? ??? ??????????? &7? &f??????? ???????&c*
+     694: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     697: putstatic     #365                // Field GENERATOR_TIMERS_POSITION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     700: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     703: dup
+     704: ldc_w         #366                // String GENERATOR_TIMERS_TIMELINE
+     707: bipush        37
+     709: bipush        53
+     711: ldc_w         #368                // String &6??????? ??? ??????????? &7? &f???????? ????&c*
+     714: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     717: putstatic     #370                // Field GENERATOR_TIMERS_TIMELINE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     720: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     723: dup
+     724: ldc_w         #371                // String GENERATOR_TIMERS_TIMELINE_WIDTH
+     727: bipush        38
+     729: bipush        54
+     731: ldc_w         #373                // String &6??????? ??? ??????????? &7? &f???????? ???? &7? &f?????? ? &e?????????&c*
+     734: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     737: putstatic     #375                // Field GENERATOR_TIMERS_TIMELINE_WIDTH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     740: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     743: dup
+     744: ldc_w         #376                // String BETTER_SHOP
+     747: bipush        39
+     749: bipush        25
+     751: ldc_w         #378                // String &e??????? &7? &f?????????? ??????&c&l*
+     754: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     757: putstatic     #380                // Field BETTER_SHOP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     760: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     763: dup
+     764: ldc_w         #381                // String REMOVE_BUY_MESSAGE
+     767: bipush        40
+     769: bipush        26
+     771: ldc_w         #383                // String &e??????? &7? &f?????? ????????? ??? ???????
+     774: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     777: putstatic     #385                // Field REMOVE_BUY_MESSAGE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     780: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     783: dup
+     784: ldc_w         #386                // String ZERO_DEATH
+     787: bipush        41
+     789: bipush        74
+     791: ldc_w         #388                // String &aZero &cDeath &f(???? /leave /rejoin)
+     794: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     797: putstatic     #390                // Field ZERO_DEATH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     800: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     803: dup
+     804: ldc_w         #391                // String ZERO_DEATH_HEIGHT_TRESHOLD
+     807: bipush        42
+     809: bipush        75
+     811: ldc_w         #393                // String &aZero &cDeath &7? &f?????????? ?????? ????? ?? ???????&c*
+     814: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     817: putstatic     #395                // Field ZERO_DEATH_HEIGHT_TRESHOLD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     820: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     823: dup
+     824: ldc_w         #396                // String ZERO_DEATH_FALL_CHECK
+     827: bipush        43
+     829: bipush        76
+     831: ldc_w         #398                // String &aZero &cDeath &7? &f?????? ?? ???????????? ????? ?? ???????&c*
+     834: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     837: putstatic     #400                // Field ZERO_DEATH_FALL_CHECK:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     840: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     843: dup
+     844: ldc_w         #401                // String ZERO_DEATH_HEALTH_TRESHOLD
+     847: bipush        44
+     849: bipush        77
+     851: ldc_w         #403                // String &aZero &cDeath &7? &f??? ??????? ????????&c*
+     854: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     857: putstatic     #405                // Field ZERO_DEATH_HEALTH_TRESHOLD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     860: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     863: dup
+     864: ldc_w         #406                // String ZERO_DEATH_HEALTH_CHECK_NEARBY
+     867: bipush        45
+     869: bipush        79
+     871: ldc_w         #408                // String &aZero &cDeath &7? &f??? ??????? ???????? &7? &a????????? ?????????&c*
+     874: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     877: putstatic     #410                // Field ZERO_DEATH_HEALTH_CHECK_NEARBY:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     880: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     883: dup
+     884: ldc_w         #411                // String ZERO_DEATH_WRITE_IN_CHAT
+     887: bipush        46
+     889: bipush        78
+     891: ldc_w         #413                // String &aZero &cDeath &7? &f?????? ? ???&c*
+     894: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     897: putstatic     #415                // Field ZERO_DEATH_WRITE_IN_CHAT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     900: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     903: dup
+     904: ldc_w         #416                // String ROTATE_BIND_DEGREES
+     907: bipush        47
+     909: bipush        81
+     911: ldc_w         #418                // String &f???? ?? &c???????? &7? &f???? ????????&c*
+     914: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     917: putstatic     #420                // Field ROTATE_BIND_DEGREES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     920: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     923: dup
+     924: ldc_w         #421                // String ROTATE_BIND_SPEED
+     927: bipush        48
+     929: bipush        82
+     931: ldc_w         #423                // String &f???? ?? &c???????? &7? &f???????? ????????&c*
+     934: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     937: putstatic     #425                // Field ROTATE_BIND_SPEED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     940: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     943: dup
+     944: ldc_w         #426                // String NAMEPLATE
+     947: bipush        49
+     949: bipush        27
+     951: ldc_w         #428                // String &f??? ?? 3-??? ????
+     954: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     957: putstatic     #430                // Field NAMEPLATE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     960: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     963: dup
+     964: ldc_w         #431                // String NAMEPLATE_RAINBOW
+     967: bipush        50
+     969: bipush        28
+     971: ldc_w         #433                // String &f??? ?? 3-??? ???? &7? &f&c?&e?&a?&b?&9?&d?&c?&e? &f???
+     974: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     977: putstatic     #435                // Field NAMEPLATE_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     980: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+     983: dup
+     984: ldc_w         #436                // String NAMEPLATE_RAINBOW_CONSTANT_COLOR
+     987: bipush        51
+     989: bipush        29
+     991: ldc_w         #438                // String &f??? ?? 3-??? ???? &7? &f?????????? ???? &7(? ??????? hex)&c&l*
+     994: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+     997: putstatic     #440                // Field NAMEPLATE_RAINBOW_CONSTANT_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1000: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1003: dup
+    1004: ldc_w         #441                // String NAMEPLATE_TEAM_COLOR
+    1007: bipush        52
+    1009: bipush        80
+    1011: ldc_w         #443                // String &f??? ?? 3-??? ???? &7? &f?????????? ???? ???????&c*
+    1014: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1017: putstatic     #445                // Field NAMEPLATE_TEAM_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1020: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1023: dup
+    1024: ldc_w         #446                // String CUSTOM_PARTICLES
+    1027: bipush        53
+    1029: bipush        30
+    1031: ldc_w         #448                // String &f???????????? &c?&e?&a?&b?&9?&d?&c?&e?&c*
+    1034: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1037: putstatic     #450                // Field CUSTOM_PARTICLES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1040: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1043: dup
+    1044: ldc_w         #451                // String PARTICLE_TRAIL
+    1047: bipush        54
+    1049: bipush        31
+    1051: ldc_w         #453                // String &f???? ?? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7(?? ????? ????)
+    1054: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1057: putstatic     #455                // Field PARTICLE_TRAIL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1060: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1063: dup
+    1064: ldc_w         #456                // String PARTICLE_TRAIL_RAINBOW
+    1067: bipush        55
+    1069: bipush        32
+    1071: ldc_w         #458                // String &f???? ?? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f&c?&e?&a?&b?&9?&d?&c?&e? &f????????
+    1074: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1077: putstatic     #460                // Field PARTICLE_TRAIL_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1080: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1083: dup
+    1084: ldc_w         #461                // String RAINBOW_SPEED
+    1087: bipush        56
+    1089: bipush        33
+    1091: ldc_w         #463                // String &f???????? ??????????? &c?&e?&a?&b?&9?&d? &f
+    1094: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1097: putstatic     #465                // Field RAINBOW_SPEED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1100: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1103: dup
+    1104: ldc_w         #466                // String RAINBOW_MESSAGE_COMMAND
+    1107: bipush        57
+    1109: bipush        34
+    1111: ldc_w         #468                // String ???????????? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f??????? ? ???? &7(?????? ??? &fLEGEND&7)&c*
+    1114: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1117: putstatic     #470                // Field RAINBOW_MESSAGE_COMMAND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1120: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1123: dup
+    1124: ldc_w         #471                // String RAINBOW_MESSAGE_MODE
+    1127: bipush        58
+    1129: bipush        35
+    1131: ldc_w         #473                // String ???????????? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f?????&c*
+    1134: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1137: putstatic     #475                // Field RAINBOW_MESSAGE_MODE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1140: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1143: dup
+    1144: ldc_w         #476                // String RAINBOW_MESSAGE_GLOBAL
+    1147: bipush        59
+    1149: bipush        36
+    1151: ldc_w         #478                // String ???????????? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f?????? ? ?????????? ???
+    1154: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1157: putstatic     #480                // Field RAINBOW_MESSAGE_GLOBAL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1160: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1163: dup
+    1164: ldc_w         #481                // String RAINBOW_MESSAGE_COLORS
+    1167: bipush        60
+    1169: bipush        37
+    1171: ldc_w         #483                // String ???????????? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f???????? ???????&c*
+    1174: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1177: putstatic     #485                // Field RAINBOW_MESSAGE_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1180: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1183: dup
+    1184: ldc_w         #486                // String RAINBOW_MESSAGE_REPLACE_CHARS
+    1187: bipush        61
+    1189: bipush        38
+    1191: ldc_w         #488                // String ???????????? &c?&e?&a?&b?&9?&d?&c?&e?&a? &7? &f???????? ??????
+    1194: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1197: putstatic     #490                // Field RAINBOW_MESSAGE_REPLACE_CHARS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1200: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1203: dup
+    1204: ldc_w         #491                // String WIN_EMOTE
+    1207: bipush        62
+    1209: bipush        39
+    1211: ldc_w         #493                // String &c??????? &7? &f???????? ??? ??????? ???????&c&l*
+    1214: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1217: putstatic     #495                // Field WIN_EMOTE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1220: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1223: dup
+    1224: ldc_w         #496                // String INVULNERABLE_TIMER
+    1227: bipush        63
+    1229: bipush        40
+    1231: ldc_w         #498                // String &e????? ???????????? ???????&c&l* &7(????? ??????)
+    1234: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1237: putstatic     #500                // Field INVULNERABLE_TIMER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1240: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1243: dup
+    1244: ldc_w         #501                // String INVULNERABLE_TIMER_SOUNDS
+    1247: bipush        64
+    1249: bipush        41
+    1251: ldc_w         #503                // String &e????? ???????????? ??????? &7? &f?????
+    1254: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1257: putstatic     #505                // Field INVULNERABLE_TIMER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1260: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1263: dup
+    1264: ldc_w         #506                // String BRIDGE_AUTOANGLE_PITCH
+    1267: bipush        65
+    1269: bipush        43
+    1271: ldc_w         #508                // String &a???????? ??? GodBridge &7? &f?????? ?? ????????? &7(45?, &a76?&7)&c*
+    1274: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1277: putstatic     #510                // Field BRIDGE_AUTOANGLE_PITCH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1280: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1283: dup
+    1284: ldc_w         #511                // String BRIDGE_AUTOANGLE_MESSAGES
+    1287: bipush        66
+    1289: bipush        44
+    1291: ldc_w         #513                // String &a???????? ??? GodBridge &7? &f???????? ? ??? ?????????
+    1294: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1297: putstatic     #515                // Field BRIDGE_AUTOANGLE_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1300: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1303: dup
+    1304: ldc_w         #516                // String AUTO_WATER_DROP
+    1307: bipush        67
+    1309: bipush        45
+    1311: ldc_w         #518                // String &b???? WaterDrop &7(??? ???????? ????? ???? ??? ????)
+    1314: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1317: putstatic     #520                // Field AUTO_WATER_DROP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1320: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1323: dup
+    1324: ldc_w         #521                // String RESOURCES_HOLOGRAM
+    1327: bipush        68
+    1329: bipush        46
+    1331: ldc_w         #523                // String &f?????????? ??? ?????????
+    1334: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1337: putstatic     #525                // Field RESOURCES_HOLOGRAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1340: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1343: dup
+    1344: ldc_w         #526                // String MAP_AUTO_SELECTER
+    1347: bipush        69
+    1349: bipush        48
+    1351: ldc_w         #528                // String &f??????? ????? &7(?????? ??? &fLEGEND&7)
+    1354: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1357: putstatic     #530                // Field MAP_AUTO_SELECTER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1360: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1363: dup
+    1364: ldc_w         #531                // String CROSSHAIR_BLOCKS_COUNT
+    1367: bipush        70
+    1369: bipush        64
+    1371: ldc_w         #533                // String &f?????????? ?????? ????? ? ????????
+    1374: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1377: putstatic     #535                // Field CROSSHAIR_BLOCKS_COUNT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1380: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1383: dup
+    1384: ldc_w         #536                // String TAKE_BLOCKS_FROM_MAX_SLOT
+    1387: bipush        71
+    1389: bipush        65
+    1391: ldc_w         #538                // String &f????? ????? ?? ????????????? ????? ??????
+    1394: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1397: putstatic     #540                // Field TAKE_BLOCKS_FROM_MAX_SLOT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1400: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1403: dup
+    1404: ldc_w         #541                // String PEARL_PREDICTION
+    1407: bipush        72
+    1409: bipush        66
+    1411: ldc_w         #543                // String &f?????????? ?????-?????
+    1414: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1417: putstatic     #545                // Field PEARL_PREDICTION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1420: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1423: dup
+    1424: ldc_w         #546                // String FIREBALL_PREDICTION
+    1427: bipush        73
+    1429: bipush        67
+    1431: ldc_w         #548                // String &f?????????? &6????????&c*
+    1434: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1437: putstatic     #550                // Field FIREBALL_PREDICTION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1440: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1443: dup
+    1444: ldc_w         #551                // String FIREBALL_SPREAD
+    1447: bipush        74
+    1449: bipush        85
+    1451: ldc_w         #553                // String &f??????? &6????????&c*
+    1454: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1457: putstatic     #555                // Field FIREBALL_SPREAD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1460: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1463: dup
+    1464: ldc_w         #556                // String FIREBALL_SPREAD_OFFSET_X
+    1467: bipush        75
+    1469: bipush        86
+    1471: ldc_w         #558                // String &f??????? &6????????&7? &f???????? ?? ???? ???????? ?????&c*
+    1474: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1477: putstatic     #560                // Field FIREBALL_SPREAD_OFFSET_X:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1480: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1483: dup
+    1484: ldc_w         #561                // String NICK_CHANGER
+    1487: bipush        76
+    1489: bipush        71
+    1491: ldc_w         #563                // String &f??? &7? &f???????? ?? ???? &c(?????? ? ????)
+    1494: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1497: putstatic     #565                // Field NICK_CHANGER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1500: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1503: dup
+    1504: ldc_w         #566                // String AUTO_LOGIN_PWD
+    1507: bipush        77
+    1509: bipush        73
+    1511: ldc_w         #568                // String &f????????? &7(?? ???? ?????? ??????)&7? &f???? ?????? /l &b****
+    1514: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1517: putstatic     #570                // Field AUTO_LOGIN_PWD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1520: new           #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1523: dup
+    1524: ldc_w         #571                // String BETTER_TAB_CROSSED_NICKNAMES
+    1527: bipush        78
+    1529: bipush        88
+    1531: ldc_w         #573                // String &f?????????? ??? (??????????? ???? ????? ? ??????????? ??? ??? ???????)
+    1534: invokespecial #183                // Method "<init>":(Ljava/lang/String;IILjava/lang/String;)V
+    1537: putstatic     #575                // Field BETTER_TAB_CROSSED_NICKNAMES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1540: bipush        79
+    1542: anewarray     #2                  // class com/dimchig/bedwarsbro/Main$CONFIG_MSG
+    1545: dup
+    1546: iconst_0
+    1547: getstatic     #185                // Field ENABLE_BETTER_CHAT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1550: aastore
+    1551: dup
+    1552: iconst_1
+    1553: getstatic     #190                // Field ENABLE_BETTER_CHAT_STATISTIC_PREFIX:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1556: aastore
+    1557: dup
+    1558: iconst_2
+    1559: getstatic     #195                // Field SCOREBOARD_ENGLISH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1562: aastore
+    1563: dup
+    1564: iconst_3
+    1565: getstatic     #200                // Field AUTO_SPRINT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1568: aastore
+    1569: dup
+    1570: iconst_4
+    1571: getstatic     #205                // Field MINIMAP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1574: aastore
+    1575: dup
+    1576: iconst_5
+    1577: getstatic     #210                // Field MINIMAP_FRAME:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1580: aastore
+    1581: dup
+    1582: bipush        6
+    1584: getstatic     #215                // Field MINIMAP_X:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1587: aastore
+    1588: dup
+    1589: bipush        7
+    1591: getstatic     #220                // Field MINIMAP_Y:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1594: aastore
+    1595: dup
+    1596: bipush        8
+    1598: getstatic     #225                // Field MINIMAP_SIZE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1601: aastore
+    1602: dup
+    1603: bipush        9
+    1605: getstatic     #230                // Field MINIMAP_ADDITIONAL_INFORMTAION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1608: aastore
+    1609: dup
+    1610: bipush        10
+    1612: getstatic     #235                // Field MINIMAP_SHOW_HEIGHT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1615: aastore
+    1616: dup
+    1617: bipush        11
+    1619: getstatic     #240                // Field MINIMAP_HIDE_PLAYERS_ON_SHIFT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1622: aastore
+    1623: dup
+    1624: bipush        12
+    1626: getstatic     #245                // Field RADAR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1629: aastore
+    1630: dup
+    1631: bipush        13
+    1633: getstatic     #250                // Field RADAR_PLAYERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1636: aastore
+    1637: dup
+    1638: bipush        14
+    1640: getstatic     #255                // Field RADAR_ICON:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1643: aastore
+    1644: dup
+    1645: bipush        15
+    1647: getstatic     #260                // Field RADAR_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1650: aastore
+    1651: dup
+    1652: bipush        16
+    1654: getstatic     #265                // Field RADAR_RANGE_SECOND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1657: aastore
+    1658: dup
+    1659: bipush        17
+    1661: getstatic     #270                // Field RADAR_RANGE_FIRST:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1664: aastore
+    1665: dup
+    1666: bipush        18
+    1668: getstatic     #275                // Field BED_ESP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1671: aastore
+    1672: dup
+    1673: bipush        19
+    1675: getstatic     #280                // Field BED_AUTOTOOL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1678: aastore
+    1679: dup
+    1680: bipush        20
+    1682: getstatic     #285                // Field BED_SCANNER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1685: aastore
+    1686: dup
+    1687: bipush        21
+    1689: getstatic     #290                // Field BED_SCANNER_ANIMATION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1692: aastore
+    1693: dup
+    1694: bipush        22
+    1696: getstatic     #295                // Field BED_SCANNER_ANIMATION_DELAY:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1699: aastore
+    1700: dup
+    1701: bipush        23
+    1703: getstatic     #300                // Field BED_SCANNER_SEND_TEAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1706: aastore
+    1707: dup
+    1708: bipush        24
+    1710: getstatic     #305                // Field PLAYER_FINDER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1713: aastore
+    1714: dup
+    1715: bipush        25
+    1717: getstatic     #310                // Field ITEM_COUNTER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1720: aastore
+    1721: dup
+    1722: bipush        26
+    1724: getstatic     #315                // Field ITEM_COUNTER_BLOCKS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1727: aastore
+    1728: dup
+    1729: bipush        27
+    1731: getstatic     #320                // Field BEDWARS_MEOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1734: aastore
+    1735: dup
+    1736: bipush        28
+    1738: getstatic     #325                // Field BEDWARS_MEOW_WITH_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1741: aastore
+    1742: dup
+    1743: bipush        29
+    1745: getstatic     #330                // Field POTION_TRACKER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1748: aastore
+    1749: dup
+    1750: bipush        30
+    1752: getstatic     #335                // Field POTION_TRACKER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1755: aastore
+    1756: dup
+    1757: bipush        31
+    1759: getstatic     #340                // Field DANGER_ALERT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1762: aastore
+    1763: dup
+    1764: bipush        32
+    1766: getstatic     #345                // Field DANGER_ALERT_SOUND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1769: aastore
+    1770: dup
+    1771: bipush        33
+    1773: getstatic     #350                // Field GENERATOR_TIMERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1776: aastore
+    1777: dup
+    1778: bipush        34
+    1780: getstatic     #355                // Field GENERATOR_TIMERS_GAME_TIME:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1783: aastore
+    1784: dup
+    1785: bipush        35
+    1787: getstatic     #360                // Field GENERATOR_TIMERS_ADVANCED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1790: aastore
+    1791: dup
+    1792: bipush        36
+    1794: getstatic     #365                // Field GENERATOR_TIMERS_POSITION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1797: aastore
+    1798: dup
+    1799: bipush        37
+    1801: getstatic     #370                // Field GENERATOR_TIMERS_TIMELINE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1804: aastore
+    1805: dup
+    1806: bipush        38
+    1808: getstatic     #375                // Field GENERATOR_TIMERS_TIMELINE_WIDTH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1811: aastore
+    1812: dup
+    1813: bipush        39
+    1815: getstatic     #380                // Field BETTER_SHOP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1818: aastore
+    1819: dup
+    1820: bipush        40
+    1822: getstatic     #385                // Field REMOVE_BUY_MESSAGE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1825: aastore
+    1826: dup
+    1827: bipush        41
+    1829: getstatic     #390                // Field ZERO_DEATH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1832: aastore
+    1833: dup
+    1834: bipush        42
+    1836: getstatic     #395                // Field ZERO_DEATH_HEIGHT_TRESHOLD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1839: aastore
+    1840: dup
+    1841: bipush        43
+    1843: getstatic     #400                // Field ZERO_DEATH_FALL_CHECK:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1846: aastore
+    1847: dup
+    1848: bipush        44
+    1850: getstatic     #405                // Field ZERO_DEATH_HEALTH_TRESHOLD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1853: aastore
+    1854: dup
+    1855: bipush        45
+    1857: getstatic     #410                // Field ZERO_DEATH_HEALTH_CHECK_NEARBY:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1860: aastore
+    1861: dup
+    1862: bipush        46
+    1864: getstatic     #415                // Field ZERO_DEATH_WRITE_IN_CHAT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1867: aastore
+    1868: dup
+    1869: bipush        47
+    1871: getstatic     #420                // Field ROTATE_BIND_DEGREES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1874: aastore
+    1875: dup
+    1876: bipush        48
+    1878: getstatic     #425                // Field ROTATE_BIND_SPEED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1881: aastore
+    1882: dup
+    1883: bipush        49
+    1885: getstatic     #430                // Field NAMEPLATE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1888: aastore
+    1889: dup
+    1890: bipush        50
+    1892: getstatic     #435                // Field NAMEPLATE_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1895: aastore
+    1896: dup
+    1897: bipush        51
+    1899: getstatic     #440                // Field NAMEPLATE_RAINBOW_CONSTANT_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1902: aastore
+    1903: dup
+    1904: bipush        52
+    1906: getstatic     #445                // Field NAMEPLATE_TEAM_COLOR:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1909: aastore
+    1910: dup
+    1911: bipush        53
+    1913: getstatic     #450                // Field CUSTOM_PARTICLES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1916: aastore
+    1917: dup
+    1918: bipush        54
+    1920: getstatic     #455                // Field PARTICLE_TRAIL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1923: aastore
+    1924: dup
+    1925: bipush        55
+    1927: getstatic     #460                // Field PARTICLE_TRAIL_RAINBOW:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1930: aastore
+    1931: dup
+    1932: bipush        56
+    1934: getstatic     #465                // Field RAINBOW_SPEED:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1937: aastore
+    1938: dup
+    1939: bipush        57
+    1941: getstatic     #470                // Field RAINBOW_MESSAGE_COMMAND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1944: aastore
+    1945: dup
+    1946: bipush        58
+    1948: getstatic     #475                // Field RAINBOW_MESSAGE_MODE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1951: aastore
+    1952: dup
+    1953: bipush        59
+    1955: getstatic     #480                // Field RAINBOW_MESSAGE_GLOBAL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1958: aastore
+    1959: dup
+    1960: bipush        60
+    1962: getstatic     #485                // Field RAINBOW_MESSAGE_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1965: aastore
+    1966: dup
+    1967: bipush        61
+    1969: getstatic     #490                // Field RAINBOW_MESSAGE_REPLACE_CHARS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1972: aastore
+    1973: dup
+    1974: bipush        62
+    1976: getstatic     #495                // Field WIN_EMOTE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1979: aastore
+    1980: dup
+    1981: bipush        63
+    1983: getstatic     #500                // Field INVULNERABLE_TIMER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1986: aastore
+    1987: dup
+    1988: bipush        64
+    1990: getstatic     #505                // Field INVULNERABLE_TIMER_SOUNDS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    1993: aastore
+    1994: dup
+    1995: bipush        65
+    1997: getstatic     #510                // Field BRIDGE_AUTOANGLE_PITCH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2000: aastore
+    2001: dup
+    2002: bipush        66
+    2004: getstatic     #515                // Field BRIDGE_AUTOANGLE_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2007: aastore
+    2008: dup
+    2009: bipush        67
+    2011: getstatic     #520                // Field AUTO_WATER_DROP:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2014: aastore
+    2015: dup
+    2016: bipush        68
+    2018: getstatic     #525                // Field RESOURCES_HOLOGRAM:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2021: aastore
+    2022: dup
+    2023: bipush        69
+    2025: getstatic     #530                // Field MAP_AUTO_SELECTER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2028: aastore
+    2029: dup
+    2030: bipush        70
+    2032: getstatic     #535                // Field CROSSHAIR_BLOCKS_COUNT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2035: aastore
+    2036: dup
+    2037: bipush        71
+    2039: getstatic     #540                // Field TAKE_BLOCKS_FROM_MAX_SLOT:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2042: aastore
+    2043: dup
+    2044: bipush        72
+    2046: getstatic     #545                // Field PEARL_PREDICTION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2049: aastore
+    2050: dup
+    2051: bipush        73
+    2053: getstatic     #550                // Field FIREBALL_PREDICTION:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2056: aastore
+    2057: dup
+    2058: bipush        74
+    2060: getstatic     #555                // Field FIREBALL_SPREAD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2063: aastore
+    2064: dup
+    2065: bipush        75
+    2067: getstatic     #560                // Field FIREBALL_SPREAD_OFFSET_X:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2070: aastore
+    2071: dup
+    2072: bipush        76
+    2074: getstatic     #565                // Field NICK_CHANGER:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2077: aastore
+    2078: dup
+    2079: bipush        77
+    2081: getstatic     #570                // Field AUTO_LOGIN_PWD:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2084: aastore
+    2085: dup
+    2086: bipush        78
+    2088: getstatic     #575                // Field BETTER_TAB_CROSSED_NICKNAMES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2091: aastore
+    2092: putstatic     #100                // Field $VALUES:[Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+    2095: return
+}

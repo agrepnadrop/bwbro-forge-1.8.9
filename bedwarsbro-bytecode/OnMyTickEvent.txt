@@ -1,0 +1,455 @@
+Compiled from "OnMyTickEvent.java"
+public class com.dimchig.bedwarsbro.OnMyTickEvent {
+  private static java.util.ArrayList<java.lang.Integer> myfps;
+
+  public static java.lang.String prevScoreboard;
+
+  public static boolean isHintsRadarBaseActive;
+
+  public static boolean isHintsRadarPlayersActive;
+
+  public static boolean isDangerAlertActive;
+
+  public static boolean isHintsItemCounterActive;
+
+  public static boolean isHintsBlockCounterActive;
+
+  public static boolean isBetterShopActive;
+
+  public static boolean isWinEmoteActive;
+
+  public static boolean isParticleTrailActive;
+
+  public static int SCANNER_FREQUENCY;
+
+  public static int SCANNER_FREQUENCY_CNT;
+
+  public static boolean FINDER_IS_SEARCH_LOOP;
+
+  public static java.lang.String FIND_PLAYER_COMMAND_SEARCH;
+
+  public static long FIND_PLAYER_COMMAND_SEARCH_TIME;
+
+  net.minecraft.client.Minecraft mc;
+
+  private net.minecraft.client.settings.KeyBinding keyTab;
+
+  public static net.minecraft.client.gui.GuiScreen gui2open;
+
+  private boolean flag_rclick;
+
+  private boolean flag_lclick;
+
+  private net.minecraft.client.settings.KeyBinding key_lclick;
+
+  private net.minecraft.client.settings.KeyBinding key_rclick;
+
+  java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer> scanned_players;
+
+  public int zeroDeathHandlerRejoinVar;
+
+  public com.dimchig.bedwarsbro.OnMyTickEvent();
+    Code:
+       0: aload_0
+       1: invokespecial #53                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #55                 // Field flag_rclick:Z
+       9: aload_0
+      10: iconst_0
+      11: putfield      #57                 // Field flag_lclick:Z
+      14: aload_0
+      15: new           #59                 // class java/util/ArrayList
+      18: dup
+      19: invokespecial #60                 // Method java/util/ArrayList."<init>":()V
+      22: putfield      #62                 // Field scanned_players:Ljava/util/ArrayList;
+      25: aload_0
+      26: iconst_0
+      27: putfield      #64                 // Field zeroDeathHandlerRejoinVar:I
+      30: aload_0
+      31: invokestatic  #70                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      34: putfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+      37: aload_0
+      38: aload_0
+      39: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+      42: getfield      #76                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      45: getfield      #81                 // Field net/minecraft/client/settings/GameSettings.field_74321_H:Lnet/minecraft/client/settings/KeyBinding;
+      48: putfield      #83                 // Field keyTab:Lnet/minecraft/client/settings/KeyBinding;
+      51: aload_0
+      52: invokevirtual #86                 // Method updateHintsBooleans:()V
+      55: return
+
+  public void updateHintsBooleans();
+    Code:
+       0: aload_0
+       1: pop
+       2: invokestatic  #94                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isRadarActive:()Z
+       5: putstatic     #96                 // Field isHintsRadarBaseActive:Z
+       8: aload_0
+       9: pop
+      10: invokestatic  #98                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isHintsRadarPlayersActive:()Z
+      13: putstatic     #100                // Field isHintsRadarPlayersActive:Z
+      16: aload_0
+      17: pop
+      18: invokestatic  #102                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isDangerAlertActive:()Z
+      21: putstatic     #104                // Field isDangerAlertActive:Z
+      24: aload_0
+      25: pop
+      26: invokestatic  #107                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isItemCounterActive:()Z
+      29: putstatic     #109                // Field isHintsItemCounterActive:Z
+      32: aload_0
+      33: pop
+      34: invokestatic  #112                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBlockCounterActive:()Z
+      37: putstatic     #114                // Field isHintsBlockCounterActive:Z
+      40: aload_0
+      41: pop
+      42: invokestatic  #116                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBetterShopActive:()Z
+      45: putstatic     #118                // Field isBetterShopActive:Z
+      48: aload_0
+      49: pop
+      50: invokestatic  #120                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isWinEmoteActive:()Z
+      53: putstatic     #122                // Field isWinEmoteActive:Z
+      56: aload_0
+      57: pop
+      58: invokestatic  #124                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isParticleTrailActive:()Z
+      61: putstatic     #126                // Field isParticleTrailActive:Z
+      64: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+      67: iconst_m1
+      68: invokevirtual #138                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setDiamonds:(I)V
+      71: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+      74: iconst_m1
+      75: invokevirtual #141                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setEmeralds:(I)V
+      78: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+      81: iconst_m1
+      82: invokevirtual #144                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setBlocks:(I)V
+      85: aload_0
+      86: aload_0
+      87: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+      90: getfield      #76                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      93: getfield      #147                // Field net/minecraft/client/settings/GameSettings.field_74312_F:Lnet/minecraft/client/settings/KeyBinding;
+      96: putfield      #149                // Field key_lclick:Lnet/minecraft/client/settings/KeyBinding;
+      99: aload_0
+     100: aload_0
+     101: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+     104: getfield      #76                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     107: getfield      #152                // Field net/minecraft/client/settings/GameSettings.field_74313_G:Lnet/minecraft/client/settings/KeyBinding;
+     110: putfield      #154                // Field key_rclick:Lnet/minecraft/client/settings/KeyBinding;
+     113: return
+
+  public java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer> getCurrentScannedPlayers();
+    Code:
+       0: aload_0
+       1: getfield      #62                 // Field scanned_players:Ljava/util/ArrayList;
+       4: areturn
+
+  public void playerTick(net.minecraftforge.fml.common.gameevent.TickEvent$ClientTickEvent);
+    Code:
+       0: aload_0
+       1: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+       4: ifnonnull     8
+       7: return
+       8: aload_0
+       9: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+      12: getfield      #163                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      15: ifnonnull     19
+      18: return
+      19: getstatic     #167                // Field com/dimchig/bedwarsbro/Main.scoreboardManager:Lcom/dimchig/bedwarsbro/ScoreboardManager;
+      22: pop
+      23: invokestatic  #173                // Method com/dimchig/bedwarsbro/ScoreboardManager.readRawScoreboard:()Ljava/lang/String;
+      26: astore_2
+      27: aload_2
+      28: ifnull        78
+      31: aload_2
+      32: invokevirtual #179                // Method java/lang/String.length:()I
+      35: iflt          78
+      38: aload_2
+      39: invokestatic  #185                // Method com/dimchig/bedwarsbro/ColorCodesManager.removeColorCodes:(Ljava/lang/String;)Ljava/lang/String;
+      42: astore_3
+      43: aload_3
+      44: getstatic     #187                // Field prevScoreboard:Ljava/lang/String;
+      47: invokevirtual #191                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      50: ifeq          71
+      53: aload_0
+      54: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+      57: getfield      #195                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      60: getfield      #201                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+      63: bipush        20
+      65: invokevirtual #207                // Method java/util/Random.nextInt:(I)I
+      68: ifne          78
+      71: aload_3
+      72: putstatic     #187                // Field prevScoreboard:Ljava/lang/String;
+      75: invokestatic  #212                // Method com/dimchig/bedwarsbro/CustomScoreboard.updateScoreboard:()V
+      78: getstatic     #214                // Field gui2open:Lnet/minecraft/client/gui/GuiScreen;
+      81: ifnull        97
+      84: invokestatic  #70                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      87: getstatic     #214                // Field gui2open:Lnet/minecraft/client/gui/GuiScreen;
+      90: invokevirtual #218                // Method net/minecraft/client/Minecraft.func_147108_a:(Lnet/minecraft/client/gui/GuiScreen;)V
+      93: aconst_null
+      94: putstatic     #214                // Field gui2open:Lnet/minecraft/client/gui/GuiScreen;
+      97: getstatic     #222                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     100: getstatic     #118                // Field isBetterShopActive:Z
+     103: invokevirtual #228                // Method com/dimchig/bedwarsbro/stuff/ShopManager.scan:(Z)V
+     106: getstatic     #233                // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+     109: ifeq          235
+     112: getstatic     #235                // Field SCANNER_FREQUENCY_CNT:I
+     115: iconst_1
+     116: iadd
+     117: putstatic     #235                // Field SCANNER_FREQUENCY_CNT:I
+     120: getstatic     #235                // Field SCANNER_FREQUENCY_CNT:I
+     123: getstatic     #237                // Field SCANNER_FREQUENCY:I
+     126: if_icmple     192
+     129: iconst_0
+     130: putstatic     #235                // Field SCANNER_FREQUENCY_CNT:I
+     133: aload_0
+     134: invokestatic  #240                // Method com/dimchig/bedwarsbro/stuff/HintsPlayerScanner.scanPlayers:()Ljava/util/ArrayList;
+     137: putfield      #62                 // Field scanned_players:Ljava/util/ArrayList;
+     140: getstatic     #244                // Field com/dimchig/bedwarsbro/Main.hintsBaseRadar:Lcom/dimchig/bedwarsbro/stuff/HintsBaseRadar;
+     143: pop
+     144: aload_0
+     145: getfield      #62                 // Field scanned_players:Ljava/util/ArrayList;
+     148: getstatic     #96                 // Field isHintsRadarBaseActive:Z
+     151: getstatic     #100                // Field isHintsRadarPlayersActive:Z
+     154: invokestatic  #249                // Method com/dimchig/bedwarsbro/stuff/HintsBaseRadar.scan:(Ljava/util/ArrayList;ZZ)V
+     157: getstatic     #104                // Field isDangerAlertActive:Z
+     160: ifeq          180
+     163: getstatic     #253                // Field com/dimchig/bedwarsbro/Main.dangerAlert:Lcom/dimchig/bedwarsbro/stuff/DangerAlert;
+     166: aload_0
+     167: getfield      #62                 // Field scanned_players:Ljava/util/ArrayList;
+     170: aload_0
+     171: getfield      #72                 // Field mc:Lnet/minecraft/client/Minecraft;
+     174: getfield      #163                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     177: invokevirtual #258                // Method com/dimchig/bedwarsbro/stuff/DangerAlert.scan:(Ljava/util/ArrayList;Lnet/minecraft/client/entity/EntityPlayerSP;)V
+     180: getstatic     #262                // Field com/dimchig/bedwarsbro/Main.generatorTimers:Lcom/dimchig/bedwarsbro/stuff/GeneratorTimers;
+     183: invokevirtual #267                // Method com/dimchig/bedwarsbro/stuff/GeneratorTimers.onTick:()V
+     186: getstatic     #271                // Field com/dimchig/bedwarsbro/Main.takeMaxSlotBlocks:Lcom/dimchig/bedwarsbro/stuff/TakeMaxSlotBlocks;
+     189: invokevirtual #276                // Method com/dimchig/bedwarsbro/stuff/TakeMaxSlotBlocks.handle:()V
+     192: getstatic     #280                // Field com/dimchig/bedwarsbro/Main.zeroDeathHandler:Lcom/dimchig/bedwarsbro/stuff/ZeroDeathHandler;
+     195: invokevirtual #284                // Method com/dimchig/bedwarsbro/stuff/ZeroDeathHandler.scan:()V
+     198: getstatic     #288                // Field com/dimchig/bedwarsbro/Main.bedAutoTool:Lcom/dimchig/bedwarsbro/stuff/BedAutoTool;
+     201: invokevirtual #293                // Method com/dimchig/bedwarsbro/stuff/BedAutoTool.handleTools:()V
+     204: getstatic     #109                // Field isHintsItemCounterActive:Z
+     207: ifne          216
+     210: getstatic     #114                // Field isHintsBlockCounterActive:Z
+     213: ifeq          222
+     216: getstatic     #297                // Field com/dimchig/bedwarsbro/Main.itemTracker:Lcom/dimchig/bedwarsbro/stuff/HintsItemTracker;
+     219: invokevirtual #300                // Method com/dimchig/bedwarsbro/stuff/HintsItemTracker.scan:()V
+     222: getstatic     #302                // Field FINDER_IS_SEARCH_LOOP:Z
+     225: ifeq          256
+     228: iconst_0
+     229: invokestatic  #307                // Method com/dimchig/bedwarsbro/stuff/HintsFinder.findAll:(Z)V
+     232: goto          256
+     235: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     238: iconst_m1
+     239: invokevirtual #138                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setDiamonds:(I)V
+     242: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     245: iconst_m1
+     246: invokevirtual #141                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setEmeralds:(I)V
+     249: getstatic     #132                // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     252: iconst_m1
+     253: invokevirtual #144                // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setBlocks:(I)V
+     256: getstatic     #312                // Field com/dimchig/bedwarsbro/stuff/LobbyBlockPlacer.state:Z
+     259: iconst_1
+     260: if_icmpne     302
+     263: getstatic     #316                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     266: pop
+     267: getstatic     #233                // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+     270: ifeq          286
+     273: getstatic     #222                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     276: ldc_w         #318                // String ?????????? ??
+     279: invokevirtual #322                // Method com/dimchig/bedwarsbro/stuff/ShopManager.findItemInInventory:(Ljava/lang/String;)I
+     282: iconst_m1
+     283: if_icmpeq     302
+     286: getstatic     #222                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     289: ldc_w         #324                // String ????? ?????
+     292: invokevirtual #322                // Method com/dimchig/bedwarsbro/stuff/ShopManager.findItemInInventory:(Ljava/lang/String;)I
+     295: iconst_m1
+     296: if_icmpne     302
+     299: invokestatic  #327                // Method com/dimchig/bedwarsbro/stuff/LobbyBlockPlacer.place:()V
+     302: aload_0
+     303: getfield      #64                 // Field zeroDeathHandlerRejoinVar:I
+     306: ifle          332
+     309: aload_0
+     310: dup
+     311: getfield      #64                 // Field zeroDeathHandlerRejoinVar:I
+     314: iconst_1
+     315: isub
+     316: putfield      #64                 // Field zeroDeathHandlerRejoinVar:I
+     319: ldc_w         #329                // String /rejoin
+     322: invokestatic  #335                // Method com/dimchig/bedwarsbro/ChatSender.sendText:(Ljava/lang/String;)V
+     325: getstatic     #316                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     328: pop
+     329: invokestatic  #338                // Method com/dimchig/bedwarsbro/MyChatListener.recoverGame:()V
+     332: getstatic     #340                // Field FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+     335: invokevirtual #179                // Method java/lang/String.length:()I
+     338: ifle          421
+     341: new           #342                // class java/util/Date
+     344: dup
+     345: invokespecial #343                // Method java/util/Date."<init>":()V
+     348: invokevirtual #347                // Method java/util/Date.getTime:()J
+     351: lstore_3
+     352: lload_3
+     353: getstatic     #349                // Field FIND_PLAYER_COMMAND_SEARCH_TIME:J
+     356: lsub
+     357: ldc2_w        #350                // long 30000l
+     360: lcmp
+     361: ifle          412
+     364: new           #353                // class java/lang/StringBuilder
+     367: dup
+     368: invokespecial #354                // Method java/lang/StringBuilder."<init>":()V
+     371: ldc_w         #356                // String &c?? ??????? ????? &e
+     374: invokevirtual #360                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     377: getstatic     #340                // Field FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+     380: invokevirtual #360                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     383: invokevirtual #363                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     386: invokestatic  #366                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     389: getstatic     #316                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     392: pop
+     393: getstatic     #316                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     396: pop
+     397: getstatic     #369                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_REJECT:Ljava/lang/String;
+     400: invokestatic  #372                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     403: ldc_w         #374                // String
+     406: putstatic     #340                // Field FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+     409: goto          421
+     412: getstatic     #378                // Field com/dimchig/bedwarsbro/Main.commandFindPlayerByName:Lcom/dimchig/bedwarsbro/commands/CommandFindPlayerByName;
+     415: getstatic     #340                // Field FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+     418: invokevirtual #383                // Method com/dimchig/bedwarsbro/commands/CommandFindPlayerByName.work:(Ljava/lang/String;)V
+     421: getstatic     #122                // Field isWinEmoteActive:Z
+     424: ifeq          430
+     427: invokestatic  #388                // Method com/dimchig/bedwarsbro/stuff/WinEmote.handleEmote:()V
+     430: getstatic     #392                // Field com/dimchig/bedwarsbro/Main.freezeClutch:Lcom/dimchig/bedwarsbro/stuff/FreezeClutch;
+     433: invokevirtual #395                // Method com/dimchig/bedwarsbro/stuff/FreezeClutch.handle:()V
+     436: getstatic     #126                // Field isParticleTrailActive:Z
+     439: ifeq          448
+     442: getstatic     #399                // Field com/dimchig/bedwarsbro/Main.particleTrail:Lcom/dimchig/bedwarsbro/particles/ParticleTrail;
+     445: invokevirtual #404                // Method com/dimchig/bedwarsbro/particles/ParticleTrail.drawPlayerTrail:()V
+     448: invokestatic  #407                // Method com/dimchig/bedwarsbro/MyChatListener.handleBedwarsMeowMessagesQuee:()V
+     451: aload_0
+     452: getfield      #83                 // Field keyTab:Lnet/minecraft/client/settings/KeyBinding;
+     455: invokevirtual #412                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     458: ifeq          467
+     461: getstatic     #416                // Field com/dimchig/bedwarsbro/Main.namePlateRenderer:Lcom/dimchig/bedwarsbro/stuff/NamePlateRenderer;
+     464: invokevirtual #421                // Method com/dimchig/bedwarsbro/stuff/NamePlateRenderer.updateGameTab:()V
+     467: aload_0
+     468: getfield      #154                // Field key_rclick:Lnet/minecraft/client/settings/KeyBinding;
+     471: invokevirtual #412                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     474: ifeq          584
+     477: aload_0
+     478: getfield      #55                 // Field flag_rclick:Z
+     481: iconst_1
+     482: if_icmpne     596
+     485: aload_0
+     486: iconst_0
+     487: putfield      #55                 // Field flag_rclick:Z
+     490: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     493: pop
+     494: getstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     497: fconst_1
+     498: fcmpl
+     499: ifne          515
+     502: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     505: pop
+     506: ldc_w         #432                // float 0.5f
+     509: putstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     512: goto          596
+     515: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     518: pop
+     519: getstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     522: ldc_w         #432                // float 0.5f
+     525: fcmpl
+     526: ifne          542
+     529: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     532: pop
+     533: ldc_w         #433                // float 0.25f
+     536: putstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     539: goto          596
+     542: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     545: pop
+     546: getstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     549: ldc_w         #433                // float 0.25f
+     552: fcmpl
+     553: ifne          569
+     556: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     559: pop
+     560: ldc_w         #433                // float 0.25f
+     563: putstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     566: goto          596
+     569: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     572: pop
+     573: getstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     576: fconst_1
+     577: fsub
+     578: putstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     581: goto          596
+     584: aload_0
+     585: getfield      #55                 // Field flag_rclick:Z
+     588: ifne          596
+     591: aload_0
+     592: iconst_1
+     593: putfield      #55                 // Field flag_rclick:Z
+     596: aload_0
+     597: getfield      #149                // Field key_lclick:Lnet/minecraft/client/settings/KeyBinding;
+     600: invokevirtual #412                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     603: ifeq          640
+     606: aload_0
+     607: getfield      #57                 // Field flag_lclick:Z
+     610: iconst_1
+     611: if_icmpne     652
+     614: aload_0
+     615: iconst_0
+     616: putfield      #57                 // Field flag_lclick:Z
+     619: getstatic     #437                // Field com/dimchig/bedwarsbro/Main.particlesAlwaysSharpness:Lcom/dimchig/bedwarsbro/particles/ParticlesAlwaysSharpness;
+     622: invokevirtual #442                // Method com/dimchig/bedwarsbro/particles/ParticlesAlwaysSharpness.onMyLeftClick:()V
+     625: getstatic     #425                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     628: pop
+     629: getstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     632: fconst_1
+     633: fadd
+     634: putstatic     #431                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.speed:F
+     637: goto          652
+     640: aload_0
+     641: getfield      #57                 // Field flag_lclick:Z
+     644: ifne          652
+     647: aload_0
+     648: iconst_1
+     649: putfield      #57                 // Field flag_lclick:Z
+     652: return
+
+  static {};
+    Code:
+       0: new           #59                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #60                 // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #450                // Field myfps:Ljava/util/ArrayList;
+      10: ldc_w         #374                // String
+      13: putstatic     #187                // Field prevScoreboard:Ljava/lang/String;
+      16: iconst_0
+      17: putstatic     #96                 // Field isHintsRadarBaseActive:Z
+      20: iconst_0
+      21: putstatic     #100                // Field isHintsRadarPlayersActive:Z
+      24: iconst_0
+      25: putstatic     #104                // Field isDangerAlertActive:Z
+      28: iconst_0
+      29: putstatic     #109                // Field isHintsItemCounterActive:Z
+      32: iconst_0
+      33: putstatic     #114                // Field isHintsBlockCounterActive:Z
+      36: iconst_0
+      37: putstatic     #118                // Field isBetterShopActive:Z
+      40: iconst_0
+      41: putstatic     #122                // Field isWinEmoteActive:Z
+      44: iconst_0
+      45: putstatic     #126                // Field isParticleTrailActive:Z
+      48: bipush        10
+      50: putstatic     #237                // Field SCANNER_FREQUENCY:I
+      53: iconst_0
+      54: putstatic     #235                // Field SCANNER_FREQUENCY_CNT:I
+      57: iconst_0
+      58: putstatic     #302                // Field FINDER_IS_SEARCH_LOOP:Z
+      61: ldc_w         #374                // String
+      64: putstatic     #340                // Field FIND_PLAYER_COMMAND_SEARCH:Ljava/lang/String;
+      67: lconst_0
+      68: putstatic     #349                // Field FIND_PLAYER_COMMAND_SEARCH_TIME:J
+      71: aconst_null
+      72: putstatic     #214                // Field gui2open:Lnet/minecraft/client/gui/GuiScreen;
+      75: return
+}

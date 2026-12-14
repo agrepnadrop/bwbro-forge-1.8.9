@@ -1,0 +1,1055 @@
+Compiled from "CustomHelper.java"
+public class com.dimchig.bedwarsbro.CustomHelper {
+  public static volatile boolean isPanicked;
+
+  public com.dimchig.bedwarsbro.CustomHelper();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static boolean runBedScanAsync();
+    Code:
+       0: getstatic     #7                  // Field isPanicked:Z
+       3: ifeq          8
+       6: iconst_0
+       7: ireturn
+       8: ldc           #13                 // String BedScannerThread
+      10: invokestatic  #15                 // Method java/lang/Thread.currentThread:()Ljava/lang/Thread;
+      13: invokevirtual #21                 // Method java/lang/Thread.getName:()Ljava/lang/String;
+      16: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      19: ifeq          24
+      22: iconst_1
+      23: ireturn
+      24: new           #16                 // class java/lang/Thread
+      27: dup
+      28: new           #31                 // class com/dimchig/bedwarsbro/CustomHelper$1
+      31: dup
+      32: invokespecial #33                 // Method com/dimchig/bedwarsbro/CustomHelper$1."<init>":()V
+      35: ldc           #13                 // String BedScannerThread
+      37: invokespecial #34                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;Ljava/lang/String;)V
+      40: invokevirtual #37                 // Method java/lang/Thread.start:()V
+      43: iconst_0
+      44: ireturn
+
+  public static void setupSpreadMatrix(float, float, float, float);
+    Code:
+       0: invokestatic  #40                 // Method org/lwjgl/opengl/GL11.glLoadIdentity:()V
+       3: dconst_0
+       4: dconst_0
+       5: ldc2_w        #45                 // double -1.0d
+       8: invokestatic  #47                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+      11: return
+
+  public static void dummyTranslate(double, double, double);
+    Code:
+       0: return
+
+  public static void dummyRotate(double, double, double, double);
+    Code:
+       0: return
+
+  public static void panic();
+    Code:
+       0: iconst_1
+       1: putstatic     #7                  // Field isPanicked:Z
+       4: getstatic     #51                 // Field com/dimchig/bedwarsbro/Main.keybindHandler:Lcom/dimchig/bedwarsbro/KeybindHandler;
+       7: ifnull        19
+      10: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      13: getstatic     #51                 // Field com/dimchig/bedwarsbro/Main.keybindHandler:Lcom/dimchig/bedwarsbro/KeybindHandler;
+      16: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      19: getstatic     #69                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      22: ifnull        34
+      25: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      28: getstatic     #69                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      31: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      34: getstatic     #73                 // Field com/dimchig/bedwarsbro/Main.tntjump:Lcom/dimchig/bedwarsbro/stuff/TNTJump;
+      37: ifnull        49
+      40: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      43: getstatic     #73                 // Field com/dimchig/bedwarsbro/Main.tntjump:Lcom/dimchig/bedwarsbro/stuff/TNTJump;
+      46: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      49: getstatic     #77                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      52: ifnull        64
+      55: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      58: getstatic     #77                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      61: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      64: getstatic     #81                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      67: ifnull        79
+      70: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      73: getstatic     #81                 // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+      76: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      79: getstatic     #85                 // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+      82: ifnull        94
+      85: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      88: getstatic     #85                 // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+      91: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+      94: getstatic     #89                 // Field com/dimchig/bedwarsbro/Main.bedwarsMeow:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow;
+      97: ifnull        109
+     100: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     103: getstatic     #89                 // Field com/dimchig/bedwarsbro/Main.bedwarsMeow:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow;
+     106: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     109: getstatic     #93                 // Field com/dimchig/bedwarsbro/Main.autoSprint:Lcom/dimchig/bedwarsbro/AutoSprint;
+     112: ifnull        124
+     115: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     118: getstatic     #93                 // Field com/dimchig/bedwarsbro/Main.autoSprint:Lcom/dimchig/bedwarsbro/AutoSprint;
+     121: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     124: getstatic     #97                 // Field com/dimchig/bedwarsbro/Main.particlesAlwaysSharpness:Lcom/dimchig/bedwarsbro/particles/ParticlesAlwaysSharpness;
+     127: ifnull        139
+     130: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     133: getstatic     #97                 // Field com/dimchig/bedwarsbro/Main.particlesAlwaysSharpness:Lcom/dimchig/bedwarsbro/particles/ParticlesAlwaysSharpness;
+     136: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     139: getstatic     #101                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     142: ifnull        154
+     145: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     148: getstatic     #101                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     151: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     154: getstatic     #105                // Field com/dimchig/bedwarsbro/Main.loginHandler:Lcom/dimchig/bedwarsbro/LoginHandler;
+     157: ifnull        169
+     160: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     163: getstatic     #105                // Field com/dimchig/bedwarsbro/Main.loginHandler:Lcom/dimchig/bedwarsbro/LoginHandler;
+     166: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     169: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.namePlateRenderer:Lcom/dimchig/bedwarsbro/stuff/NamePlateRenderer;
+     172: ifnull        184
+     175: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     178: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.namePlateRenderer:Lcom/dimchig/bedwarsbro/stuff/NamePlateRenderer;
+     181: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     184: getstatic     #113                // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+     187: ifnull        199
+     190: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     193: getstatic     #113                // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+     196: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     199: getstatic     #117                // Field com/dimchig/bedwarsbro/Main.aimHelper:Lcom/dimchig/bedwarsbro/testing/AimHelper;
+     202: ifnull        214
+     205: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     208: getstatic     #117                // Field com/dimchig/bedwarsbro/Main.aimHelper:Lcom/dimchig/bedwarsbro/testing/AimHelper;
+     211: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     214: getstatic     #121                // Field com/dimchig/bedwarsbro/Main.guiBedESP:Lcom/dimchig/bedwarsbro/gui/GuiBedESP;
+     217: ifnull        229
+     220: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     223: getstatic     #121                // Field com/dimchig/bedwarsbro/Main.guiBedESP:Lcom/dimchig/bedwarsbro/gui/GuiBedESP;
+     226: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     229: getstatic     #125                // Field com/dimchig/bedwarsbro/Main.guiRadarIcon:Lcom/dimchig/bedwarsbro/gui/GuiRadarIcon;
+     232: ifnull        244
+     235: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     238: getstatic     #125                // Field com/dimchig/bedwarsbro/Main.guiRadarIcon:Lcom/dimchig/bedwarsbro/gui/GuiRadarIcon;
+     241: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     244: getstatic     #129                // Field com/dimchig/bedwarsbro/Main.bedAutoTool:Lcom/dimchig/bedwarsbro/stuff/BedAutoTool;
+     247: ifnull        259
+     250: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     253: getstatic     #129                // Field com/dimchig/bedwarsbro/Main.bedAutoTool:Lcom/dimchig/bedwarsbro/stuff/BedAutoTool;
+     256: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     259: getstatic     #133                // Field com/dimchig/bedwarsbro/Main.guiCrosshairBlocks:Lcom/dimchig/bedwarsbro/gui/GuiCrosshairBlocks;
+     262: ifnull        274
+     265: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     268: getstatic     #133                // Field com/dimchig/bedwarsbro/Main.guiCrosshairBlocks:Lcom/dimchig/bedwarsbro/gui/GuiCrosshairBlocks;
+     271: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     274: getstatic     #137                // Field com/dimchig/bedwarsbro/Main.takeMaxSlotBlocks:Lcom/dimchig/bedwarsbro/stuff/TakeMaxSlotBlocks;
+     277: ifnull        289
+     280: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     283: getstatic     #137                // Field com/dimchig/bedwarsbro/Main.takeMaxSlotBlocks:Lcom/dimchig/bedwarsbro/stuff/TakeMaxSlotBlocks;
+     286: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     289: getstatic     #141                // Field com/dimchig/bedwarsbro/Main.trajectoryPearl:Lcom/dimchig/bedwarsbro/stuff/TrajectoryPearl;
+     292: ifnull        304
+     295: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     298: getstatic     #141                // Field com/dimchig/bedwarsbro/Main.trajectoryPearl:Lcom/dimchig/bedwarsbro/stuff/TrajectoryPearl;
+     301: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     304: getstatic     #145                // Field com/dimchig/bedwarsbro/Main.trajectoryFireball:Lcom/dimchig/bedwarsbro/stuff/TrajectoryFireball;
+     307: ifnull        319
+     310: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     313: getstatic     #145                // Field com/dimchig/bedwarsbro/Main.trajectoryFireball:Lcom/dimchig/bedwarsbro/stuff/TrajectoryFireball;
+     316: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     319: getstatic     #149                // Field com/dimchig/bedwarsbro/Main.fireballSpread:Lcom/dimchig/bedwarsbro/stuff/FireballSpread;
+     322: ifnull        334
+     325: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     328: getstatic     #149                // Field com/dimchig/bedwarsbro/Main.fireballSpread:Lcom/dimchig/bedwarsbro/stuff/FireballSpread;
+     331: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     334: getstatic     #153                // Field com/dimchig/bedwarsbro/Main.lightningLocator:Lcom/dimchig/bedwarsbro/stuff/LightningLocator;
+     337: ifnull        349
+     340: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     343: getstatic     #153                // Field com/dimchig/bedwarsbro/Main.lightningLocator:Lcom/dimchig/bedwarsbro/stuff/LightningLocator;
+     346: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     349: getstatic     #157                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     352: ifnull        364
+     355: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     358: getstatic     #157                // Field com/dimchig/bedwarsbro/Main.lobbyFly:Lcom/dimchig/bedwarsbro/stuff/LobbyFly;
+     361: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     364: getstatic     #161                // Field com/dimchig/bedwarsbro/Main.zeroDeathHandler:Lcom/dimchig/bedwarsbro/stuff/ZeroDeathHandler;
+     367: ifnull        379
+     370: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     373: getstatic     #161                // Field com/dimchig/bedwarsbro/Main.zeroDeathHandler:Lcom/dimchig/bedwarsbro/stuff/ZeroDeathHandler;
+     376: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     379: getstatic     #165                // Field com/dimchig/bedwarsbro/Main.rotateBind:Lcom/dimchig/bedwarsbro/stuff/RotateBind;
+     382: ifnull        394
+     385: getstatic     #57                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+     388: getstatic     #165                // Field com/dimchig/bedwarsbro/Main.rotateBind:Lcom/dimchig/bedwarsbro/stuff/RotateBind;
+     391: invokevirtual #63                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.unregister:(Ljava/lang/Object;)V
+     394: goto          398
+     397: astore_0
+     398: invokestatic  #171                // Method purgeControls:()V
+     401: goto          405
+     404: astore_0
+     405: invokestatic  #174                // Method sanitizeLogs:()V
+     408: goto          412
+     411: astore_0
+     412: invokestatic  #177                // Method wipeSensitiveMemory:()V
+     415: goto          419
+     418: astore_0
+     419: return
+    Exception table:
+       from    to  target type
+           4   394   397   Class java/lang/Throwable
+         398   401   404   Class java/lang/Throwable
+         405   408   411   Class java/lang/Throwable
+         412   415   418   Class java/lang/Throwable
+
+  public static void purgeControls();
+    Code:
+       0: invokestatic  #180                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: astore_0
+       4: aload_0
+       5: ifnonnull     9
+       8: return
+       9: aload_0
+      10: getfield      #186                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      13: astore_1
+      14: aload_1
+      15: ifnonnull     19
+      18: return
+      19: aload_1
+      20: getfield      #190                // Field net/minecraft/client/settings/GameSettings.field_74324_K:[Lnet/minecraft/client/settings/KeyBinding;
+      23: astore_2
+      24: aload_2
+      25: ifnonnull     98
+      28: ldc           #191                // class net/minecraft/client/settings/GameSettings
+      30: invokevirtual #196                // Method java/lang/Class.getDeclaredFields:()[Ljava/lang/reflect/Field;
+      33: astore_3
+      34: aload_3
+      35: arraylength
+      36: istore        4
+      38: iconst_0
+      39: istore        5
+      41: iload         5
+      43: iload         4
+      45: if_icmpge     98
+      48: aload_3
+      49: iload         5
+      51: aaload
+      52: astore        6
+      54: aload         6
+      56: invokevirtual #202                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+      59: ldc           #208                // class "[Lnet/minecraft/client/settings/KeyBinding;"
+      61: if_acmpne     92
+      64: aload         6
+      66: iconst_1
+      67: invokevirtual #209                // Method java/lang/reflect/Field.setAccessible:(Z)V
+      70: aload         6
+      72: aload_1
+      73: invokevirtual #213                // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      76: checkcast     #208                // class "[Lnet/minecraft/client/settings/KeyBinding;"
+      79: astore_2
+      80: aload_2
+      81: ifnull        87
+      84: goto          98
+      87: goto          92
+      90: astore        7
+      92: iinc          5, 1
+      95: goto          41
+      98: new           #217                // class java/util/HashSet
+     101: dup
+     102: invokespecial #219                // Method java/util/HashSet."<init>":()V
+     105: astore_3
+     106: ldc           #191                // class net/minecraft/client/settings/GameSettings
+     108: invokevirtual #196                // Method java/lang/Class.getDeclaredFields:()[Ljava/lang/reflect/Field;
+     111: astore        4
+     113: aload         4
+     115: arraylength
+     116: istore        5
+     118: iconst_0
+     119: istore        6
+     121: iload         6
+     123: iload         5
+     125: if_icmpge     193
+     128: aload         4
+     130: iload         6
+     132: aaload
+     133: astore        7
+     135: ldc           #220                // class net/minecraft/client/settings/KeyBinding
+     137: aload         7
+     139: invokevirtual #202                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+     142: invokevirtual #222                // Method java/lang/Class.isAssignableFrom:(Ljava/lang/Class;)Z
+     145: ifeq          187
+     148: aload         7
+     150: iconst_1
+     151: invokevirtual #209                // Method java/lang/reflect/Field.setAccessible:(Z)V
+     154: aload         7
+     156: aload_1
+     157: invokevirtual #213                // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     160: astore        8
+     162: aload         8
+     164: instanceof    #220                // class net/minecraft/client/settings/KeyBinding
+     167: ifeq          182
+     170: aload_3
+     171: aload         8
+     173: checkcast     #220                // class net/minecraft/client/settings/KeyBinding
+     176: invokeinterface #226,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+     181: pop
+     182: goto          187
+     185: astore        8
+     187: iinc          6, 1
+     190: goto          121
+     193: new           #231                // class java/util/ArrayList
+     196: dup
+     197: invokespecial #233                // Method java/util/ArrayList."<init>":()V
+     200: astore        4
+     202: ldc           #220                // class net/minecraft/client/settings/KeyBinding
+     204: invokevirtual #196                // Method java/lang/Class.getDeclaredFields:()[Ljava/lang/reflect/Field;
+     207: astore        5
+     209: aload         5
+     211: arraylength
+     212: istore        6
+     214: iconst_0
+     215: istore        7
+     217: iload         7
+     219: iload         6
+     221: if_icmpge     274
+     224: aload         5
+     226: iload         7
+     228: aaload
+     229: astore        8
+     231: aload         8
+     233: invokevirtual #234                // Method java/lang/reflect/Field.getModifiers:()I
+     236: invokestatic  #238                // Method java/lang/reflect/Modifier.isStatic:(I)Z
+     239: ifne          268
+     242: aload         8
+     244: invokevirtual #202                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+     247: ldc           #26                 // class java/lang/String
+     249: if_acmpne     268
+     252: aload         8
+     254: iconst_1
+     255: invokevirtual #209                // Method java/lang/reflect/Field.setAccessible:(Z)V
+     258: aload         4
+     260: aload         8
+     262: invokeinterface #244,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     267: pop
+     268: iinc          7, 1
+     271: goto          217
+     274: aload_2
+     275: ifnull        383
+     278: aload_2
+     279: astore        5
+     281: aload         5
+     283: arraylength
+     284: istore        6
+     286: iconst_0
+     287: istore        7
+     289: iload         7
+     291: iload         6
+     293: if_icmpge     383
+     296: aload         5
+     298: iload         7
+     300: aaload
+     301: astore        8
+     303: aload         8
+     305: ifnull        377
+     308: aload_3
+     309: aload         8
+     311: invokeinterface #247,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+     316: ifne          377
+     319: aload         8
+     321: aload         4
+     323: invokestatic  #250                // Method getCategorySafe:(Lnet/minecraft/client/settings/KeyBinding;Ljava/util/List;)Ljava/lang/String;
+     326: astore        9
+     328: aconst_null
+     329: astore        10
+     331: aload         8
+     333: invokevirtual #254                // Method net/minecraft/client/settings/KeyBinding.func_151464_g:()Ljava/lang/String;
+     336: astore        10
+     338: goto          355
+     341: astore        11
+     343: aload         8
+     345: invokevirtual #257                // Method net/minecraft/client/settings/KeyBinding.getKeyDescription:()Ljava/lang/String;
+     348: astore        10
+     350: goto          355
+     353: astore        12
+     355: aload         9
+     357: invokestatic  #260                // Method isUnwantedCat:(Ljava/lang/String;)Z
+     360: ifne          371
+     363: aload         10
+     365: invokestatic  #264                // Method isUnwantedStr:(Ljava/lang/String;)Z
+     368: ifeq          377
+     371: aload         8
+     373: iconst_0
+     374: invokestatic  #267                // Method setKeyCodeSafe:(Lnet/minecraft/client/settings/KeyBinding;I)V
+     377: iinc          7, 1
+     380: goto          289
+     383: invokestatic  #271                // Method resetKeybinds:()V
+     386: goto          390
+     389: astore_0
+     390: return
+    Exception table:
+       from    to  target type
+          70    84    90   Class java/lang/Throwable
+         148   182   185   Class java/lang/Throwable
+         331   338   341   Class java/lang/Throwable
+         343   350   353   Class java/lang/Throwable
+           0     8   389   Class java/lang/Throwable
+           9    18   389   Class java/lang/Throwable
+          19   386   389   Class java/lang/Throwable
+
+  private static void setKeyCodeSafe(net.minecraft.client.settings.KeyBinding, int);
+    Code:
+       0: aload_0
+       1: ifnonnull     5
+       4: return
+       5: aload_0
+       6: iload_1
+       7: invokevirtual #274                // Method net/minecraft/client/settings/KeyBinding.func_151462_b:(I)V
+      10: goto          98
+      13: astore_2
+      14: aload_0
+      15: iload_1
+      16: invokevirtual #278                // Method net/minecraft/client/settings/KeyBinding.setKeyCode:(I)V
+      19: goto          98
+      22: astore_3
+      23: ldc           #220                // class net/minecraft/client/settings/KeyBinding
+      25: invokevirtual #196                // Method java/lang/Class.getDeclaredFields:()[Ljava/lang/reflect/Field;
+      28: astore        4
+      30: aload         4
+      32: arraylength
+      33: istore        5
+      35: iconst_0
+      36: istore        6
+      38: iload         6
+      40: iload         5
+      42: if_icmpge     93
+      45: aload         4
+      47: iload         6
+      49: aaload
+      50: astore        7
+      52: aload         7
+      54: invokevirtual #234                // Method java/lang/reflect/Field.getModifiers:()I
+      57: invokestatic  #238                // Method java/lang/reflect/Modifier.isStatic:(I)Z
+      60: ifne          87
+      63: aload         7
+      65: invokevirtual #202                // Method java/lang/reflect/Field.getType:()Ljava/lang/Class;
+      68: getstatic     #281                // Field java/lang/Integer.TYPE:Ljava/lang/Class;
+      71: if_acmpne     87
+      74: aload         7
+      76: iconst_1
+      77: invokevirtual #209                // Method java/lang/reflect/Field.setAccessible:(Z)V
+      80: aload         7
+      82: aload_0
+      83: iload_1
+      84: invokevirtual #287                // Method java/lang/reflect/Field.setInt:(Ljava/lang/Object;I)V
+      87: iinc          6, 1
+      90: goto          38
+      93: goto          98
+      96: astore        4
+      98: return
+    Exception table:
+       from    to  target type
+           5    10    13   Class java/lang/Throwable
+          14    19    22   Class java/lang/Throwable
+          23    93    96   Class java/lang/Throwable
+
+  private static java.lang.String getCategorySafe(net.minecraft.client.settings.KeyBinding, java.util.List<java.lang.reflect.Field>);
+    Code:
+       0: aload_0
+       1: ifnonnull     6
+       4: aconst_null
+       5: areturn
+       6: iconst_3
+       7: anewarray     #26                 // class java/lang/String
+      10: dup
+      11: iconst_0
+      12: ldc_w         #291                // String func_151466_e
+      15: aastore
+      16: dup
+      17: iconst_1
+      18: ldc_w         #293                // String getKeyCategory
+      21: aastore
+      22: dup
+      23: iconst_2
+      24: ldc_w         #295                // String e
+      27: aastore
+      28: astore_2
+      29: aload_2
+      30: arraylength
+      31: istore_3
+      32: iconst_0
+      33: istore        4
+      35: iload         4
+      37: iload_3
+      38: if_icmpge     103
+      41: aload_2
+      42: iload         4
+      44: aaload
+      45: astore        5
+      47: ldc           #220                // class net/minecraft/client/settings/KeyBinding
+      49: aload         5
+      51: iconst_0
+      52: anewarray     #197                // class java/lang/Class
+      55: invokevirtual #297                // Method java/lang/Class.getDeclaredMethod:(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      58: astore        6
+      60: aload         6
+      62: iconst_1
+      63: invokevirtual #301                // Method java/lang/reflect/Method.setAccessible:(Z)V
+      66: aload         6
+      68: aload_0
+      69: iconst_0
+      70: anewarray     #2                  // class java/lang/Object
+      73: invokevirtual #304                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+      76: astore        7
+      78: aload         7
+      80: instanceof    #26                 // class java/lang/String
+      83: ifeq          92
+      86: aload         7
+      88: checkcast     #26                 // class java/lang/String
+      91: areturn
+      92: goto          97
+      95: astore        6
+      97: iinc          4, 1
+     100: goto          35
+     103: aload_1
+     104: invokeinterface #308,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     109: astore_2
+     110: aload_2
+     111: invokeinterface #312,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     116: ifeq          185
+     119: aload_2
+     120: invokeinterface #318,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     125: checkcast     #203                // class java/lang/reflect/Field
+     128: astore_3
+     129: aload_3
+     130: invokevirtual #322                // Method java/lang/reflect/Field.getName:()Ljava/lang/String;
+     133: astore        4
+     135: aload         4
+     137: ldc_w         #323                // String keyCategory
+     140: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     143: ifne          168
+     146: aload         4
+     148: ldc_w         #325                // String field_74515_c
+     151: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     154: ifne          168
+     157: aload         4
+     159: ldc_w         #327                // String f
+     162: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     165: ifeq          177
+     168: aload_3
+     169: aload_0
+     170: invokevirtual #213                // Method java/lang/reflect/Field.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     173: checkcast     #26                 // class java/lang/String
+     176: areturn
+     177: goto          182
+     180: astore        4
+     182: goto          110
+     185: aconst_null
+     186: areturn
+    Exception table:
+       from    to  target type
+          47    91    95   Class java/lang/Throwable
+         129   176   180   Class java/lang/Throwable
+
+  private static boolean isUnwantedCat(java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnonnull     6
+       4: iconst_0
+       5: ireturn
+       6: aload_0
+       7: ldc_w         #329                // String ??[0-9a-fk-or]
+      10: ldc_w         #331                // String
+      13: invokevirtual #333                // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      16: invokevirtual #337                // Method java/lang/String.trim:()Ljava/lang/String;
+      19: invokevirtual #340                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+      22: astore_1
+      23: aload_1
+      24: ldc_w         #343                // String bedwars
+      27: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      30: ifne          83
+      33: aload_1
+      34: ldc_w         #348                // String bro
+      37: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      40: ifne          83
+      43: aload_1
+      44: ldc_w         #350                // String smoothfont
+      47: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      50: ifne          83
+      53: aload_1
+      54: ldc_w         #352                // String dropclient
+      57: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      60: ifne          83
+      63: aload_1
+      64: ldc_w         #354                // String itemphysic
+      67: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      70: ifne          83
+      73: aload_1
+      74: ldc_w         #356                // String crosshair
+      77: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      80: ifeq          87
+      83: iconst_1
+      84: goto          88
+      87: iconst_0
+      88: ireturn
+
+  private static boolean isUnwantedStr(java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnull        11
+       4: aload_0
+       5: invokevirtual #358                // Method java/lang/String.isEmpty:()Z
+       8: ifeq          13
+      11: iconst_0
+      12: ireturn
+      13: aload_0
+      14: iconst_0
+      15: invokevirtual #361                // Method java/lang/String.charAt:(I)C
+      18: istore_1
+      19: iload_1
+      20: ldc_w         #365                // int 57344
+      23: if_icmplt     35
+      26: iload_1
+      27: ldc_w         #366                // int 57376
+      30: if_icmpgt     35
+      33: iconst_1
+      34: ireturn
+      35: aload_0
+      36: ldc_w         #329                // String ??[0-9a-fk-or]
+      39: ldc_w         #331                // String
+      42: invokevirtual #333                // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      45: invokevirtual #337                // Method java/lang/String.trim:()Ljava/lang/String;
+      48: invokevirtual #340                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+      51: astore_2
+      52: aload_2
+      53: ldc_w         #343                // String bedwars
+      56: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      59: ifne          222
+      62: aload_2
+      63: ldc_w         #348                // String bro
+      66: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      69: ifne          222
+      72: aload_2
+      73: ldc_w         #367                // String ????????????
+      76: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      79: ifne          222
+      82: aload_2
+      83: ldc_w         #369                // String ??????????????
+      86: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      89: ifne          222
+      92: aload_2
+      93: ldc_w         #371                // String godbridge
+      96: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      99: ifne          222
+     102: aload_2
+     103: ldc_w         #373                // String ????????????????
+     106: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     109: ifne          222
+     112: aload_2
+     113: ldc_w         #375                // String ????????????
+     116: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     119: ifne          222
+     122: aload_2
+     123: ldc_w         #377                // String ????????????
+     126: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     129: ifne          222
+     132: aload_2
+     133: ldc_w         #379                // String ??????????????
+     136: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     139: ifne          222
+     142: aload_2
+     143: ldc_w         #381                // String ????????????????
+     146: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     149: ifne          222
+     152: aload_2
+     153: ldc_w         #383                // String fly ?? ??????????
+     156: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     159: ifne          222
+     162: aload_2
+     163: ldc_w         #385                // String ???????? ????????
+     166: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     169: ifne          222
+     172: aload_2
+     173: ldc_w         #387                // String ???????????? ???? ??????????????
+     176: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     179: ifne          222
+     182: aload_2
+     183: ldc_w         #389                // String /leave
+     186: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     189: ifne          222
+     192: aload_2
+     193: ldc_w         #391                // String /rejoin
+     196: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     199: ifne          222
+     202: aload_2
+     203: ldc_w         #393                // String /party warp
+     206: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     209: ifne          222
+     212: aload_2
+     213: ldc_w         #395                // String zoom
+     216: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     219: ifeq          226
+     222: iconst_1
+     223: goto          227
+     226: iconst_0
+     227: ireturn
+
+  private static void resetKeybinds();
+    Code:
+       0: invokestatic  #397                // Method net/minecraft/client/settings/KeyBinding.resetKeyBindingArrayAndHash:()V
+       3: goto          120
+       6: astore_0
+       7: ldc           #220                // class net/minecraft/client/settings/KeyBinding
+       9: invokevirtual #400                // Method java/lang/Class.getDeclaredMethods:()[Ljava/lang/reflect/Method;
+      12: astore_1
+      13: aload_1
+      14: arraylength
+      15: istore_2
+      16: iconst_0
+      17: istore_3
+      18: iload_3
+      19: iload_2
+      20: if_icmpge     116
+      23: aload_1
+      24: iload_3
+      25: aaload
+      26: astore        4
+      28: aload         4
+      30: invokevirtual #404                // Method java/lang/reflect/Method.getParameterTypes:()[Ljava/lang/Class;
+      33: arraylength
+      34: ifne          110
+      37: aload         4
+      39: invokevirtual #408                // Method java/lang/reflect/Method.getModifiers:()I
+      42: invokestatic  #238                // Method java/lang/reflect/Modifier.isStatic:(I)Z
+      45: ifeq          110
+      48: aload         4
+      50: invokevirtual #409                // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+      53: ldc_w         #410                // String resetKeyBindingArrayAndHash
+      56: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      59: ifne          90
+      62: aload         4
+      64: invokevirtual #409                // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+      67: ldc_w         #411                // String func_74508
+      70: invokevirtual #413                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      73: ifne          90
+      76: aload         4
+      78: invokevirtual #409                // Method java/lang/reflect/Method.getName:()Ljava/lang/String;
+      81: ldc_w         #416                // String b
+      84: invokevirtual #25                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      87: ifeq          110
+      90: aload         4
+      92: iconst_1
+      93: invokevirtual #301                // Method java/lang/reflect/Method.setAccessible:(Z)V
+      96: aload         4
+      98: aconst_null
+      99: iconst_0
+     100: anewarray     #2                  // class java/lang/Object
+     103: invokevirtual #304                // Method java/lang/reflect/Method.invoke:(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+     106: pop
+     107: goto          116
+     110: iinc          3, 1
+     113: goto          18
+     116: goto          120
+     119: astore_1
+     120: return
+    Exception table:
+       from    to  target type
+           0     3     6   Class java/lang/Throwable
+           7   116   119   Class java/lang/Throwable
+
+  public static void sanitizeLogs();
+    Code:
+       0: invokestatic  #180                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: astore_0
+       4: aload_0
+       5: ifnull        15
+       8: aload_0
+       9: getfield      #418                // Field net/minecraft/client/Minecraft.field_71412_D:Ljava/io/File;
+      12: ifnonnull     16
+      15: return
+      16: new           #422                // class java/io/File
+      19: dup
+      20: aload_0
+      21: getfield      #418                // Field net/minecraft/client/Minecraft.field_71412_D:Ljava/io/File;
+      24: ldc_w         #424                // String logs
+      27: invokespecial #426                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      30: astore_1
+      31: aload_1
+      32: invokevirtual #429                // Method java/io/File.exists:()Z
+      35: ifeq          45
+      38: aload_1
+      39: invokevirtual #432                // Method java/io/File.isDirectory:()Z
+      42: ifne          46
+      45: return
+      46: aload_1
+      47: invokevirtual #435                // Method java/io/File.listFiles:()[Ljava/io/File;
+      50: astore_2
+      51: aload_2
+      52: ifnonnull     56
+      55: return
+      56: bipush        12
+      58: anewarray     #26                 // class java/lang/String
+      61: dup
+      62: iconst_0
+      63: ldc_w         #439                // String bedwarsbro
+      66: aastore
+      67: dup
+      68: iconst_1
+      69: ldc_w         #441                // String customhelper
+      72: aastore
+      73: dup
+      74: iconst_2
+      75: ldc_w         #352                // String dropclient
+      78: aastore
+      79: dup
+      80: iconst_3
+      81: ldc_w         #443                // String panic activated
+      84: aastore
+      85: dup
+      86: iconst_4
+      87: ldc_w         #445                // String purged keybindings
+      90: aastore
+      91: dup
+      92: iconst_5
+      93: ldc_w         #447                // String hintsbedscanner
+      96: aastore
+      97: dup
+      98: bipush        6
+     100: ldc_w         #449                // String hintsfinder
+     103: aastore
+     104: dup
+     105: bipush        7
+     107: ldc_w         #451                // String streambypass
+     110: aastore
+     111: dup
+     112: bipush        8
+     114: ldc_w         #453                // String killaura
+     117: aastore
+     118: dup
+     119: bipush        9
+     121: ldc_w         #455                // String aimbot
+     124: aastore
+     125: dup
+     126: bipush        10
+     128: ldc_w         #383                // String fly ?? ??????????
+     131: aastore
+     132: dup
+     133: bipush        11
+     135: ldc_w         #457                // String fake-fireball
+     138: aastore
+     139: astore_3
+     140: aload_2
+     141: astore        4
+     143: aload         4
+     145: arraylength
+     146: istore        5
+     148: iconst_0
+     149: istore        6
+     151: iload         6
+     153: iload         5
+     155: if_icmpge     199
+     158: aload         4
+     160: iload         6
+     162: aaload
+     163: astore        7
+     165: aload         7
+     167: invokevirtual #459                // Method java/io/File.isFile:()Z
+     170: ifeq          193
+     173: aload         7
+     175: invokevirtual #462                // Method java/io/File.getName:()Ljava/lang/String;
+     178: ldc_w         #463                // String .log
+     181: invokevirtual #465                // Method java/lang/String.endsWith:(Ljava/lang/String;)Z
+     184: ifeq          193
+     187: aload         7
+     189: aload_3
+     190: invokestatic  #468                // Method cleanFile:(Ljava/io/File;[Ljava/lang/String;)V
+     193: iinc          6, 1
+     196: goto          151
+     199: goto          203
+     202: astore_0
+     203: return
+    Exception table:
+       from    to  target type
+           0    15   202   Class java/lang/Throwable
+          16    45   202   Class java/lang/Throwable
+          46    55   202   Class java/lang/Throwable
+          56   199   202   Class java/lang/Throwable
+
+  private static void cleanFile(java.io.File, java.lang.String[]);
+    Code:
+       0: aconst_null
+       1: astore_2
+       2: new           #472                // class java/io/RandomAccessFile
+       5: dup
+       6: aload_0
+       7: ldc_w         #474                // String rw
+      10: invokespecial #476                // Method java/io/RandomAccessFile."<init>":(Ljava/io/File;Ljava/lang/String;)V
+      13: astore_2
+      14: aload_2
+      15: invokevirtual #477                // Method java/io/RandomAccessFile.length:()J
+      18: lstore_3
+      19: lload_3
+      20: ldc2_w        #481                // long 30000000l
+      23: lcmp
+      24: ifle          41
+      27: aload_2
+      28: ifnull        40
+      31: aload_2
+      32: invokevirtual #483                // Method java/io/RandomAccessFile.close:()V
+      35: goto          40
+      38: astore        5
+      40: return
+      41: lload_3
+      42: l2i
+      43: newarray       byte
+      45: astore        5
+      47: aload_2
+      48: aload         5
+      50: invokevirtual #486                // Method java/io/RandomAccessFile.readFully:([B)V
+      53: new           #26                 // class java/lang/String
+      56: dup
+      57: aload         5
+      59: getstatic     #490                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+      62: invokespecial #496                // Method java/lang/String."<init>":([BLjava/nio/charset/Charset;)V
+      65: astore        6
+      67: aload         6
+      69: ldc_w         #499                // String \r\n|\n
+      72: invokevirtual #501                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      75: astore        7
+      77: new           #505                // class java/lang/StringBuilder
+      80: dup
+      81: aload         6
+      83: invokevirtual #507                // Method java/lang/String.length:()I
+      86: invokespecial #509                // Method java/lang/StringBuilder."<init>":(I)V
+      89: astore        8
+      91: iconst_0
+      92: istore        9
+      94: aload         7
+      96: astore        10
+      98: aload         10
+     100: arraylength
+     101: istore        11
+     103: iconst_0
+     104: istore        12
+     106: iload         12
+     108: iload         11
+     110: if_icmpge     208
+     113: aload         10
+     115: iload         12
+     117: aaload
+     118: astore        13
+     120: aload         13
+     122: invokevirtual #340                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+     125: astore        14
+     127: iconst_0
+     128: istore        15
+     130: aload_1
+     131: astore        16
+     133: aload         16
+     135: arraylength
+     136: istore        17
+     138: iconst_0
+     139: istore        18
+     141: iload         18
+     143: iload         17
+     145: if_icmpge     177
+     148: aload         16
+     150: iload         18
+     152: aaload
+     153: astore        19
+     155: aload         14
+     157: aload         19
+     159: invokevirtual #345                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     162: ifeq          171
+     165: iconst_1
+     166: istore        15
+     168: goto          177
+     171: iinc          18, 1
+     174: goto          141
+     177: iload         15
+     179: ifne          199
+     182: aload         8
+     184: aload         13
+     186: invokevirtual #511                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     189: ldc_w         #515                // String \r\n
+     192: invokevirtual #511                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     195: pop
+     196: goto          202
+     199: iconst_1
+     200: istore        9
+     202: iinc          12, 1
+     205: goto          106
+     208: iload         9
+     210: ifeq          245
+     213: aload         8
+     215: invokevirtual #517                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     218: getstatic     #490                // Field java/nio/charset/StandardCharsets.UTF_8:Ljava/nio/charset/Charset;
+     221: invokevirtual #520                // Method java/lang/String.getBytes:(Ljava/nio/charset/Charset;)[B
+     224: astore        10
+     226: aload_2
+     227: lconst_0
+     228: invokevirtual #524                // Method java/io/RandomAccessFile.seek:(J)V
+     231: aload_2
+     232: aload         10
+     234: invokevirtual #528                // Method java/io/RandomAccessFile.write:([B)V
+     237: aload_2
+     238: aload         10
+     240: arraylength
+     241: i2l
+     242: invokevirtual #531                // Method java/io/RandomAccessFile.setLength:(J)V
+     245: aload_2
+     246: ifnull        294
+     249: aload_2
+     250: invokevirtual #483                // Method java/io/RandomAccessFile.close:()V
+     253: goto          294
+     256: astore_3
+     257: goto          294
+     260: astore_3
+     261: aload_2
+     262: ifnull        294
+     265: aload_2
+     266: invokevirtual #483                // Method java/io/RandomAccessFile.close:()V
+     269: goto          294
+     272: astore_3
+     273: goto          294
+     276: astore        20
+     278: aload_2
+     279: ifnull        291
+     282: aload_2
+     283: invokevirtual #483                // Method java/io/RandomAccessFile.close:()V
+     286: goto          291
+     289: astore        21
+     291: aload         20
+     293: athrow
+     294: return
+    Exception table:
+       from    to  target type
+          31    35    38   Class java/lang/Throwable
+         249   253   256   Class java/lang/Throwable
+           2    27   260   Class java/lang/Throwable
+          41   245   260   Class java/lang/Throwable
+         265   269   272   Class java/lang/Throwable
+           2    27   276   any
+          41   245   276   any
+         282   286   289   Class java/lang/Throwable
+         276   278   276   any
+
+  public static void wipeSensitiveMemory();
+    Code:
+       0: invokestatic  #534                // Method java/lang/System.gc:()V
+       3: goto          7
+       6: astore_0
+       7: return
+    Exception table:
+       from    to  target type
+           0     3     6   Class java/lang/Throwable
+
+  public static void wipeString(java.lang.String);
+    Code:
+       0: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #7                  // Field isPanicked:Z
+       4: return
+}

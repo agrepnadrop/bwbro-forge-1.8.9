@@ -1,0 +1,25 @@
+Compiled from "CustomScoreboard.java"
+public class com.dimchig.bedwarsbro.CustomScoreboard$BedwarsTeam {
+  public com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR color;
+
+  public java.util.List<com.dimchig.bedwarsbro.CustomScoreboard$BedwarsPlayer> players;
+
+  public com.dimchig.bedwarsbro.CustomScoreboard$TEAM_STATE state;
+
+  public com.dimchig.bedwarsbro.CustomScoreboard$BedwarsTeam(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: aload_0
+       1: invokespecial #29                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #31                 // Field color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+       9: aload_0
+      10: new           #33                 // class java/util/ArrayList
+      13: dup
+      14: invokespecial #34                 // Method java/util/ArrayList."<init>":()V
+      17: putfield      #36                 // Field players:Ljava/util/List;
+      20: aload_0
+      21: getstatic     #39                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      24: putfield      #41                 // Field state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      27: return
+}

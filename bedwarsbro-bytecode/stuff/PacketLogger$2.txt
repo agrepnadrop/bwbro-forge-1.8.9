@@ -1,0 +1,77 @@
+Compiled from "PacketLogger.java"
+final class com.dimchig.bedwarsbro.stuff.PacketLogger$2 implements java.lang.Runnable {
+  final int val$delay;
+
+  final int val$index;
+
+  final int[] val$windowIds;
+
+  final int[] val$slotIds;
+
+  final int[] val$clickModes;
+
+  com.dimchig.bedwarsbro.stuff.PacketLogger$2(int, int, int[], int[], int[]);
+    Code:
+       0: aload_0
+       1: iload_1
+       2: putfield      #23                 // Field val$delay:I
+       5: aload_0
+       6: iload_2
+       7: putfield      #25                 // Field val$index:I
+      10: aload_0
+      11: aload_3
+      12: putfield      #27                 // Field val$windowIds:[I
+      15: aload_0
+      16: aload         4
+      18: putfield      #29                 // Field val$slotIds:[I
+      21: aload_0
+      22: aload         5
+      24: putfield      #31                 // Field val$clickModes:[I
+      27: aload_0
+      28: invokespecial #34                 // Method java/lang/Object."<init>":()V
+      31: return
+
+  public void run();
+    Code:
+       0: getstatic     #45                 // Field java/util/concurrent/TimeUnit.MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+       3: aload_0
+       4: getfield      #23                 // Field val$delay:I
+       7: aload_0
+       8: getfield      #25                 // Field val$index:I
+      11: imul
+      12: i2l
+      13: invokevirtual #49                 // Method java/util/concurrent/TimeUnit.sleep:(J)V
+      16: aload_0
+      17: getfield      #27                 // Field val$windowIds:[I
+      20: aload_0
+      21: getfield      #25                 // Field val$index:I
+      24: iaload
+      25: aload_0
+      26: getfield      #29                 // Field val$slotIds:[I
+      29: aload_0
+      30: getfield      #25                 // Field val$index:I
+      33: iaload
+      34: iconst_0
+      35: aload_0
+      36: getfield      #31                 // Field val$clickModes:[I
+      39: aload_0
+      40: getfield      #25                 // Field val$index:I
+      43: iaload
+      44: new           #51                 // class net/minecraft/item/ItemStack
+      47: dup
+      48: getstatic     #57                 // Field net/minecraft/init/Blocks.field_180405_aT:Lnet/minecraft/block/Block;
+      51: invokespecial #60                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/block/Block;)V
+      54: aload_0
+      55: getfield      #25                 // Field val$index:I
+      58: bipush        10
+      60: iadd
+      61: invokestatic  #64                 // Method com/dimchig/bedwarsbro/stuff/PacketLogger.sendCustomClickWindowPacket:(IIIILnet/minecraft/item/ItemStack;I)V
+      64: goto          72
+      67: astore_1
+      68: aload_1
+      69: invokevirtual #67                 // Method java/lang/InterruptedException.printStackTrace:()V
+      72: return
+    Exception table:
+       from    to  target type
+           0    64    67   Class java/lang/InterruptedException
+}

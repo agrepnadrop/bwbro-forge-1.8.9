@@ -1,0 +1,26 @@
+Compiled from "ParticleSharpnessEffect.java"
+public class com.dimchig.bedwarsbro.particles.ParticleSharpnessEffect extends net.minecraft.client.particle.EntityCrit2FX {
+  public com.dimchig.bedwarsbro.particles.ParticleSharpnessEffect(net.minecraft.world.World, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: dconst_0
+       8: dconst_0
+       9: dconst_0
+      10: invokespecial #10                 // Method net/minecraft/client/particle/EntityCrit2FX."<init>":(Lnet/minecraft/world/World;DDDDDD)V
+      13: new           #12                 // class java/util/Random
+      16: dup
+      17: invokespecial #15                 // Method java/util/Random."<init>":()V
+      20: astore        8
+      22: aload_0
+      23: bipush        7
+      25: aload         8
+      27: iconst_3
+      28: invokevirtual #19                 // Method java/util/Random.nextInt:(I)I
+      31: iadd
+      32: putfield      #23                 // Field field_70547_e:I
+      35: return
+}

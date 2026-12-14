@@ -1,0 +1,1230 @@
+Compiled from "KeybindHandler.java"
+public class com.dimchig.bedwarsbro.KeybindHandler {
+  static net.minecraft.client.Minecraft mc;
+
+  net.minecraft.client.settings.KeyBinding keyHintsBedScanner;
+
+  net.minecraft.client.settings.KeyBinding keyHintsFinder;
+
+  net.minecraft.client.settings.KeyBinding keyBridgeautoAngle;
+
+  net.minecraft.client.settings.KeyBinding keyPlayerFocus;
+
+  net.minecraft.client.settings.KeyBinding keyCommandLeave;
+
+  net.minecraft.client.settings.KeyBinding keyCommandRejoin;
+
+  net.minecraft.client.settings.KeyBinding keyCommandLeaveRejoin;
+
+  net.minecraft.client.settings.KeyBinding keyCommandPartyWarp;
+
+  net.minecraft.client.settings.KeyBinding keyRotateBind;
+
+  net.minecraft.client.settings.KeyBinding keyZoomMinimap;
+
+  net.minecraft.client.settings.KeyBinding keyPlaceBlockUnderPlayer;
+
+  net.minecraft.client.settings.KeyBinding keyLobbyFly;
+
+  net.minecraft.client.settings.KeyBinding keyLookAtMyBase;
+
+  net.minecraft.client.settings.KeyBinding keyFreezeCluth;
+
+  net.minecraft.client.settings.KeyBinding keyShowLastLightning;
+
+  net.minecraft.client.settings.KeyBinding keySpawnFakeFireball;
+
+  net.minecraft.client.settings.KeyBinding keyMCAttack;
+
+  net.minecraft.client.settings.KeyBinding keyMCUseItem;
+
+  net.minecraft.client.settings.KeyBinding keyTab;
+
+  public static java.lang.String filename;
+
+  boolean flagPlaceBlockUnderPlayer;
+
+  boolean flagTowerDefence;
+
+  private java.util.ArrayList<com.dimchig.bedwarsbro.gui.GuiMinimap$Pos> mybeds;
+
+  public com.dimchig.bedwarsbro.KeybindHandler(com.dimchig.bedwarsbro.Main);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #7                  // Field flagPlaceBlockUnderPlayer:Z
+       9: aload_0
+      10: iconst_0
+      11: putfield      #13                 // Field flagTowerDefence:Z
+      14: aload_0
+      15: new           #16                 // class java/util/ArrayList
+      18: dup
+      19: invokespecial #18                 // Method java/util/ArrayList."<init>":()V
+      22: putfield      #19                 // Field mybeds:Ljava/util/ArrayList;
+      25: invokestatic  #23                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      28: putstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      31: aload_0
+      32: invokevirtual #33                 // Method readKeys:()V
+      35: return
+
+  void readKeys();
+    Code:
+       0: getstatic     #36                 // Field filename:Ljava/lang/String;
+       3: invokestatic  #40                 // Method com/dimchig/bedwarsbro/FileManager.readFile:(Ljava/lang/String;)Ljava/lang/String;
+       6: astore_1
+       7: aload_1
+       8: ifnull        19
+      11: aload_1
+      12: invokevirtual #46                 // Method java/lang/String.length:()I
+      15: iconst_3
+      16: if_icmpge     23
+      19: aload_0
+      20: invokevirtual #52                 // Method initKeys:()V
+      23: getstatic     #36                 // Field filename:Ljava/lang/String;
+      26: invokestatic  #40                 // Method com/dimchig/bedwarsbro/FileManager.readFile:(Ljava/lang/String;)Ljava/lang/String;
+      29: dup
+      30: astore_1
+      31: ifnull        42
+      34: aload_1
+      35: invokevirtual #46                 // Method java/lang/String.length:()I
+      38: iconst_3
+      39: if_icmpge     43
+      42: return
+      43: ldc           #55                 // String SmoothFont
+      45: astore_2
+      46: aload_1
+      47: ldc           #57                 // String ;
+      49: invokevirtual #59                 // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      52: astore_3
+      53: aload_3
+      54: iconst_0
+      55: aaload
+      56: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      59: istore        4
+      61: aload_3
+      62: iconst_1
+      63: aaload
+      64: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      67: istore        5
+      69: aload_3
+      70: iconst_2
+      71: aaload
+      72: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      75: istore        6
+      77: aload_3
+      78: iconst_3
+      79: aaload
+      80: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      83: istore        7
+      85: aload_3
+      86: iconst_4
+      87: aaload
+      88: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      91: istore        8
+      93: aload_3
+      94: iconst_5
+      95: aaload
+      96: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      99: istore        9
+     101: aload_3
+     102: bipush        6
+     104: aaload
+     105: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     108: istore        10
+     110: aload_3
+     111: bipush        7
+     113: aaload
+     114: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     117: istore        11
+     119: aload_3
+     120: bipush        8
+     122: aaload
+     123: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     126: istore        12
+     128: aload_3
+     129: bipush        9
+     131: aaload
+     132: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     135: istore        13
+     137: aload_3
+     138: bipush        10
+     140: aaload
+     141: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     144: istore        14
+     146: aload_3
+     147: bipush        11
+     149: aaload
+     150: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     153: istore        15
+     155: aload_3
+     156: bipush        12
+     158: aaload
+     159: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     162: istore        16
+     164: aload_3
+     165: bipush        13
+     167: aaload
+     168: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     171: istore        17
+     173: aload_3
+     174: bipush        14
+     176: aaload
+     177: invokestatic  #63                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     180: istore        18
+     182: ldc           #69                 // int 57344
+     184: istore        19
+     186: aload_0
+     187: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     190: dup
+     191: new           #72                 // class java/lang/StringBuilder
+     194: dup
+     195: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     198: iload         19
+     200: iconst_1
+     201: iadd
+     202: i2c
+     203: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     206: ldc           #79                 // String &f?????? &c???????
+     208: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     211: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     214: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     217: iload         4
+     219: aload_2
+     220: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     223: putfield      #96                 // Field keyHintsBedScanner:Lnet/minecraft/client/settings/KeyBinding;
+     226: aload_0
+     227: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     230: dup
+     231: new           #72                 // class java/lang/StringBuilder
+     234: dup
+     235: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     238: iload         19
+     240: iconst_2
+     241: iadd
+     242: i2c
+     243: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     246: ldc           #100                // String &f????? &b???????
+     248: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     251: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     254: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     257: iload         5
+     259: aload_2
+     260: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     263: putfield      #102                // Field keyHintsFinder:Lnet/minecraft/client/settings/KeyBinding;
+     266: aload_0
+     267: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     270: dup
+     271: new           #72                 // class java/lang/StringBuilder
+     274: dup
+     275: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     278: iload         19
+     280: iconst_3
+     281: iadd
+     282: i2c
+     283: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     286: ldc           #105                // String &f??????? &c/leave
+     288: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     291: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     294: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     297: iload         6
+     299: aload_2
+     300: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     303: putfield      #107                // Field keyCommandLeave:Lnet/minecraft/client/settings/KeyBinding;
+     306: aload_0
+     307: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     310: dup
+     311: new           #72                 // class java/lang/StringBuilder
+     314: dup
+     315: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     318: iload         19
+     320: iconst_4
+     321: iadd
+     322: i2c
+     323: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     326: ldc           #110                // String &f??????? &a/rejoin
+     328: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     331: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     334: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     337: iload         7
+     339: aload_2
+     340: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     343: putfield      #112                // Field keyCommandRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     346: aload_0
+     347: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     350: dup
+     351: new           #72                 // class java/lang/StringBuilder
+     354: dup
+     355: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     358: iload         19
+     360: iconst_5
+     361: iadd
+     362: i2c
+     363: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     366: ldc           #115                // String &f??????? &c/leave &7+ &a/rejoin
+     368: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     371: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     374: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     377: iload         8
+     379: aload_2
+     380: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     383: putfield      #117                // Field keyCommandLeaveRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     386: aload_0
+     387: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     390: dup
+     391: new           #72                 // class java/lang/StringBuilder
+     394: dup
+     395: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     398: iload         19
+     400: bipush        6
+     402: iadd
+     403: i2c
+     404: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     407: ldc           #120                // String &f??????? &e/party warp
+     409: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     412: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     415: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     418: iload         9
+     420: aload_2
+     421: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     424: putfield      #122                // Field keyCommandPartyWarp:Lnet/minecraft/client/settings/KeyBinding;
+     427: aload_0
+     428: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     431: dup
+     432: new           #72                 // class java/lang/StringBuilder
+     435: dup
+     436: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     439: iload         19
+     441: bipush        7
+     443: iadd
+     444: i2c
+     445: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     448: ldc           #125                // String &f???? ?? &c????????
+     450: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     453: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     456: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     459: iload         10
+     461: aload_2
+     462: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     465: putfield      #127                // Field keyRotateBind:Lnet/minecraft/client/settings/KeyBinding;
+     468: aload_0
+     469: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     472: dup
+     473: new           #72                 // class java/lang/StringBuilder
+     476: dup
+     477: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     480: iload         19
+     482: bipush        8
+     484: iadd
+     485: i2c
+     486: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     489: ldc           #130                // String &bZoom &f????????
+     491: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     494: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     497: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     500: iload         11
+     502: aload_2
+     503: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     506: putfield      #132                // Field keyZoomMinimap:Lnet/minecraft/client/settings/KeyBinding;
+     509: aload_0
+     510: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     513: dup
+     514: new           #72                 // class java/lang/StringBuilder
+     517: dup
+     518: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     521: iload         19
+     523: bipush        9
+     525: iadd
+     526: i2c
+     527: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     530: ldc           #135                // String &f?????????? &6???? ??? GodBridge
+     532: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     535: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     538: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     541: iload         12
+     543: aload_2
+     544: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     547: putfield      #137                // Field keyBridgeautoAngle:Lnet/minecraft/client/settings/KeyBinding;
+     550: aload_0
+     551: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     554: dup
+     555: new           #72                 // class java/lang/StringBuilder
+     558: dup
+     559: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     562: iload         19
+     564: bipush        10
+     566: iadd
+     567: i2c
+     568: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     571: ldc           #140                // String &f?????? ?? ??????? ? &e????? &7(?? ???)
+     573: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     576: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     579: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     582: iload         13
+     584: aload_2
+     585: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     588: putfield      #142                // Field keyPlaceBlockUnderPlayer:Lnet/minecraft/client/settings/KeyBinding;
+     591: aload_0
+     592: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     595: dup
+     596: new           #72                 // class java/lang/StringBuilder
+     599: dup
+     600: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     603: iload         19
+     605: bipush        11
+     607: iadd
+     608: i2c
+     609: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     612: ldc           #145                // String &aFly &f? ?????
+     614: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     617: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     620: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     623: iload         14
+     625: aload_2
+     626: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     629: putfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     632: aload_0
+     633: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     636: dup
+     637: new           #72                 // class java/lang/StringBuilder
+     640: dup
+     641: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     644: iload         19
+     646: bipush        12
+     648: iadd
+     649: i2c
+     650: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     653: ldc           #150                // String &f?????????? ?? &c???? ????
+     655: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     658: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     661: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     664: iload         15
+     666: aload_2
+     667: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     670: putfield      #152                // Field keyLookAtMyBase:Lnet/minecraft/client/settings/KeyBinding;
+     673: aload_0
+     674: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     677: dup
+     678: new           #72                 // class java/lang/StringBuilder
+     681: dup
+     682: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     685: iload         19
+     687: bipush        13
+     689: iadd
+     690: i2c
+     691: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     694: ldc           #155                // String &b????????? &f???? ??? ??????
+     696: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     699: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     702: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     705: iload         16
+     707: aload_2
+     708: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     711: putfield      #157                // Field keyFreezeCluth:Lnet/minecraft/client/settings/KeyBinding;
+     714: aload_0
+     715: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     718: dup
+     719: new           #72                 // class java/lang/StringBuilder
+     722: dup
+     723: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     726: iload         19
+     728: bipush        14
+     730: iadd
+     731: i2c
+     732: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     735: ldc           #160                // String &b???????? ????????? &b??????
+     737: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     740: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     743: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     746: iload         17
+     748: aload_2
+     749: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     752: putfield      #162                // Field keyShowLastLightning:Lnet/minecraft/client/settings/KeyBinding;
+     755: aload_0
+     756: new           #70                 // class net/minecraft/client/settings/KeyBinding
+     759: dup
+     760: new           #72                 // class java/lang/StringBuilder
+     763: dup
+     764: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     767: iload         19
+     769: bipush        15
+     771: iadd
+     772: i2c
+     773: invokevirtual #75                 // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     776: ldc           #165                // String &f?????????? &6????-??????? &7(?????? ?????? ??)
+     778: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     781: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     784: invokestatic  #88                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     787: iload         18
+     789: aload_2
+     790: invokespecial #93                 // Method net/minecraft/client/settings/KeyBinding."<init>":(Ljava/lang/String;ILjava/lang/String;)V
+     793: putfield      #167                // Field keySpawnFakeFireball:Lnet/minecraft/client/settings/KeyBinding;
+     796: aload_0
+     797: getfield      #96                 // Field keyHintsBedScanner:Lnet/minecraft/client/settings/KeyBinding;
+     800: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     803: aload_0
+     804: getfield      #102                // Field keyHintsFinder:Lnet/minecraft/client/settings/KeyBinding;
+     807: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     810: aload_0
+     811: getfield      #137                // Field keyBridgeautoAngle:Lnet/minecraft/client/settings/KeyBinding;
+     814: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     817: aload_0
+     818: getfield      #107                // Field keyCommandLeave:Lnet/minecraft/client/settings/KeyBinding;
+     821: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     824: aload_0
+     825: getfield      #112                // Field keyCommandRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     828: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     831: aload_0
+     832: getfield      #117                // Field keyCommandLeaveRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     835: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     838: aload_0
+     839: getfield      #122                // Field keyCommandPartyWarp:Lnet/minecraft/client/settings/KeyBinding;
+     842: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     845: aload_0
+     846: getfield      #127                // Field keyRotateBind:Lnet/minecraft/client/settings/KeyBinding;
+     849: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     852: aload_0
+     853: getfield      #132                // Field keyZoomMinimap:Lnet/minecraft/client/settings/KeyBinding;
+     856: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     859: aload_0
+     860: getfield      #142                // Field keyPlaceBlockUnderPlayer:Lnet/minecraft/client/settings/KeyBinding;
+     863: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     866: aload_0
+     867: getfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     870: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     873: aload_0
+     874: getfield      #152                // Field keyLookAtMyBase:Lnet/minecraft/client/settings/KeyBinding;
+     877: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     880: aload_0
+     881: getfield      #157                // Field keyFreezeCluth:Lnet/minecraft/client/settings/KeyBinding;
+     884: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     887: aload_0
+     888: getfield      #162                // Field keyShowLastLightning:Lnet/minecraft/client/settings/KeyBinding;
+     891: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     894: aload_0
+     895: getfield      #167                // Field keySpawnFakeFireball:Lnet/minecraft/client/settings/KeyBinding;
+     898: invokestatic  #170                // Method net/minecraftforge/fml/client/registry/ClientRegistry.registerKeyBinding:(Lnet/minecraft/client/settings/KeyBinding;)V
+     901: aload_0
+     902: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     905: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     908: getfield      #180                // Field net/minecraft/client/settings/GameSettings.field_152398_ap:Lnet/minecraft/client/settings/KeyBinding;
+     911: putfield      #185                // Field keyPlayerFocus:Lnet/minecraft/client/settings/KeyBinding;
+     914: aload_0
+     915: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     918: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     921: getfield      #188                // Field net/minecraft/client/settings/GameSettings.field_74312_F:Lnet/minecraft/client/settings/KeyBinding;
+     924: putfield      #191                // Field keyMCAttack:Lnet/minecraft/client/settings/KeyBinding;
+     927: aload_0
+     928: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     931: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     934: getfield      #194                // Field net/minecraft/client/settings/GameSettings.field_74313_G:Lnet/minecraft/client/settings/KeyBinding;
+     937: putfield      #197                // Field keyMCUseItem:Lnet/minecraft/client/settings/KeyBinding;
+     940: aload_0
+     941: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     944: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     947: getfield      #200                // Field net/minecraft/client/settings/GameSettings.field_74321_H:Lnet/minecraft/client/settings/KeyBinding;
+     950: putfield      #203                // Field keyTab:Lnet/minecraft/client/settings/KeyBinding;
+     953: goto          957
+     956: astore_3
+     957: return
+    Exception table:
+       from    to  target type
+          46   953   956   Class java/lang/Exception
+
+  void initKeys();
+    Code:
+       0: ldc           #208                // String
+       2: astore_1
+       3: new           #72                 // class java/lang/StringBuilder
+       6: dup
+       7: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      10: aload_1
+      11: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: ldc           #210                // String 19;
+      16: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      19: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      22: astore_1
+      23: new           #72                 // class java/lang/StringBuilder
+      26: dup
+      27: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      30: aload_1
+      31: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      34: ldc           #212                // String 82;
+      36: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      39: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      42: astore_1
+      43: new           #72                 // class java/lang/StringBuilder
+      46: dup
+      47: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      50: aload_1
+      51: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      54: ldc           #214                // String 71;
+      56: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      62: astore_1
+      63: new           #72                 // class java/lang/StringBuilder
+      66: dup
+      67: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      70: aload_1
+      71: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      74: ldc           #216                // String 72;
+      76: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      79: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      82: astore_1
+      83: new           #72                 // class java/lang/StringBuilder
+      86: dup
+      87: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      90: aload_1
+      91: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      94: ldc           #218                // String 36;
+      96: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     102: astore_1
+     103: new           #72                 // class java/lang/StringBuilder
+     106: dup
+     107: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     110: aload_1
+     111: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     114: ldc           #220                // String 73;
+     116: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     119: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     122: astore_1
+     123: new           #72                 // class java/lang/StringBuilder
+     126: dup
+     127: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     130: aload_1
+     131: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     134: ldc           #222                // String 41;
+     136: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     139: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     142: astore_1
+     143: new           #72                 // class java/lang/StringBuilder
+     146: dup
+     147: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     150: aload_1
+     151: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     154: ldc           #224                // String 0;
+     156: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     159: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     162: astore_1
+     163: new           #72                 // class java/lang/StringBuilder
+     166: dup
+     167: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     170: aload_1
+     171: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     174: ldc           #226                // String 48;
+     176: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     179: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     182: astore_1
+     183: new           #72                 // class java/lang/StringBuilder
+     186: dup
+     187: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     190: aload_1
+     191: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     194: ldc           #228                // String 33;
+     196: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     199: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     202: astore_1
+     203: new           #72                 // class java/lang/StringBuilder
+     206: dup
+     207: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     210: aload_1
+     211: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     214: ldc           #230                // String 38;
+     216: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     219: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     222: astore_1
+     223: new           #72                 // class java/lang/StringBuilder
+     226: dup
+     227: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     230: aload_1
+     231: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     234: ldc           #232                // String 37;
+     236: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     239: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     242: astore_1
+     243: new           #72                 // class java/lang/StringBuilder
+     246: dup
+     247: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     250: aload_1
+     251: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     254: ldc           #224                // String 0;
+     256: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     259: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     262: astore_1
+     263: new           #72                 // class java/lang/StringBuilder
+     266: dup
+     267: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     270: aload_1
+     271: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     274: ldc           #224                // String 0;
+     276: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     279: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     282: astore_1
+     283: new           #72                 // class java/lang/StringBuilder
+     286: dup
+     287: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     290: aload_1
+     291: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     294: ldc           #224                // String 0;
+     296: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     299: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     302: astore_1
+     303: aload_1
+     304: getstatic     #36                 // Field filename:Ljava/lang/String;
+     307: iconst_0
+     308: invokestatic  #234                // Method com/dimchig/bedwarsbro/FileManager.writeToFile:(Ljava/lang/String;Ljava/lang/String;Z)V
+     311: return
+
+  void saveKeybindings();
+    Code:
+       0: ldc           #208                // String
+       2: astore_1
+       3: new           #72                 // class java/lang/StringBuilder
+       6: dup
+       7: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      10: aload_1
+      11: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      14: aload_0
+      15: getfield      #96                 // Field keyHintsBedScanner:Lnet/minecraft/client/settings/KeyBinding;
+      18: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+      21: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      24: ldc           #57                 // String ;
+      26: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      29: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      32: astore_1
+      33: new           #72                 // class java/lang/StringBuilder
+      36: dup
+      37: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      40: aload_1
+      41: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: aload_0
+      45: getfield      #102                // Field keyHintsFinder:Lnet/minecraft/client/settings/KeyBinding;
+      48: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+      51: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      54: ldc           #57                 // String ;
+      56: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      59: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      62: astore_1
+      63: new           #72                 // class java/lang/StringBuilder
+      66: dup
+      67: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      70: aload_1
+      71: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      74: aload_0
+      75: getfield      #107                // Field keyCommandLeave:Lnet/minecraft/client/settings/KeyBinding;
+      78: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+      81: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      84: ldc           #57                 // String ;
+      86: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      92: astore_1
+      93: new           #72                 // class java/lang/StringBuilder
+      96: dup
+      97: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     100: aload_1
+     101: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: aload_0
+     105: getfield      #112                // Field keyCommandRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     108: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     111: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     114: ldc           #57                 // String ;
+     116: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     119: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     122: astore_1
+     123: new           #72                 // class java/lang/StringBuilder
+     126: dup
+     127: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     130: aload_1
+     131: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     134: aload_0
+     135: getfield      #117                // Field keyCommandLeaveRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     138: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     141: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     144: ldc           #57                 // String ;
+     146: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     149: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     152: astore_1
+     153: new           #72                 // class java/lang/StringBuilder
+     156: dup
+     157: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     160: aload_1
+     161: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     164: aload_0
+     165: getfield      #122                // Field keyCommandPartyWarp:Lnet/minecraft/client/settings/KeyBinding;
+     168: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     171: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     174: ldc           #57                 // String ;
+     176: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     179: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     182: astore_1
+     183: new           #72                 // class java/lang/StringBuilder
+     186: dup
+     187: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     190: aload_1
+     191: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     194: aload_0
+     195: getfield      #127                // Field keyRotateBind:Lnet/minecraft/client/settings/KeyBinding;
+     198: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     201: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     204: ldc           #57                 // String ;
+     206: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     209: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     212: astore_1
+     213: new           #72                 // class java/lang/StringBuilder
+     216: dup
+     217: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     220: aload_1
+     221: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     224: aload_0
+     225: getfield      #132                // Field keyZoomMinimap:Lnet/minecraft/client/settings/KeyBinding;
+     228: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     231: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     234: ldc           #57                 // String ;
+     236: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     239: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     242: astore_1
+     243: new           #72                 // class java/lang/StringBuilder
+     246: dup
+     247: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     250: aload_1
+     251: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     254: aload_0
+     255: getfield      #137                // Field keyBridgeautoAngle:Lnet/minecraft/client/settings/KeyBinding;
+     258: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     261: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     264: ldc           #57                 // String ;
+     266: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     269: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     272: astore_1
+     273: new           #72                 // class java/lang/StringBuilder
+     276: dup
+     277: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     280: aload_1
+     281: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     284: aload_0
+     285: getfield      #142                // Field keyPlaceBlockUnderPlayer:Lnet/minecraft/client/settings/KeyBinding;
+     288: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     291: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     294: ldc           #57                 // String ;
+     296: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     299: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     302: astore_1
+     303: new           #72                 // class java/lang/StringBuilder
+     306: dup
+     307: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     310: aload_1
+     311: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     314: aload_0
+     315: getfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     318: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     321: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     324: ldc           #57                 // String ;
+     326: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     329: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     332: astore_1
+     333: new           #72                 // class java/lang/StringBuilder
+     336: dup
+     337: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     340: aload_1
+     341: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     344: aload_0
+     345: getfield      #152                // Field keyLookAtMyBase:Lnet/minecraft/client/settings/KeyBinding;
+     348: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     351: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     354: ldc           #57                 // String ;
+     356: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     359: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     362: astore_1
+     363: new           #72                 // class java/lang/StringBuilder
+     366: dup
+     367: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     370: aload_1
+     371: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     374: aload_0
+     375: getfield      #157                // Field keyFreezeCluth:Lnet/minecraft/client/settings/KeyBinding;
+     378: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     381: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     384: ldc           #57                 // String ;
+     386: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     389: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     392: astore_1
+     393: new           #72                 // class java/lang/StringBuilder
+     396: dup
+     397: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     400: aload_1
+     401: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     404: aload_0
+     405: getfield      #162                // Field keyShowLastLightning:Lnet/minecraft/client/settings/KeyBinding;
+     408: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     411: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     414: ldc           #57                 // String ;
+     416: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     419: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     422: astore_1
+     423: new           #72                 // class java/lang/StringBuilder
+     426: dup
+     427: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     430: aload_1
+     431: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     434: aload_0
+     435: getfield      #167                // Field keySpawnFakeFireball:Lnet/minecraft/client/settings/KeyBinding;
+     438: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     441: invokevirtual #241                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     444: ldc           #57                 // String ;
+     446: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     449: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     452: astore_1
+     453: aload_1
+     454: getstatic     #36                 // Field filename:Ljava/lang/String;
+     457: iconst_0
+     458: invokestatic  #234                // Method com/dimchig/bedwarsbro/FileManager.writeToFile:(Ljava/lang/String;Ljava/lang/String;Z)V
+     461: goto          465
+     464: astore_1
+     465: return
+    Exception table:
+       from    to  target type
+           0   461   464   Class java/lang/Exception
+
+  public void changeKeybind(net.minecraftforge.client.event.GuiScreenEvent$KeyboardInputEvent$Post);
+    Code:
+       0: aload_1
+       1: getfield      #244                // Field net/minecraftforge/client/event/GuiScreenEvent$KeyboardInputEvent$Post.gui:Lnet/minecraft/client/gui/GuiScreen;
+       4: instanceof    #250                // class net/minecraft/client/gui/GuiControls
+       7: ifeq          14
+      10: aload_0
+      11: invokevirtual #252                // Method saveKeybindings:()V
+      14: return
+
+  public void onMouseInput(net.minecraftforge.fml.common.gameevent.InputEvent$MouseInputEvent) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokevirtual #255                // Method handleKeys:()V
+       4: return
+
+  public void onKeyInput(net.minecraftforge.fml.common.gameevent.InputEvent$KeyInputEvent) throws java.lang.Exception;
+    Code:
+       0: aload_0
+       1: invokevirtual #255                // Method handleKeys:()V
+       4: return
+
+  public void handleKeys();
+    Code:
+       0: invokestatic  #23                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: ifnonnull     10
+       9: return
+      10: aload_0
+      11: getfield      #96                 // Field keyHintsBedScanner:Lnet/minecraft/client/settings/KeyBinding;
+      14: ifnonnull     30
+      17: aload_0
+      18: invokevirtual #52                 // Method initKeys:()V
+      21: aload_0
+      22: invokevirtual #33                 // Method readKeys:()V
+      25: aload_0
+      26: invokevirtual #252                // Method saveKeybindings:()V
+      29: return
+      30: aload_0
+      31: getfield      #96                 // Field keyHintsBedScanner:Lnet/minecraft/client/settings/KeyBinding;
+      34: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+      37: ifeq          49
+      40: invokestatic  #266                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBedScannerActive:()Z
+      43: ifeq          49
+      46: invokestatic  #271                // Method com/dimchig/bedwarsbro/stuff/HintsBedScanner.scanBed:()V
+      49: aload_0
+      50: getfield      #127                // Field keyRotateBind:Lnet/minecraft/client/settings/KeyBinding;
+      53: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+      56: ifeq          74
+      59: getstatic     #276                // Field com/dimchig/bedwarsbro/Main.rotateBind:Lcom/dimchig/bedwarsbro/stuff/RotateBind;
+      62: getfield      #282                // Field com/dimchig/bedwarsbro/stuff/RotateBind.isActive:Z
+      65: ifne          74
+      68: getstatic     #276                // Field com/dimchig/bedwarsbro/Main.rotateBind:Lcom/dimchig/bedwarsbro/stuff/RotateBind;
+      71: invokevirtual #287                // Method com/dimchig/bedwarsbro/stuff/RotateBind.startRotate:()V
+      74: aload_0
+      75: getfield      #102                // Field keyHintsFinder:Lnet/minecraft/client/settings/KeyBinding;
+      78: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+      81: ifeq          119
+      84: invokestatic  #290                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isFinderActive:()Z
+      87: ifeq          119
+      90: new           #72                 // class java/lang/StringBuilder
+      93: dup
+      94: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      97: getstatic     #293                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_HINT_FINDER:Ljava/lang/String;
+     100: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     103: ldc_w         #298                // String &f????? ???????...
+     106: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     109: invokevirtual #84                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     112: invokestatic  #300                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     115: iconst_1
+     116: invokestatic  #306                // Method com/dimchig/bedwarsbro/stuff/HintsFinder.findAll:(Z)V
+     119: aload_0
+     120: getfield      #137                // Field keyBridgeautoAngle:Lnet/minecraft/client/settings/KeyBinding;
+     123: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     126: ifeq          138
+     129: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     132: ifeq          138
+     135: invokestatic  #315                // Method com/dimchig/bedwarsbro/stuff/BridgeAutoAngle.aim:()V
+     138: aload_0
+     139: getfield      #185                // Field keyPlayerFocus:Lnet/minecraft/client/settings/KeyBinding;
+     142: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     145: ifeq          211
+     148: aload_0
+     149: getfield      #185                // Field keyPlayerFocus:Lnet/minecraft/client/settings/KeyBinding;
+     152: invokevirtual #238                // Method net/minecraft/client/settings/KeyBinding.func_151463_i:()I
+     155: bipush        17
+     157: if_icmpne     211
+     160: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     163: ifeq          211
+     166: getstatic     #320                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     169: ifne          176
+     172: iconst_1
+     173: goto          177
+     176: iconst_0
+     177: putstatic     #320                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     180: aload_0
+     181: getfield      #185                // Field keyPlayerFocus:Lnet/minecraft/client/settings/KeyBinding;
+     184: iconst_0
+     185: invokevirtual #325                // Method net/minecraft/client/settings/KeyBinding.func_151462_b:(I)V
+     188: invokestatic  #23                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     191: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     194: getfield      #329                // Field net/minecraft/client/settings/GameSettings.field_74351_w:Lnet/minecraft/client/settings/KeyBinding;
+     197: bipush        17
+     199: invokevirtual #325                // Method net/minecraft/client/settings/KeyBinding.func_151462_b:(I)V
+     202: invokestatic  #23                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     205: getfield      #176                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     208: invokevirtual #332                // Method net/minecraft/client/settings/GameSettings.func_74303_b:()V
+     211: aload_0
+     212: getfield      #117                // Field keyCommandLeaveRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     215: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     218: ifeq          241
+     221: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     224: ifeq          241
+     227: ldc_w         #335                // String /leave
+     230: invokestatic  #337                // Method com/dimchig/bedwarsbro/ChatSender.sendText:(Ljava/lang/String;)V
+     233: getstatic     #340                // Field com/dimchig/bedwarsbro/Main.myTickEvent:Lcom/dimchig/bedwarsbro/OnMyTickEvent;
+     236: bipush        10
+     238: putfield      #344                // Field com/dimchig/bedwarsbro/OnMyTickEvent.zeroDeathHandlerRejoinVar:I
+     241: aload_0
+     242: getfield      #107                // Field keyCommandLeave:Lnet/minecraft/client/settings/KeyBinding;
+     245: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     248: ifeq          263
+     251: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     254: ifeq          263
+     257: ldc_w         #335                // String /leave
+     260: invokestatic  #337                // Method com/dimchig/bedwarsbro/ChatSender.sendText:(Ljava/lang/String;)V
+     263: aload_0
+     264: getfield      #112                // Field keyCommandRejoin:Lnet/minecraft/client/settings/KeyBinding;
+     267: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     270: ifeq          285
+     273: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     276: ifeq          285
+     279: ldc_w         #350                // String /rejoin
+     282: invokestatic  #337                // Method com/dimchig/bedwarsbro/ChatSender.sendText:(Ljava/lang/String;)V
+     285: aload_0
+     286: getfield      #122                // Field keyCommandPartyWarp:Lnet/minecraft/client/settings/KeyBinding;
+     289: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     292: ifeq          307
+     295: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     298: ifeq          307
+     301: ldc_w         #352                // String /party warp
+     304: invokestatic  #337                // Method com/dimchig/bedwarsbro/ChatSender.sendText:(Ljava/lang/String;)V
+     307: aload_0
+     308: getfield      #132                // Field keyZoomMinimap:Lnet/minecraft/client/settings/KeyBinding;
+     311: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     314: ifeq          323
+     317: getstatic     #354                // Field com/dimchig/bedwarsbro/Main.minimap:Lcom/dimchig/bedwarsbro/gui/GuiMinimap;
+     320: invokevirtual #358                // Method com/dimchig/bedwarsbro/gui/GuiMinimap.handleZoom:()V
+     323: aload_0
+     324: getfield      #203                // Field keyTab:Lnet/minecraft/client/settings/KeyBinding;
+     327: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     330: ifeq          352
+     333: iconst_1
+     334: putstatic     #363                // Field com/dimchig/bedwarsbro/gui/GuiMinimap.showNicknames:Z
+     337: getstatic     #366                // Field com/dimchig/bedwarsbro/Main.fileNicknamesManager:Lcom/dimchig/bedwarsbro/FileNicknamesManager;
+     340: getstatic     #370                // Field com/dimchig/bedwarsbro/commands/CommandFriends.filename:Ljava/lang/String;
+     343: invokevirtual #373                // Method com/dimchig/bedwarsbro/FileNicknamesManager.readNames:(Ljava/lang/String;)Ljava/util/ArrayList;
+     346: putstatic     #379                // Field com/dimchig/bedwarsbro/stuff/NamePlateRenderer.friends:Ljava/util/ArrayList;
+     349: goto          366
+     352: aload_0
+     353: getfield      #203                // Field keyTab:Lnet/minecraft/client/settings/KeyBinding;
+     356: invokevirtual #384                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     359: ifne          366
+     362: iconst_0
+     363: putstatic     #363                // Field com/dimchig/bedwarsbro/gui/GuiMinimap.showNicknames:Z
+     366: aload_0
+     367: getfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     370: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     373: ifeq          383
+     376: iconst_1
+     377: putstatic     #387                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.isActive:Z
+     380: goto          397
+     383: aload_0
+     384: getfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     387: invokevirtual #384                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     390: ifne          397
+     393: iconst_0
+     394: putstatic     #387                // Field com/dimchig/bedwarsbro/stuff/LobbyFly.isActive:Z
+     397: aload_0
+     398: getfield      #152                // Field keyLookAtMyBase:Lnet/minecraft/client/settings/KeyBinding;
+     401: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     404: ifeq          426
+     407: iconst_1
+     408: putstatic     #390                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isLookAtBaseActive:Z
+     411: getstatic     #393                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     414: ifnonnull     440
+     417: ldc_w         #397                // String &c??? ??????? 0_o
+     420: invokestatic  #300                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     423: goto          440
+     426: aload_0
+     427: getfield      #147                // Field keyLobbyFly:Lnet/minecraft/client/settings/KeyBinding;
+     430: invokevirtual #384                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     433: ifne          440
+     436: iconst_0
+     437: putstatic     #390                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isLookAtBaseActive:Z
+     440: aload_0
+     441: getfield      #157                // Field keyFreezeCluth:Lnet/minecraft/client/settings/KeyBinding;
+     444: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     447: ifeq          462
+     450: invokestatic  #312                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isPasswordCorrect:()Z
+     453: ifeq          462
+     456: getstatic     #399                // Field com/dimchig/bedwarsbro/Main.freezeClutch:Lcom/dimchig/bedwarsbro/stuff/FreezeClutch;
+     459: invokevirtual #403                // Method com/dimchig/bedwarsbro/stuff/FreezeClutch.startFreeze:()V
+     462: aload_0
+     463: getfield      #162                // Field keyShowLastLightning:Lnet/minecraft/client/settings/KeyBinding;
+     466: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     469: ifeq          479
+     472: iconst_1
+     473: putstatic     #408                // Field com/dimchig/bedwarsbro/stuff/LightningLocator.isActive:Z
+     476: goto          493
+     479: aload_0
+     480: getfield      #162                // Field keyShowLastLightning:Lnet/minecraft/client/settings/KeyBinding;
+     483: invokevirtual #384                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     486: ifne          493
+     489: iconst_0
+     490: putstatic     #408                // Field com/dimchig/bedwarsbro/stuff/LightningLocator.isActive:Z
+     493: aload_0
+     494: getfield      #142                // Field keyPlaceBlockUnderPlayer:Lnet/minecraft/client/settings/KeyBinding;
+     497: invokevirtual #262                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     500: ifeq          532
+     503: aload_0
+     504: getfield      #7                  // Field flagPlaceBlockUnderPlayer:Z
+     507: ifne          544
+     510: aload_0
+     511: iconst_1
+     512: putfield      #7                  // Field flagPlaceBlockUnderPlayer:Z
+     515: getstatic     #411                // Field com/dimchig/bedwarsbro/stuff/LobbyBlockPlacer.state:Z
+     518: ifne          525
+     521: iconst_1
+     522: goto          526
+     525: iconst_0
+     526: putstatic     #411                // Field com/dimchig/bedwarsbro/stuff/LobbyBlockPlacer.state:Z
+     529: goto          544
+     532: aload_0
+     533: getfield      #7                  // Field flagPlaceBlockUnderPlayer:Z
+     536: ifeq          544
+     539: aload_0
+     540: iconst_0
+     541: putfield      #7                  // Field flagPlaceBlockUnderPlayer:Z
+     544: aload_0
+     545: getfield      #167                // Field keySpawnFakeFireball:Lnet/minecraft/client/settings/KeyBinding;
+     548: invokevirtual #384                // Method net/minecraft/client/settings/KeyBinding.func_151470_d:()Z
+     551: ifeq          558
+     554: aload_0
+     555: invokespecial #416                // Method spawnFakeFireball:()V
+     558: return
+
+  private void spawnFakeFireball();
+    Code:
+       0: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: getfield      #419                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+       9: dstore_1
+      10: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      13: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      16: getfield      #425                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+      19: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      22: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      25: invokevirtual #428                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+      28: f2d
+      29: dadd
+      30: dstore_3
+      31: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      34: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      37: getfield      #432                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+      40: dstore        5
+      42: ldc2_w        #435                // double 1000.0d
+      45: dstore        7
+      47: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      50: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      53: fconst_1
+      54: invokevirtual #437                // Method net/minecraft/client/entity/EntityPlayerSP.func_70676_i:(F)Lnet/minecraft/util/Vec3;
+      57: astore        9
+      59: dload_1
+      60: dstore        10
+      62: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      65: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      68: getfield      #441                // Field net/minecraft/client/entity/EntityPlayerSP.field_70131_O:F
+      71: f2d
+      72: dstore        12
+      74: dload         5
+      76: dstore        14
+      78: new           #445                // class net/minecraft/entity/projectile/EntityLargeFireball
+      81: dup
+      82: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      85: getfield      #447                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      88: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+      91: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      94: aload         9
+      96: getfield      #451                // Field net/minecraft/util/Vec3.field_72450_a:D
+      99: dload         7
+     101: dmul
+     102: aload         9
+     104: getfield      #456                // Field net/minecraft/util/Vec3.field_72448_b:D
+     107: dload         7
+     109: dmul
+     110: aload         9
+     112: getfield      #459                // Field net/minecraft/util/Vec3.field_72449_c:D
+     115: dload         7
+     117: dmul
+     118: invokespecial #462                // Method net/minecraft/entity/projectile/EntityLargeFireball."<init>":(Lnet/minecraft/world/World;Lnet/minecraft/entity/EntityLivingBase;DDD)V
+     121: astore        16
+     123: aload         16
+     125: iconst_0
+     126: putfield      #465                // Field net/minecraft/entity/projectile/EntityLargeFireball.field_92057_e:I
+     129: aload         16
+     131: ldc_w         #468                // String fake_fireball
+     134: invokevirtual #470                // Method net/minecraft/entity/projectile/EntityLargeFireball.func_96094_a:(Ljava/lang/String;)V
+     137: aload         16
+     139: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     142: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     145: getfield      #419                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+     148: putfield      #473                // Field net/minecraft/entity/projectile/EntityLargeFireball.field_70165_t:D
+     151: aload         16
+     153: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     156: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     159: getfield      #425                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+     162: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     165: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     168: invokevirtual #428                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+     171: f2d
+     172: dadd
+     173: putfield      #474                // Field net/minecraft/entity/projectile/EntityLargeFireball.field_70163_u:D
+     176: aload         16
+     178: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     181: getfield      #258                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     184: getfield      #432                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     187: putfield      #475                // Field net/minecraft/entity/projectile/EntityLargeFireball.field_70161_v:D
+     190: getstatic     #29                 // Field mc:Lnet/minecraft/client/Minecraft;
+     193: getfield      #447                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     196: aload         16
+     198: invokevirtual #476                // Method net/minecraft/client/multiplayer/WorldClient.func_72838_d:(Lnet/minecraft/entity/Entity;)Z
+     201: pop
+     202: return
+
+  static {};
+    Code:
+       0: ldc_w         #482                // String smoothfont_keybindings.txt
+       3: putstatic     #36                 // Field filename:Ljava/lang/String;
+       6: return
+}

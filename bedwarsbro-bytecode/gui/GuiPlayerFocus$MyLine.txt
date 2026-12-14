@@ -1,0 +1,28 @@
+Compiled from "GuiPlayerFocus.java"
+class com.dimchig.bedwarsbro.gui.GuiPlayerFocus$MyLine {
+  public net.minecraft.util.Vec3 pos1;
+
+  public net.minecraft.util.Vec3 pos2;
+
+  public java.awt.Color color;
+
+  final com.dimchig.bedwarsbro.gui.GuiPlayerFocus this$0;
+
+  public com.dimchig.bedwarsbro.gui.GuiPlayerFocus$MyLine(com.dimchig.bedwarsbro.gui.GuiPlayerFocus, net.minecraft.util.Vec3, net.minecraft.util.Vec3, java.awt.Color);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #19                 // Field this$0:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+       5: aload_0
+       6: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: aload_2
+      11: putfield      #24                 // Field pos1:Lnet/minecraft/util/Vec3;
+      14: aload_0
+      15: aload_3
+      16: putfield      #26                 // Field pos2:Lnet/minecraft/util/Vec3;
+      19: aload_0
+      20: aload         4
+      22: putfield      #28                 // Field color:Ljava/awt/Color;
+      25: return
+}

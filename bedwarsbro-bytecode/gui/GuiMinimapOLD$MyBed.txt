@@ -1,0 +1,35 @@
+Compiled from "GuiMinimapOLD.java"
+public class com.dimchig.bedwarsbro.gui.GuiMinimapOLD$MyBed {
+  public net.minecraft.util.BlockPos pos;
+
+  public net.minecraft.util.BlockPos pos_feet;
+
+  public long t;
+
+  public boolean isPlayersBed;
+
+  public java.util.ArrayList<net.minecraft.util.BlockPos> obsidianPoses;
+
+  public com.dimchig.bedwarsbro.gui.GuiMinimapOLD$MyBed(net.minecraft.util.BlockPos, net.minecraft.util.BlockPos, long, boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #25                 // Field pos:Lnet/minecraft/util/BlockPos;
+       9: aload_0
+      10: aload_2
+      11: putfield      #27                 // Field pos_feet:Lnet/minecraft/util/BlockPos;
+      14: aload_0
+      15: lload_3
+      16: putfield      #29                 // Field t:J
+      19: aload_0
+      20: iload         5
+      22: putfield      #31                 // Field isPlayersBed:Z
+      25: aload_0
+      26: new           #33                 // class java/util/ArrayList
+      29: dup
+      30: invokespecial #34                 // Method java/util/ArrayList."<init>":()V
+      33: putfield      #36                 // Field obsidianPoses:Ljava/util/ArrayList;
+      36: return
+}

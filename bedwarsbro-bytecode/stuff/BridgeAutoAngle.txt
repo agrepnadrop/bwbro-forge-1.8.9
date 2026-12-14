@@ -1,0 +1,233 @@
+Compiled from "BridgeAutoAngle.java"
+public class com.dimchig.bedwarsbro.stuff.BridgeAutoAngle {
+  public static float rotation_godbridge_pitch;
+
+  public static boolean prop_show_chat_messages;
+
+  public static java.lang.String mod_prefix;
+
+  public com.dimchig.bedwarsbro.stuff.BridgeAutoAngle();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void aim();
+    Code:
+       0: getstatic     #27                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BRIDGE_AUTOANGLE_PITCH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #31                 // Method com/dimchig/bedwarsbro/Main.getConfigDouble:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)D
+       6: d2f
+       7: putstatic     #33                 // Field rotation_godbridge_pitch:F
+      10: getstatic     #36                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BRIDGE_AUTOANGLE_MESSAGES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      13: invokestatic  #40                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+      16: putstatic     #42                 // Field prop_show_chat_messages:Z
+      19: invokestatic  #48                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      22: getfield      #52                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      25: astore_0
+      26: aload_0
+      27: getfield      #57                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      30: getstatic     #33                 // Field rotation_godbridge_pitch:F
+      33: fsub
+      34: invokestatic  #63                 // Method java/lang/Math.abs:(F)F
+      37: ldc           #64                 // float 10.0f
+      39: fcmpl
+      40: ifle          75
+      43: getstatic     #42                 // Field prop_show_chat_messages:Z
+      46: iconst_1
+      47: if_icmpne     74
+      50: new           #66                 // class java/lang/StringBuilder
+      53: dup
+      54: invokespecial #67                 // Method java/lang/StringBuilder."<init>":()V
+      57: getstatic     #69                 // Field mod_prefix:Ljava/lang/String;
+      60: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      63: ldc           #75                 // String &c???????? ?? ???? ?????!
+      65: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      68: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      71: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      74: return
+      75: bipush        8
+      77: newarray       float
+      79: dup
+      80: iconst_0
+      81: ldc           #86                 // float 45.0f
+      83: fastore
+      84: dup
+      85: iconst_1
+      86: ldc           #87                 // float -45.0f
+      88: fastore
+      89: dup
+      90: iconst_2
+      91: ldc           #88                 // float 135.0f
+      93: fastore
+      94: dup
+      95: iconst_3
+      96: ldc           #89                 // float -135.0f
+      98: fastore
+      99: dup
+     100: iconst_4
+     101: ldc           #90                 // float 225.0f
+     103: fastore
+     104: dup
+     105: iconst_5
+     106: ldc           #91                 // float -225.0f
+     108: fastore
+     109: dup
+     110: bipush        6
+     112: ldc           #92                 // float 315.0f
+     114: fastore
+     115: dup
+     116: bipush        7
+     118: ldc           #93                 // float -315.0f
+     120: fastore
+     121: astore_1
+     122: ldc           #94                 // float 1000.0f
+     124: fstore_2
+     125: fconst_0
+     126: fstore_3
+     127: aload_1
+     128: astore        4
+     130: aload         4
+     132: arraylength
+     133: istore        5
+     135: iconst_0
+     136: istore        6
+     138: iload         6
+     140: iload         5
+     142: if_icmpge     183
+     145: aload         4
+     147: iload         6
+     149: faload
+     150: fstore        7
+     152: aload_0
+     153: invokestatic  #100                // Method getPlayerYaw:(Lnet/minecraft/entity/Entity;)F
+     156: fload         7
+     158: fsub
+     159: invokestatic  #63                 // Method java/lang/Math.abs:(F)F
+     162: fstore        8
+     164: fload         8
+     166: fload_2
+     167: fcmpg
+     168: ifge          177
+     171: fload         8
+     173: fstore_2
+     174: fload         7
+     176: fstore_3
+     177: iinc          6, 1
+     180: goto          138
+     183: fload_3
+     184: fconst_0
+     185: fcmpl
+     186: ifne          197
+     189: getstatic     #42                 // Field prop_show_chat_messages:Z
+     192: iconst_1
+     193: if_icmpne     197
+     196: return
+     197: aload_0
+     198: fload_3
+     199: getstatic     #33                 // Field rotation_godbridge_pitch:F
+     202: invokestatic  #104                // Method setPlayerPitchAndYaw:(Lnet/minecraft/entity/Entity;FF)V
+     205: getstatic     #42                 // Field prop_show_chat_messages:Z
+     208: iconst_1
+     209: if_icmpne     265
+     212: fload_3
+     213: f2i
+     214: sipush        180
+     217: irem
+     218: istore        4
+     220: new           #66                 // class java/lang/StringBuilder
+     223: dup
+     224: invokespecial #67                 // Method java/lang/StringBuilder."<init>":()V
+     227: getstatic     #69                 // Field mod_prefix:Ljava/lang/String;
+     230: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     233: ldc           #106                // String &f???? ?????????? ? (&b
+     235: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     238: iload         4
+     240: invokevirtual #109                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     243: ldc           #111                // String ,
+     245: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     248: getstatic     #33                 // Field rotation_godbridge_pitch:F
+     251: invokevirtual #114                // Method java/lang/StringBuilder.append:(F)Ljava/lang/StringBuilder;
+     254: ldc           #116                // String &f)
+     256: invokevirtual #73                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     259: invokevirtual #79                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     262: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     265: return
+
+  public static float getPlayerYaw(net.minecraft.entity.Entity);
+    Code:
+       0: aload_0
+       1: getfield      #129                // Field net/minecraft/entity/Entity.field_70177_z:F
+       4: ldc           #130                // float 360.0f
+       6: frem
+       7: freturn
+
+  public static void setPlayerPitchAndYaw(net.minecraft.entity.Entity, float, float);
+    Code:
+       0: aload_0
+       1: getfield      #129                // Field net/minecraft/entity/Entity.field_70177_z:F
+       4: fstore_3
+       5: aload_0
+       6: getfield      #132                // Field net/minecraft/entity/Entity.field_70125_A:F
+       9: fstore        4
+      11: fload_1
+      12: fload_3
+      13: fsub
+      14: fstore        5
+      16: fload_2
+      17: fload         4
+      19: fsub
+      20: fstore        6
+      22: aload_0
+      23: fload         5
+      25: fload         6
+      27: invokestatic  #135                // Method rotateAngles:(Lnet/minecraft/entity/Entity;FF)V
+      30: aload_0
+      31: getfield      #129                // Field net/minecraft/entity/Entity.field_70177_z:F
+      34: fload_3
+      35: fsub
+      36: f2d
+      37: dstore        7
+      39: aload_0
+      40: getfield      #132                // Field net/minecraft/entity/Entity.field_70125_A:F
+      43: fload         4
+      45: fsub
+      46: f2d
+      47: dstore        9
+      49: fload_1
+      50: aload_0
+      51: getfield      #129                // Field net/minecraft/entity/Entity.field_70177_z:F
+      54: fcmpl
+      55: ifne          67
+      58: fload_2
+      59: aload_0
+      60: getfield      #132                // Field net/minecraft/entity/Entity.field_70125_A:F
+      63: fcmpl
+      64: ifeq          73
+      67: aload_0
+      68: fload_1
+      69: fload_2
+      70: invokestatic  #104                // Method setPlayerPitchAndYaw:(Lnet/minecraft/entity/Entity;FF)V
+      73: return
+
+  public static void rotateAngles(net.minecraft.entity.Entity, float, float);
+    Code:
+       0: aload_0
+       1: fload_1
+       2: ldc           #145                // float 0.15f
+       4: fdiv
+       5: fload_2
+       6: ldc           #146                // float -0.15f
+       8: fdiv
+       9: invokevirtual #150                // Method net/minecraft/entity/Entity.func_70082_c:(FF)V
+      12: return
+
+  static {};
+    Code:
+       0: ldc           #152                // float 75.0f
+       2: putstatic     #33                 // Field rotation_godbridge_pitch:F
+       5: iconst_1
+       6: putstatic     #42                 // Field prop_show_chat_messages:Z
+       9: ldc           #154                // String &6&lAutoAngle: &r
+      11: putstatic     #69                 // Field mod_prefix:Ljava/lang/String;
+      14: return
+}

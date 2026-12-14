@@ -1,0 +1,33 @@
+Compiled from "CommandHistoryShop.java"
+class com.dimchig.bedwarsbro.commands.CommandHistoryShop$1 implements java.util.Comparator<com.dimchig.bedwarsbro.commands.CommandHistoryShop$MyItem> {
+  final com.dimchig.bedwarsbro.commands.CommandHistoryShop this$0;
+
+  com.dimchig.bedwarsbro.commands.CommandHistoryShop$1(com.dimchig.bedwarsbro.commands.CommandHistoryShop);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #22                 // Field this$0:Lcom/dimchig/bedwarsbro/commands/CommandHistoryShop;
+       5: aload_0
+       6: invokespecial #25                 // Method java/lang/Object."<init>":()V
+       9: return
+
+  public int compare(com.dimchig.bedwarsbro.commands.CommandHistoryShop$MyItem, com.dimchig.bedwarsbro.commands.CommandHistoryShop$MyItem);
+    Code:
+       0: aload_1
+       1: getfield      #33                 // Field com/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem.buy_amount:I
+       4: aload_2
+       5: getfield      #33                 // Field com/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem.buy_amount:I
+       8: invokestatic  #38                 // Method java/lang/Integer.compare:(II)I
+      11: ineg
+      12: ireturn
+
+  public int compare(java.lang.Object, java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #15                 // class com/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem
+       5: aload_2
+       6: checkcast     #15                 // class com/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem
+       9: invokevirtual #44                 // Method compare:(Lcom/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem;Lcom/dimchig/bedwarsbro/commands/CommandHistoryShop$MyItem;)I
+      12: ireturn
+}

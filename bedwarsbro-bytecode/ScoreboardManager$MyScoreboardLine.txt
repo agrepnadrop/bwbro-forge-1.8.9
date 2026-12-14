@@ -1,0 +1,38 @@
+Compiled from "ScoreboardManager.java"
+public class com.dimchig.bedwarsbro.ScoreboardManager$MyScoreboardLine {
+  public net.minecraft.scoreboard.ScorePlayerTeam team;
+
+  java.lang.String value;
+
+  public com.dimchig.bedwarsbro.ScoreboardManager$MyScoreboardLine(net.minecraft.scoreboard.ScorePlayerTeam, java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #19                 // Field team:Lnet/minecraft/scoreboard/ScorePlayerTeam;
+       9: aload_0
+      10: aload_2
+      11: putfield      #21                 // Field value:Ljava/lang/String;
+      14: return
+
+  public void setText(java.lang.String);
+    Code:
+       0: aload_1
+       1: ldc           #27                 // String &
+       3: ldc           #29                 // String ?
+       5: invokevirtual #35                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+       8: astore_2
+       9: aload_0
+      10: getfield      #19                 // Field team:Lnet/minecraft/scoreboard/ScorePlayerTeam;
+      13: aload_2
+      14: invokevirtual #40                 // Method net/minecraft/scoreboard/ScorePlayerTeam.func_96666_b:(Ljava/lang/String;)V
+      17: aload_0
+      18: getfield      #19                 // Field team:Lnet/minecraft/scoreboard/ScorePlayerTeam;
+      21: ldc           #42                 // String
+      23: invokevirtual #45                 // Method net/minecraft/scoreboard/ScorePlayerTeam.func_96662_c:(Ljava/lang/String;)V
+      26: aload_0
+      27: aload_2
+      28: putfield      #21                 // Field value:Ljava/lang/String;
+      31: return
+}

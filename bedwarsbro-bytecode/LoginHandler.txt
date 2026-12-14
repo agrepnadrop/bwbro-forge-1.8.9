@@ -1,0 +1,18 @@
+Compiled from "LoginHandler.java"
+public class com.dimchig.bedwarsbro.LoginHandler {
+  net.minecraft.client.Minecraft mc;
+
+  public com.dimchig.bedwarsbro.LoginHandler();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       8: putfield      #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      11: return
+
+  public void onJoinServer(net.minecraftforge.fml.common.network.FMLNetworkEvent$ClientConnectedToServerEvent);
+    Code:
+       0: invokestatic  #36                 // Method com/dimchig/bedwarsbro/Main.updateAllBooleans:()V
+       3: return
+}

@@ -1,0 +1,277 @@
+Compiled from "ParticlesAlwaysSharpness.java"
+public class com.dimchig.bedwarsbro.particles.ParticlesAlwaysSharpness {
+  private net.minecraft.client.Minecraft mc;
+
+  private boolean hasSharpness;
+
+  private boolean flag;
+
+  private boolean areCritsRemoved;
+
+  public com.dimchig.bedwarsbro.particles.ParticlesAlwaysSharpness();
+    Code:
+       0: aload_0
+       1: invokespecial #20                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #22                 // Field flag:Z
+       9: aload_0
+      10: iconst_0
+      11: putfield      #24                 // Field areCritsRemoved:Z
+      14: aload_0
+      15: invokestatic  #30                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      18: putfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+      21: getstatic     #38                 // Field net/minecraftforge/common/MinecraftForge.EVENT_BUS:Lnet/minecraftforge/fml/common/eventhandler/EventBus;
+      24: aload_0
+      25: invokevirtual #44                 // Method net/minecraftforge/fml/common/eventhandler/EventBus.register:(Ljava/lang/Object;)V
+      28: return
+
+  public void onMyLeftClick();
+    Code:
+       0: getstatic     #52                 // Field com/dimchig/bedwarsbro/particles/ParticleController.isActive:Z
+       3: ifne          7
+       6: return
+       7: aload_0
+       8: getfield      #24                 // Field areCritsRemoved:Z
+      11: ifne          31
+      14: aload_0
+      15: iconst_1
+      16: putfield      #24                 // Field areCritsRemoved:Z
+      19: invokestatic  #30                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      22: getfield      #56                 // Field net/minecraft/client/Minecraft.field_71452_i:Lnet/minecraft/client/particle/EffectRenderer;
+      25: bipush        9
+      27: aconst_null
+      28: invokevirtual #62                 // Method net/minecraft/client/particle/EffectRenderer.func_178929_a:(ILnet/minecraft/client/particle/IParticleFactory;)V
+      31: aload_0
+      32: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+      35: getfield      #65                 // Field net/minecraft/client/Minecraft.field_71415_G:Z
+      38: ifeq          51
+      41: aload_0
+      42: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+      45: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+      48: ifnonnull     52
+      51: return
+      52: aload_0
+      53: invokespecial #72                 // Method attemptParticleSpawn:()V
+      56: return
+
+  private boolean shouldSpawnParticles();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+       4: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+       7: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+      10: astore_1
+      11: aload_1
+      12: instanceof    #82                 // class net/minecraft/entity/EntityLiving
+      15: ifne          35
+      18: aload_1
+      19: instanceof    #84                 // class net/minecraft/client/entity/EntityOtherPlayerMP
+      22: ifeq          39
+      25: aload_1
+      26: checkcast     #84                 // class net/minecraft/client/entity/EntityOtherPlayerMP
+      29: invokevirtual #87                 // Method net/minecraft/client/entity/EntityOtherPlayerMP.func_70089_S:()Z
+      32: ifeq          39
+      35: iconst_1
+      36: goto          40
+      39: iconst_0
+      40: ireturn
+
+  private void attemptParticleSpawn();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+       4: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+       7: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+      10: astore_1
+      11: aload_1
+      12: instanceof    #94                 // class net/minecraft/entity/player/EntityPlayer
+      15: ifne          19
+      18: return
+      19: aload_1
+      20: checkcast     #94                 // class net/minecraft/entity/player/EntityPlayer
+      23: astore_2
+      24: fconst_1
+      25: fstore_3
+      26: fconst_1
+      27: fstore        4
+      29: fconst_1
+      30: fstore        5
+      32: aload_2
+      33: ifnull        50
+      36: aload_2
+      37: invokevirtual #98                 // Method net/minecraft/entity/player/EntityPlayer.func_145748_c_:()Lnet/minecraft/util/IChatComponent;
+      40: ifnull        50
+      43: aload_2
+      44: invokevirtual #102                // Method net/minecraft/entity/player/EntityPlayer.func_70005_c_:()Ljava/lang/String;
+      47: ifnonnull     51
+      50: return
+      51: aload_2
+      52: invokestatic  #108                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      55: astore        6
+      57: new           #110                // class java/util/Random
+      60: dup
+      61: invokespecial #111                // Method java/util/Random."<init>":()V
+      64: astore        7
+      66: new           #113                // class java/awt/Color
+      69: dup
+      70: iconst_0
+      71: iconst_0
+      72: iconst_0
+      73: invokespecial #116                // Method java/awt/Color."<init>":(III)V
+      76: astore        8
+      78: aload         8
+      80: invokevirtual #120                // Method java/awt/Color.getRed:()I
+      83: i2f
+      84: ldc           #121                // float 255.0f
+      86: fdiv
+      87: fstore_3
+      88: aload         8
+      90: invokevirtual #124                // Method java/awt/Color.getGreen:()I
+      93: i2f
+      94: ldc           #121                // float 255.0f
+      96: fdiv
+      97: fstore        4
+      99: aload         8
+     101: invokevirtual #127                // Method java/awt/Color.getBlue:()I
+     104: i2f
+     105: ldc           #121                // float 255.0f
+     107: fdiv
+     108: fstore        5
+     110: aload         6
+     112: getstatic     #131                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     115: if_acmpne     129
+     118: getstatic     #137                // Field com/dimchig/bedwarsbro/Main.rainbowColorSynchronizer:Lcom/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer;
+     121: invokevirtual #143                // Method com/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer.getColor:()Ljava/awt/Color;
+     124: astore        8
+     126: goto          136
+     129: aload         6
+     131: invokestatic  #147                // Method com/dimchig/bedwarsbro/particles/ParticleController.getParticleColorForTeam:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/awt/Color;
+     134: astore        8
+     136: aload         8
+     138: invokevirtual #120                // Method java/awt/Color.getRed:()I
+     141: i2f
+     142: ldc           #121                // float 255.0f
+     144: fdiv
+     145: fstore_3
+     146: aload         8
+     148: invokevirtual #124                // Method java/awt/Color.getGreen:()I
+     151: i2f
+     152: ldc           #121                // float 255.0f
+     154: fdiv
+     155: fstore        4
+     157: aload         8
+     159: invokevirtual #127                // Method java/awt/Color.getBlue:()I
+     162: i2f
+     163: ldc           #121                // float 255.0f
+     165: fdiv
+     166: fstore        5
+     168: iconst_0
+     169: istore        9
+     171: iload         9
+     173: bipush        20
+     175: if_icmpge     390
+     178: aload_0
+     179: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+     182: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+     185: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+     188: getfield      #151                // Field net/minecraft/entity/Entity.field_70165_t:D
+     191: invokestatic  #157                // Method java/lang/Math.random:()D
+     194: ldc2_w        #158                // double 0.5d
+     197: dsub
+     198: ldc2_w        #160                // double 0.1d
+     201: dmul
+     202: dadd
+     203: dstore        10
+     205: aload_0
+     206: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+     209: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+     212: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+     215: getfield      #164                // Field net/minecraft/entity/Entity.field_70163_u:D
+     218: aload_0
+     219: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+     222: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+     225: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+     228: invokevirtual #168                // Method net/minecraft/entity/Entity.func_70047_e:()F
+     231: f2d
+     232: dadd
+     233: ldc2_w        #169                // double 0.3d
+     236: dsub
+     237: invokestatic  #157                // Method java/lang/Math.random:()D
+     240: ldc2_w        #158                // double 0.5d
+     243: dsub
+     244: ldc2_w        #158                // double 0.5d
+     247: dmul
+     248: dadd
+     249: dstore        12
+     251: aload_0
+     252: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+     255: getfield      #69                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+     258: getfield      #80                 // Field net/minecraft/util/MovingObjectPosition.field_72308_g:Lnet/minecraft/entity/Entity;
+     261: getfield      #173                // Field net/minecraft/entity/Entity.field_70161_v:D
+     264: invokestatic  #157                // Method java/lang/Math.random:()D
+     267: ldc2_w        #158                // double 0.5d
+     270: dsub
+     271: ldc2_w        #160                // double 0.1d
+     274: dmul
+     275: dadd
+     276: dstore        14
+     278: ldc2_w        #174                // double 0.2d
+     281: invokestatic  #157                // Method java/lang/Math.random:()D
+     284: ldc2_w        #160                // double 0.1d
+     287: dmul
+     288: dsub
+     289: dstore        16
+     291: invokestatic  #157                // Method java/lang/Math.random:()D
+     294: ldc2_w        #158                // double 0.5d
+     297: dcmpl
+     298: ifle          306
+     301: dload         16
+     303: goto          309
+     306: dload         16
+     308: dneg
+     309: dstore        18
+     311: invokestatic  #157                // Method java/lang/Math.random:()D
+     314: ldc2_w        #158                // double 0.5d
+     317: dcmpl
+     318: ifle          326
+     321: dload         16
+     323: goto          329
+     326: dload         16
+     328: dneg
+     329: dstore        20
+     331: invokestatic  #157                // Method java/lang/Math.random:()D
+     334: ldc2_w        #158                // double 0.5d
+     337: dcmpl
+     338: ifle          346
+     341: dload         16
+     343: goto          349
+     346: dload         16
+     348: dneg
+     349: dstore        22
+     351: aload_0
+     352: getfield      #32                 // Field mc:Lnet/minecraft/client/Minecraft;
+     355: getfield      #179                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     358: getfield      #184                // Field net/minecraft/client/multiplayer/WorldClient.field_72995_K:Z
+     361: ifeq          384
+     364: dload         10
+     366: dload         12
+     368: dload         14
+     370: dload         18
+     372: dload         20
+     374: dload         22
+     376: fload_3
+     377: fload         4
+     379: fload         5
+     381: invokestatic  #188                // Method com/dimchig/bedwarsbro/particles/ParticleController.spawnColorParticleSharpness:(DDDDDDFFF)V
+     384: iinc          9, 1
+     387: goto          171
+     390: goto          394
+     393: astore_1
+     394: return
+    Exception table:
+       from    to  target type
+           0    18   393   Class java/lang/Exception
+          19    50   393   Class java/lang/Exception
+          51   390   393   Class java/lang/Exception
+}

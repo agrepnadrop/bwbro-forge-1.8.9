@@ -1,0 +1,107 @@
+Compiled from "CommandHintsFinderLookAt.java"
+public class com.dimchig.bedwarsbro.commands.CommandHintsFinderLookAt extends net.minecraft.command.CommandBase {
+  public static java.lang.String command_text;
+
+  public com.dimchig.bedwarsbro.commands.CommandHintsFinderLookAt();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       9: ldc           #15                 // String /
+      11: ldc           #17                 // String
+      13: invokevirtual #23                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      16: putstatic     #13                 // Field command_text:Ljava/lang/String;
+      19: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #35                 // String Makes message rainbow
+       2: areturn
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: aload_2
+       1: arraylength
+       2: iconst_4
+       3: if_icmpeq     7
+       6: return
+       7: aload_2
+       8: iconst_0
+       9: aaload
+      10: invokestatic  #47                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+      13: dstore_3
+      14: aload_2
+      15: iconst_1
+      16: aaload
+      17: invokestatic  #47                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+      20: dstore        5
+      22: aload_2
+      23: iconst_2
+      24: aaload
+      25: invokestatic  #47                 // Method java/lang/Double.parseDouble:(Ljava/lang/String;)D
+      28: dstore        7
+      30: aload_2
+      31: iconst_3
+      32: aaload
+      33: invokestatic  #53                 // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+      36: istore        9
+      38: invokestatic  #59                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      41: getfield      #63                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      44: astore        10
+      46: aload         10
+      48: getfield      #69                 // Field net/minecraft/entity/Entity.field_70165_t:D
+      51: aload         10
+      53: getfield      #72                 // Field net/minecraft/entity/Entity.field_70163_u:D
+      56: aload         10
+      58: invokevirtual #76                 // Method net/minecraft/entity/Entity.func_70047_e:()F
+      61: f2d
+      62: dadd
+      63: aload         10
+      65: getfield      #79                 // Field net/minecraft/entity/Entity.field_70161_v:D
+      68: dload_3
+      69: dload         5
+      71: dload         7
+      73: invokestatic  #85                 // Method com/dimchig/bedwarsbro/stuff/HintsFinder.lookAtPlayer:(DDDDDD)V
+      76: iload         9
+      78: iconst_1
+      79: if_icmpne     94
+      82: dload_3
+      83: dload         5
+      85: dload         7
+      87: iconst_1
+      88: invokestatic  #91                 // Method com/dimchig/bedwarsbro/particles/ParticleController.spawnGenEmeraldParticles:(DDDI)V
+      91: goto          103
+      94: dload_3
+      95: dload         5
+      97: dload         7
+      99: iconst_1
+     100: invokestatic  #98                 // Method com/dimchig/bedwarsbro/particles/ParticleController.spawnGenDiamondParticles:(DDDI)V
+     103: goto          112
+     106: astore_3
+     107: ldc           #100                // String &cInvalid arguments!
+     109: invokestatic  #106                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     112: return
+    Exception table:
+       from    to  target type
+           7   103   106   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: ldc           #119                // String /bedwarsChatModLookAt
+       2: putstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: return
+}

@@ -1,0 +1,23 @@
+Compiled from "LightningLocator.java"
+public class com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning {
+  public net.minecraft.entity.effect.EntityLightningBolt lightning;
+
+  public long time_created;
+
+  final com.dimchig.bedwarsbro.stuff.LightningLocator this$0;
+
+  public com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning(com.dimchig.bedwarsbro.stuff.LightningLocator, net.minecraft.entity.effect.EntityLightningBolt, long);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #18                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/LightningLocator;
+       5: aload_0
+       6: invokespecial #21                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: aload_2
+      11: putfield      #23                 // Field lightning:Lnet/minecraft/entity/effect/EntityLightningBolt;
+      14: aload_0
+      15: lload_3
+      16: putfield      #25                 // Field time_created:J
+      19: return
+}

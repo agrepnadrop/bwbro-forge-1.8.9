@@ -1,0 +1,97 @@
+Compiled from "MyChatListener.java"
+public class com.dimchig.bedwarsbro.MyChatListener$ChatMessage {
+  public com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE type;
+
+  public java.lang.String message;
+
+  public java.lang.String[] elements;
+
+  public java.lang.String[] element_values;
+
+  public boolean isMustBeEqual;
+
+  public com.dimchig.bedwarsbro.MyChatListener$ChatMessage(com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE, java.lang.String, java.lang.String[]);
+    Code:
+       0: aload_0
+       1: invokespecial #25                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: aload_2
+       7: aload_3
+       8: iconst_0
+       9: invokespecial #29                 // Method init:(Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;Ljava/lang/String;[Ljava/lang/String;Z)V
+      12: return
+
+  public com.dimchig.bedwarsbro.MyChatListener$ChatMessage(com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE, java.lang.String, java.lang.String[], boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #25                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: aload_2
+       7: aload_3
+       8: iload         4
+      10: invokespecial #29                 // Method init:(Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;Ljava/lang/String;[Ljava/lang/String;Z)V
+      13: return
+
+  private void init(com.dimchig.bedwarsbro.MyChatListener$CHAT_MESSAGE, java.lang.String, java.lang.String[], boolean);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #33                 // Field type:Lcom/dimchig/bedwarsbro/MyChatListener$CHAT_MESSAGE;
+       5: aload_0
+       6: aload_2
+       7: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+      10: putfield      #41                 // Field message:Ljava/lang/String;
+      13: new           #43                 // class java/util/ArrayList
+      16: dup
+      17: invokespecial #44                 // Method java/util/ArrayList."<init>":()V
+      20: astore        5
+      22: iconst_0
+      23: istore        6
+      25: iload         6
+      27: aload_3
+      28: arraylength
+      29: if_icmpge     84
+      32: aload_3
+      33: iload         6
+      35: aaload
+      36: invokevirtual #48                 // Method java/lang/String.length:()I
+      39: ifle          78
+      42: aload         5
+      44: new           #50                 // class java/lang/StringBuilder
+      47: dup
+      48: invokespecial #51                 // Method java/lang/StringBuilder."<init>":()V
+      51: ldc           #53                 // String %
+      53: invokevirtual #57                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      56: aload_3
+      57: iload         6
+      59: aaload
+      60: invokevirtual #39                 // Method java/lang/String.trim:()Ljava/lang/String;
+      63: invokevirtual #57                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      66: ldc           #53                 // String %
+      68: invokevirtual #57                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      71: invokevirtual #60                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      74: invokevirtual #64                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      77: pop
+      78: iinc          6, 1
+      81: goto          25
+      84: aload_0
+      85: aload         5
+      87: aload         5
+      89: invokevirtual #67                 // Method java/util/ArrayList.size:()I
+      92: anewarray     #35                 // class java/lang/String
+      95: invokevirtual #71                 // Method java/util/ArrayList.toArray:([Ljava/lang/Object;)[Ljava/lang/Object;
+      98: checkcast     #72                 // class "[Ljava/lang/String;"
+     101: putfield      #74                 // Field elements:[Ljava/lang/String;
+     104: aload_0
+     105: aload_0
+     106: getfield      #74                 // Field elements:[Ljava/lang/String;
+     109: arraylength
+     110: anewarray     #35                 // class java/lang/String
+     113: putfield      #76                 // Field element_values:[Ljava/lang/String;
+     116: aload_0
+     117: iload         4
+     119: putfield      #78                 // Field isMustBeEqual:Z
+     122: return
+}

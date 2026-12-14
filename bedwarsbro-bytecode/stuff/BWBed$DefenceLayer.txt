@@ -1,0 +1,38 @@
+Compiled from "BWBed.java"
+public class com.dimchig.bedwarsbro.stuff.BWBed$DefenceLayer {
+  public int index;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType type;
+
+  public float percentage;
+
+  public java.util.ArrayList<net.minecraft.util.BlockPos> arr;
+
+  public int empty_space_cnt;
+
+  final com.dimchig.bedwarsbro.stuff.BWBed this$0;
+
+  public com.dimchig.bedwarsbro.stuff.BWBed$DefenceLayer(java.util.ArrayList<net.minecraft.util.BlockPos>, int, com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType, float, int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #29                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+       5: aload_0
+       6: invokespecial #32                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: iload_3
+      11: putfield      #34                 // Field index:I
+      14: aload_0
+      15: aload         4
+      17: putfield      #36                 // Field type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      20: aload_0
+      21: fload         5
+      23: putfield      #38                 // Field percentage:F
+      26: aload_0
+      27: aload_2
+      28: putfield      #40                 // Field arr:Ljava/util/ArrayList;
+      31: aload_0
+      32: iload         6
+      34: putfield      #42                 // Field empty_space_cnt:I
+      37: return
+}

@@ -1,0 +1,26 @@
+Compiled from "TNTJump.java"
+class com.dimchig.bedwarsbro.stuff.TNTJump$1 implements com.google.common.base.Predicate<net.minecraft.entity.item.EntityTNTPrimed> {
+  final com.dimchig.bedwarsbro.stuff.TNTJump this$0;
+
+  com.dimchig.bedwarsbro.stuff.TNTJump$1(com.dimchig.bedwarsbro.stuff.TNTJump);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #19                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/TNTJump;
+       5: aload_0
+       6: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       9: return
+
+  public boolean apply(net.minecraft.entity.item.EntityTNTPrimed);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public boolean apply(java.lang.Object);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: checkcast     #31                 // class net/minecraft/entity/item/EntityTNTPrimed
+       5: invokevirtual #33                 // Method apply:(Lnet/minecraft/entity/item/EntityTNTPrimed;)Z
+       8: ireturn
+}

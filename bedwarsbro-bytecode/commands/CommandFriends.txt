@@ -1,0 +1,484 @@
+Compiled from "CommandFriends.java"
+public class com.dimchig.bedwarsbro.commands.CommandFriends extends net.minecraft.command.CommandBase {
+  public static java.lang.String filename;
+
+  public static java.lang.String command_text;
+
+  com.dimchig.bedwarsbro.Main main_instance;
+
+  public com.dimchig.bedwarsbro.commands.CommandFriends(com.dimchig.bedwarsbro.Main);
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: getstatic     #19                 // Field command_text:Ljava/lang/String;
+       9: ldc           #21                 // String /
+      11: ldc           #23                 // String
+      13: invokevirtual #29                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      16: putstatic     #19                 // Field command_text:Ljava/lang/String;
+      19: aload_0
+      20: aload_1
+      21: putfield      #31                 // Field main_instance:Lcom/dimchig/bedwarsbro/Main;
+      24: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #19                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #23                 // String
+       2: areturn
+
+  public void printFriends();
+    Code:
+       0: getstatic     #49                 // Field com/dimchig/bedwarsbro/Main.fileNicknamesManager:Lcom/dimchig/bedwarsbro/FileNicknamesManager;
+       3: getstatic     #51                 // Field filename:Ljava/lang/String;
+       6: invokevirtual #57                 // Method com/dimchig/bedwarsbro/FileNicknamesManager.readNames:(Ljava/lang/String;)Ljava/util/ArrayList;
+       9: astore_1
+      10: aload_1
+      11: invokevirtual #63                 // Method java/util/ArrayList.size:()I
+      14: ifne          59
+      17: new           #65                 // class java/lang/StringBuilder
+      20: dup
+      21: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      24: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      27: pop
+      28: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+      31: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      34: ldc           #81                 // String &c?????? ????! ?????? ????? &f/
+      36: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      39: aload_0
+      40: pop
+      41: getstatic     #19                 // Field command_text:Ljava/lang/String;
+      44: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: ldc           #83                 // String  add [???]&c* &f[?????]
+      49: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      52: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      55: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      58: return
+      59: new           #65                 // class java/lang/StringBuilder
+      62: dup
+      63: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      66: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      69: pop
+      70: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+      73: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: ldc           #94                 // String &f?????? ?????? &7(??????? ????? - &c/
+      78: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      81: aload_0
+      82: pop
+      83: getstatic     #19                 // Field command_text:Ljava/lang/String;
+      86: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      89: ldc           #96                 // String  remove [???]&7)&f:
+      91: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      94: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      97: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     100: aload_1
+     101: invokevirtual #100                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     104: astore_2
+     105: aload_2
+     106: invokeinterface #106,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     111: ifeq          240
+     114: aload_2
+     115: invokeinterface #110,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     120: checkcast     #25                 // class java/lang/String
+     123: astore_3
+     124: new           #65                 // class java/lang/StringBuilder
+     127: dup
+     128: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     131: ldc           #112                // String /party
+     133: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     136: aload_3
+     137: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+     140: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     143: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     146: astore        4
+     148: new           #65                 // class java/lang/StringBuilder
+     151: dup
+     152: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     155: ldc           #21                 // String /
+     157: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     160: aload_0
+     161: pop
+     162: getstatic     #19                 // Field command_text:Ljava/lang/String;
+     165: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     168: ldc           #117                // String  remove
+     170: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     173: aload_3
+     174: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+     177: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     180: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     183: astore        5
+     185: new           #65                 // class java/lang/StringBuilder
+     188: dup
+     189: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     192: ldc           #119                // String &8 ? &f
+     194: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     197: aload_3
+     198: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+     201: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     204: ldc           #121                // String     &e[?????? ????]
+     206: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     209: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     212: new           #65                 // class java/lang/StringBuilder
+     215: dup
+     216: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     219: ldc           #123                // String &e
+     221: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     224: aload         4
+     226: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     229: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     232: aload         4
+     234: invokestatic  #127                // Method com/dimchig/bedwarsbro/ChatSender.addClickAndHoverText:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     237: goto          105
+     240: new           #65                 // class java/lang/StringBuilder
+     243: dup
+     244: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     247: ldc           #21                 // String /
+     249: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     252: aload_0
+     253: pop
+     254: getstatic     #19                 // Field command_text:Ljava/lang/String;
+     257: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     260: ldc           #129                // String  party_all
+     262: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     265: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     268: astore_2
+     269: new           #65                 // class java/lang/StringBuilder
+     272: dup
+     273: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     276: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     279: pop
+     280: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     283: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     286: ldc           #131                // String &e[?????? ???? ???? ???????]
+     288: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     291: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     294: new           #65                 // class java/lang/StringBuilder
+     297: dup
+     298: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     301: ldc           #123                // String &e
+     303: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     306: aload_2
+     307: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     310: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     313: aload_2
+     314: invokestatic  #127                // Method com/dimchig/bedwarsbro/ChatSender.addClickAndHoverText:(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+     317: ldc           #23                 // String
+     319: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     322: return
+
+  public void sendPartyToAll();
+    Code:
+       0: getstatic     #49                 // Field com/dimchig/bedwarsbro/Main.fileNicknamesManager:Lcom/dimchig/bedwarsbro/FileNicknamesManager;
+       3: getstatic     #51                 // Field filename:Ljava/lang/String;
+       6: invokevirtual #57                 // Method com/dimchig/bedwarsbro/FileNicknamesManager.readNames:(Ljava/lang/String;)Ljava/util/ArrayList;
+       9: astore_1
+      10: iconst_0
+      11: istore_2
+      12: iload_2
+      13: aload_1
+      14: invokevirtual #63                 // Method java/util/ArrayList.size:()I
+      17: if_icmpge     63
+      20: aload_1
+      21: iload_2
+      22: invokevirtual #142                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      25: checkcast     #25                 // class java/lang/String
+      28: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+      31: astore_3
+      32: new           #144                // class java/util/Timer
+      35: dup
+      36: invokespecial #145                // Method java/util/Timer."<init>":()V
+      39: new           #7                  // class com/dimchig/bedwarsbro/commands/CommandFriends$1
+      42: dup
+      43: aload_0
+      44: aload_3
+      45: invokespecial #148                // Method com/dimchig/bedwarsbro/commands/CommandFriends$1."<init>":(Lcom/dimchig/bedwarsbro/commands/CommandFriends;Ljava/lang/String;)V
+      48: iload_2
+      49: sipush        500
+      52: imul
+      53: i2l
+      54: invokevirtual #152                // Method java/util/Timer.schedule:(Ljava/util/TimerTask;J)V
+      57: iinc          2, 1
+      60: goto          12
+      63: new           #65                 // class java/lang/StringBuilder
+      66: dup
+      67: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+      70: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      73: pop
+      74: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+      77: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      80: ldc           #154                // String &a????? ????
+      82: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      85: aload_1
+      86: invokevirtual #63                 // Method java/util/ArrayList.size:()I
+      89: invokevirtual #157                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      92: ldc           #159                // String  ?????
+      94: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     100: pop
+     101: aload_1
+     102: invokevirtual #63                 // Method java/util/ArrayList.size:()I
+     105: ldc           #161                // String ?
+     107: ldc           #163                // String ??
+     109: ldc           #163                // String ??
+     111: invokestatic  #167                // Method com/dimchig/bedwarsbro/MyChatListener.getNumberEnding:(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+     114: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     117: ldc           #169                // String ...
+     119: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     122: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     125: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     128: return
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: ldc           #23                 // String
+       2: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+       5: aload_2
+       6: arraylength
+       7: ifne          17
+      10: aload_0
+      11: invokevirtual #180                // Method printFriends:()V
+      14: goto          494
+      17: aload_2
+      18: iconst_0
+      19: aaload
+      20: ldc           #182                // String list
+      22: invokevirtual #186                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      25: ifeq          35
+      28: aload_0
+      29: invokevirtual #180                // Method printFriends:()V
+      32: goto          494
+      35: aload_2
+      36: iconst_0
+      37: aaload
+      38: ldc           #188                // String party_all
+      40: invokevirtual #186                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      43: ifeq          53
+      46: aload_0
+      47: invokevirtual #190                // Method sendPartyToAll:()V
+      50: goto          494
+      53: aload_2
+      54: iconst_0
+      55: aaload
+      56: ldc           #192                // String add
+      58: invokevirtual #186                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      61: ifeq          210
+      64: aload_2
+      65: arraylength
+      66: iconst_2
+      67: if_icmpne     210
+      70: aload_2
+      71: iconst_1
+      72: aaload
+      73: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+      76: astore_3
+      77: getstatic     #49                 // Field com/dimchig/bedwarsbro/Main.fileNicknamesManager:Lcom/dimchig/bedwarsbro/FileNicknamesManager;
+      80: getstatic     #51                 // Field filename:Ljava/lang/String;
+      83: aload_3
+      84: invokevirtual #196                // Method com/dimchig/bedwarsbro/FileNicknamesManager.addName:(Ljava/lang/String;Ljava/lang/String;)Z
+      87: istore        4
+      89: iload         4
+      91: ifeq          152
+      94: aload_0
+      95: invokevirtual #180                // Method printFriends:()V
+      98: new           #65                 // class java/lang/StringBuilder
+     101: dup
+     102: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     105: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     108: pop
+     109: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     112: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     115: ldc           #198                // String &a???? \"
+     117: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     120: aload_3
+     121: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     124: ldc           #200                // String \" ????????
+     126: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     129: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     132: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     135: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     138: pop
+     139: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     142: pop
+     143: getstatic     #203                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_PARTY_CHAT:Ljava/lang/String;
+     146: invokestatic  #206                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     149: goto          207
+     152: aload_0
+     153: invokevirtual #180                // Method printFriends:()V
+     156: new           #65                 // class java/lang/StringBuilder
+     159: dup
+     160: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     163: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     166: pop
+     167: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     170: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     173: ldc           #208                // String &c???? \"
+     175: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     178: aload_3
+     179: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     182: ldc           #210                // String \" ??? ????????
+     184: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     187: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     190: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     193: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     196: pop
+     197: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     200: pop
+     201: getstatic     #213                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_REJECT:Ljava/lang/String;
+     204: invokestatic  #206                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     207: goto          494
+     210: aload_2
+     211: iconst_0
+     212: aaload
+     213: ldc           #215                // String remove
+     215: invokevirtual #186                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     218: ifeq          367
+     221: aload_2
+     222: arraylength
+     223: iconst_2
+     224: if_icmpne     367
+     227: aload_2
+     228: iconst_1
+     229: aaload
+     230: invokevirtual #115                // Method java/lang/String.trim:()Ljava/lang/String;
+     233: astore_3
+     234: getstatic     #49                 // Field com/dimchig/bedwarsbro/Main.fileNicknamesManager:Lcom/dimchig/bedwarsbro/FileNicknamesManager;
+     237: getstatic     #51                 // Field filename:Ljava/lang/String;
+     240: aload_3
+     241: invokevirtual #218                // Method com/dimchig/bedwarsbro/FileNicknamesManager.removeName:(Ljava/lang/String;Ljava/lang/String;)Z
+     244: istore        4
+     246: iload         4
+     248: ifeq          309
+     251: aload_0
+     252: invokevirtual #180                // Method printFriends:()V
+     255: new           #65                 // class java/lang/StringBuilder
+     258: dup
+     259: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     262: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     265: pop
+     266: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     269: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     272: ldc           #208                // String &c???? \"
+     274: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     277: aload_3
+     278: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     281: ldc           #220                // String \" ??????
+     283: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     286: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     289: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     292: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     295: pop
+     296: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     299: pop
+     300: getstatic     #203                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_PARTY_CHAT:Ljava/lang/String;
+     303: invokestatic  #206                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     306: goto          364
+     309: aload_0
+     310: invokevirtual #180                // Method printFriends:()V
+     313: new           #65                 // class java/lang/StringBuilder
+     316: dup
+     317: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     320: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     323: pop
+     324: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     327: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     330: ldc           #208                // String &c???? \"
+     332: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     335: aload_3
+     336: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     339: ldc           #222                // String \" ?? ??????
+     341: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     344: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     347: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     350: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     353: pop
+     354: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     357: pop
+     358: getstatic     #213                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_REJECT:Ljava/lang/String;
+     361: invokestatic  #206                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     364: goto          494
+     367: aload_0
+     368: invokevirtual #180                // Method printFriends:()V
+     371: new           #65                 // class java/lang/StringBuilder
+     374: dup
+     375: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     378: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     381: pop
+     382: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     385: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     388: ldc           #224                // String &f/
+     390: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     393: aload_0
+     394: pop
+     395: getstatic     #19                 // Field command_text:Ljava/lang/String;
+     398: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     401: ldc           #226                // String  &aadd &f[???] &7- &f???????? ?????
+     403: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     406: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     409: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     412: new           #65                 // class java/lang/StringBuilder
+     415: dup
+     416: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     419: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     422: pop
+     423: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     426: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     429: ldc           #224                // String &f/
+     431: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     434: aload_0
+     435: pop
+     436: getstatic     #19                 // Field command_text:Ljava/lang/String;
+     439: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     442: ldc           #228                // String  &cremove &f[???] &7- &f??????? ?????
+     444: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     447: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     450: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     453: new           #65                 // class java/lang/StringBuilder
+     456: dup
+     457: invokespecial #66                 // Method java/lang/StringBuilder."<init>":()V
+     460: getstatic     #70                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     463: pop
+     464: getstatic     #75                 // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_FRIENDS:Ljava/lang/String;
+     467: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     470: ldc           #224                // String &f/
+     472: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     475: aload_0
+     476: pop
+     477: getstatic     #19                 // Field command_text:Ljava/lang/String;
+     480: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     483: ldc           #230                // String  &blist &7- &f?????? ??????
+     485: invokevirtual #79                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     488: invokevirtual #86                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     491: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     494: goto          507
+     497: astore_3
+     498: ldc           #232                // String &c??????!
+     500: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     503: aload_3
+     504: invokevirtual #235                // Method java/lang/Exception.printStackTrace:()V
+     507: ldc           #23                 // String
+     509: invokestatic  #92                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     512: return
+    Exception table:
+       from    to  target type
+           5   494   497   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: ldc           #244                // String BedwarsBro_??????_??????.txt
+       2: putstatic     #51                 // Field filename:Ljava/lang/String;
+       5: ldc           #246                // String /bwf
+       7: putstatic     #19                 // Field command_text:Ljava/lang/String;
+      10: return
+}

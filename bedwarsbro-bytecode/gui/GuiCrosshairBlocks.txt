@@ -1,0 +1,157 @@
+Compiled from "GuiCrosshairBlocks.java"
+public class com.dimchig.bedwarsbro.gui.GuiCrosshairBlocks extends net.minecraft.client.gui.Gui {
+  public static boolean isActive;
+
+  private static net.minecraft.client.Minecraft mc;
+
+  public com.dimchig.bedwarsbro.gui.GuiCrosshairBlocks();
+    Code:
+       0: aload_0
+       1: invokespecial #13                 // Method net/minecraft/client/gui/Gui."<init>":()V
+       4: invokestatic  #19                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: invokestatic  #24                 // Method updateBooleans:()V
+      13: return
+
+  public static void updateBooleans();
+    Code:
+       0: invokestatic  #32                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isCrosshairBlocksActive:()Z
+       3: putstatic     #34                 // Field isActive:Z
+       6: return
+
+  public void draw();
+    Code:
+       0: getstatic     #34                 // Field isActive:Z
+       3: ifne          7
+       6: return
+       7: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: getfield      #39                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      13: ifnonnull     17
+      16: return
+      17: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      20: pop
+      21: getstatic     #50                 // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+      24: ifne          28
+      27: return
+      28: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+      31: getfield      #39                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      34: getfield      #56                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      37: ldc           #57                 // float 60.0f
+      39: fcmpg
+      40: ifge          44
+      43: return
+      44: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+      47: getfield      #39                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      50: invokevirtual #61                 // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+      53: astore_1
+      54: aload_1
+      55: ifnull        71
+      58: aload_1
+      59: invokevirtual #67                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      62: getstatic     #73                 // Field net/minecraft/init/Blocks.field_150325_L:Lnet/minecraft/block/Block;
+      65: invokestatic  #79                 // Method net/minecraft/item/Item.func_150898_a:(Lnet/minecraft/block/Block;)Lnet/minecraft/item/Item;
+      68: if_acmpeq     72
+      71: return
+      72: aload_1
+      73: getfield      #83                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      76: bipush        10
+      78: if_icmple     82
+      81: return
+      82: new           #85                 // class net/minecraft/client/gui/ScaledResolution
+      85: dup
+      86: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+      89: invokespecial #88                 // Method net/minecraft/client/gui/ScaledResolution."<init>":(Lnet/minecraft/client/Minecraft;)V
+      92: astore_2
+      93: aload_2
+      94: invokevirtual #92                 // Method net/minecraft/client/gui/ScaledResolution.func_78326_a:()I
+      97: istore_3
+      98: aload_2
+      99: invokevirtual #95                 // Method net/minecraft/client/gui/ScaledResolution.func_78328_b:()I
+     102: istore        4
+     104: invokestatic  #100                // Method net/minecraft/client/renderer/GlStateManager.func_179094_E:()V
+     107: iload_3
+     108: i2f
+     109: fconst_2
+     110: fdiv
+     111: iload         4
+     113: i2f
+     114: fconst_2
+     115: fdiv
+     116: ldc           #101                // float 5.0f
+     118: fsub
+     119: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+     122: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     125: getfield      #110                // Field net/minecraft/client/gui/FontRenderer.field_78288_b:I
+     128: i2f
+     129: fsub
+     130: fconst_0
+     131: invokestatic  #114                // Method net/minecraft/client/renderer/GlStateManager.func_179109_b:(FFF)V
+     134: fconst_1
+     135: fstore        5
+     137: fconst_1
+     138: fstore        6
+     140: aload_1
+     141: getfield      #83                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     144: iconst_5
+     145: if_icmple     161
+     148: bipush        11
+     150: aload_1
+     151: getfield      #83                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     154: isub
+     155: i2f
+     156: ldc           #115                // float 0.2f
+     158: fmul
+     159: fstore        6
+     161: new           #117                // class java/awt/Color
+     164: dup
+     165: fconst_1
+     166: fconst_0
+     167: fconst_0
+     168: fload         6
+     170: invokespecial #120                // Method java/awt/Color."<init>":(FFFF)V
+     173: astore        7
+     175: fload         5
+     177: fload         5
+     179: fload         5
+     181: invokestatic  #123                // Method net/minecraft/client/renderer/GlStateManager.func_179152_a:(FFF)V
+     184: fconst_1
+     185: fconst_1
+     186: fconst_1
+     187: fconst_1
+     188: invokestatic  #126                // Method net/minecraft/client/renderer/GlStateManager.func_179131_c:(FFFF)V
+     191: new           #128                // class java/lang/StringBuilder
+     194: dup
+     195: invokespecial #129                // Method java/lang/StringBuilder."<init>":()V
+     198: ldc           #131                // String
+     200: invokevirtual #135                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     203: aload_1
+     204: getfield      #83                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     207: invokevirtual #138                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     210: invokevirtual #142                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     213: astore        8
+     215: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+     218: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     221: aload         8
+     223: getstatic     #21                 // Field mc:Lnet/minecraft/client/Minecraft;
+     226: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     229: aload         8
+     231: invokevirtual #146                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     234: ineg
+     235: iconst_2
+     236: idiv
+     237: i2f
+     238: fconst_0
+     239: aload         7
+     241: invokevirtual #149                // Method java/awt/Color.getRGB:()I
+     244: iconst_1
+     245: invokevirtual #153                // Method net/minecraft/client/gui/FontRenderer.func_175065_a:(Ljava/lang/String;FFIZ)I
+     248: pop
+     249: invokestatic  #156                // Method net/minecraft/client/renderer/GlStateManager.func_179121_F:()V
+     252: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #34                 // Field isActive:Z
+       4: return
+}

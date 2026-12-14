@@ -1,0 +1,35 @@
+Compiled from "PacketLogger.java"
+class com.dimchig.bedwarsbro.stuff.PacketLogger$1 implements java.lang.Runnable {
+  final net.minecraftforge.fml.common.network.FMLNetworkEvent$ClientConnectedToServerEvent val$event;
+
+  final com.dimchig.bedwarsbro.stuff.PacketLogger this$0;
+
+  com.dimchig.bedwarsbro.stuff.PacketLogger$1(com.dimchig.bedwarsbro.stuff.PacketLogger, net.minecraftforge.fml.common.network.FMLNetworkEvent$ClientConnectedToServerEvent);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #28                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/PacketLogger;
+       5: aload_0
+       6: aload_2
+       7: putfield      #30                 // Field val$event:Lnet/minecraftforge/fml/common/network/FMLNetworkEvent$ClientConnectedToServerEvent;
+      10: aload_0
+      11: invokespecial #33                 // Method java/lang/Object."<init>":()V
+      14: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field val$event:Lnet/minecraftforge/fml/common/network/FMLNetworkEvent$ClientConnectedToServerEvent;
+       4: getfield      #40                 // Field net/minecraftforge/fml/common/network/FMLNetworkEvent$ClientConnectedToServerEvent.manager:Lnet/minecraft/network/NetworkManager;
+       7: invokevirtual #46                 // Method net/minecraft/network/NetworkManager.channel:()Lio/netty/channel/Channel;
+      10: invokeinterface #52,  1           // InterfaceMethod io/netty/channel/Channel.pipeline:()Lio/netty/channel/ChannelPipeline;
+      15: ldc           #54                 // String packet_handler
+      17: ldc           #56                 // String packet_logger
+      19: new           #19                 // class com/dimchig/bedwarsbro/stuff/PacketLogger$PacketLoggingHandler
+      22: dup
+      23: aconst_null
+      24: invokespecial #59                 // Method com/dimchig/bedwarsbro/stuff/PacketLogger$PacketLoggingHandler."<init>":(Lcom/dimchig/bedwarsbro/stuff/PacketLogger$1;)V
+      27: invokeinterface #65,  4           // InterfaceMethod io/netty/channel/ChannelPipeline.addBefore:(Ljava/lang/String;Ljava/lang/String;Lio/netty/channel/ChannelHandler;)Lio/netty/channel/ChannelPipeline;
+      32: pop
+      33: return
+}

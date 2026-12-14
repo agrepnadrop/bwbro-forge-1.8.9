@@ -1,0 +1,30 @@
+Compiled from "ConfigGui.java"
+public class com.dimchig.bedwarsbro.gui.ConfigGui extends net.minecraftforge.fml.client.config.GuiConfig {
+  private static com.dimchig.bedwarsbro.Main asInstance;
+
+  public com.dimchig.bedwarsbro.gui.ConfigGui(net.minecraft.client.gui.GuiScreen);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #19                 // Method getConfigElements:()Ljava/util/List;
+       5: ldc           #21                 // String bedwarsbro
+       7: iconst_0
+       8: iconst_0
+       9: ldc           #23                 // String &e?????? &7??? &cBedwars&fBro &7| &b&l?????? ?????? ?? ????????! &7| &2&ltrue &7= &a????????&7, &4&lfalse &7= &c?????????
+      11: invokestatic  #29                 // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+      14: invokespecial #32                 // Method net/minecraftforge/fml/client/config/GuiConfig."<init>":(Lnet/minecraft/client/gui/GuiScreen;Ljava/util/List;Ljava/lang/String;ZZLjava/lang/String;)V
+      17: return
+
+  private static java.util.List<net.minecraftforge.fml.client.config.IConfigElement> getConfigElements();
+    Code:
+       0: new           #38                 // class java/util/ArrayList
+       3: dup
+       4: new           #40                 // class net/minecraftforge/common/config/ConfigElement
+       7: dup
+       8: getstatic     #42                 // Field asInstance:Lcom/dimchig/bedwarsbro/Main;
+      11: invokevirtual #48                 // Method com/dimchig/bedwarsbro/Main.getClientConfig:()Lnet/minecraftforge/common/config/ConfigCategory;
+      14: invokespecial #51                 // Method net/minecraftforge/common/config/ConfigElement."<init>":(Lnet/minecraftforge/common/config/ConfigCategory;)V
+      17: invokevirtual #54                 // Method net/minecraftforge/common/config/ConfigElement.getChildElements:()Ljava/util/List;
+      20: invokespecial #57                 // Method java/util/ArrayList."<init>":(Ljava/util/Collection;)V
+      23: areturn
+}

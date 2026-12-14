@@ -1,0 +1,56 @@
+Compiled from "BaseProps.java"
+public class com.dimchig.bedwarsbro.BaseProps$MyMessage {
+  public java.lang.String trigger;
+
+  public java.util.ArrayList<java.lang.String> messages;
+
+  final com.dimchig.bedwarsbro.BaseProps this$0;
+
+  public com.dimchig.bedwarsbro.BaseProps$MyMessage(java.lang.String, java.util.ArrayList<java.lang.String>);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #19                 // Field this$0:Lcom/dimchig/bedwarsbro/BaseProps;
+       5: aload_0
+       6: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: aload_2
+      11: invokevirtual #28                 // Method java/lang/String.trim:()Ljava/lang/String;
+      14: putfield      #30                 // Field trigger:Ljava/lang/String;
+      17: aload_0
+      18: aload_3
+      19: putfield      #32                 // Field messages:Ljava/util/ArrayList;
+      22: return
+
+  public java.lang.String getRndMessage();
+    Code:
+       0: aload_0
+       1: getfield      #32                 // Field messages:Ljava/util/ArrayList;
+       4: invokevirtual #41                 // Method java/util/ArrayList.size:()I
+       7: ifne          12
+      10: aconst_null
+      11: areturn
+      12: aload_0
+      13: getfield      #32                 // Field messages:Ljava/util/ArrayList;
+      16: invokevirtual #41                 // Method java/util/ArrayList.size:()I
+      19: iconst_1
+      20: if_icmpne     35
+      23: aload_0
+      24: getfield      #32                 // Field messages:Ljava/util/ArrayList;
+      27: iconst_0
+      28: invokevirtual #45                 // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      31: checkcast     #24                 // class java/lang/String
+      34: areturn
+      35: aload_0
+      36: getfield      #32                 // Field messages:Ljava/util/ArrayList;
+      39: new           #47                 // class java/util/Random
+      42: dup
+      43: invokespecial #48                 // Method java/util/Random."<init>":()V
+      46: aload_0
+      47: getfield      #32                 // Field messages:Ljava/util/ArrayList;
+      50: invokevirtual #41                 // Method java/util/ArrayList.size:()I
+      53: invokevirtual #52                 // Method java/util/Random.nextInt:(I)I
+      56: invokevirtual #45                 // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      59: checkcast     #24                 // class java/lang/String
+      62: areturn
+}

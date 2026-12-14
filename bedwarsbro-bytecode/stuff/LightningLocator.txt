@@ -1,0 +1,284 @@
+Compiled from "LightningLocator.java"
+public class com.dimchig.bedwarsbro.stuff.LightningLocator {
+  static net.minecraft.client.Minecraft mc;
+
+  public static boolean isActive;
+
+  public static com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning last_lightning;
+
+  public com.dimchig.bedwarsbro.stuff.LightningLocator();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: aconst_null
+      11: putstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+      14: return
+
+  public void onRenderWorldLastEvent(net.minecraftforge.client.event.RenderWorldLastEvent);
+    Code:
+       0: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #37                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+       6: ifnonnull     10
+       9: return
+      10: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      13: getfield      #37                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      16: getfield      #43                 // Field net/minecraft/client/multiplayer/WorldClient.field_73007_j:Ljava/util/List;
+      19: astore_2
+      20: aload_2
+      21: ifnull        141
+      24: aload_2
+      25: invokeinterface #49,  1           // InterfaceMethod java/util/List.size:()I
+      30: ifle          141
+      33: aconst_null
+      34: astore_3
+      35: ldc2_w        #50                 // double 9999.0d
+      38: dstore        4
+      40: aload_2
+      41: invokeinterface #55,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      46: astore        6
+      48: aload         6
+      50: invokeinterface #65,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      55: ifeq          115
+      58: aload         6
+      60: invokeinterface #69,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      65: checkcast     #71                 // class net/minecraft/entity/Entity
+      68: astore        7
+      70: aload         7
+      72: instanceof    #59                 // class net/minecraft/entity/effect/EntityLightningBolt
+      75: ifne          81
+      78: goto          48
+      81: aload         7
+      83: checkcast     #59                 // class net/minecraft/entity/effect/EntityLightningBolt
+      86: astore        8
+      88: aload         8
+      90: getfield      #75                 // Field net/minecraft/entity/effect/EntityLightningBolt.field_70173_aa:I
+      93: istore        9
+      95: iload         9
+      97: i2d
+      98: dload         4
+     100: dcmpg
+     101: ifge          112
+     104: iload         9
+     106: i2d
+     107: dstore        4
+     109: aload         8
+     111: astore_3
+     112: goto          48
+     115: aload_3
+     116: ifnull        141
+     119: new           #7                  // class com/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning
+     122: dup
+     123: aload_0
+     124: aload_3
+     125: new           #77                 // class java/util/Date
+     128: dup
+     129: invokespecial #78                 // Method java/util/Date."<init>":()V
+     132: invokevirtual #82                 // Method java/util/Date.getTime:()J
+     135: invokespecial #85                 // Method com/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning."<init>":(Lcom/dimchig/bedwarsbro/stuff/LightningLocator;Lnet/minecraft/entity/effect/EntityLightningBolt;J)V
+     138: putstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+     141: getstatic     #87                 // Field isActive:Z
+     144: ifeq          155
+     147: aload_0
+     148: aload_1
+     149: getfield      #91                 // Field net/minecraftforge/client/event/RenderWorldLastEvent.partialTicks:F
+     152: invokevirtual #95                 // Method drawLastLightning:(F)V
+     155: return
+
+  public void drawLastLightning(float);
+    Code:
+       0: getstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+       3: ifnonnull     7
+       6: return
+       7: dconst_1
+       8: dstore_2
+       9: ldc2_w        #108                // double 200.0d
+      12: dstore        4
+      14: invokestatic  #114                // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      17: sipush        8192
+      20: invokestatic  #118                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+      23: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      26: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      29: getfield      #127                // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      32: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      35: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      38: getfield      #130                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+      41: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      44: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      47: getfield      #127                // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      50: dsub
+      51: fload_1
+      52: f2d
+      53: dmul
+      54: dadd
+      55: dstore        6
+      57: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      60: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      63: getfield      #133                // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+      66: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      69: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      72: getfield      #136                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+      75: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      78: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      81: getfield      #133                // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+      84: dsub
+      85: fload_1
+      86: f2d
+      87: dmul
+      88: dadd
+      89: dstore        8
+      91: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      94: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      97: getfield      #139                // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+     100: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     103: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     106: getfield      #142                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     109: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     112: getfield      #122                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     115: getfield      #139                // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+     118: dsub
+     119: fload_1
+     120: f2d
+     121: dmul
+     122: dadd
+     123: dstore        10
+     125: new           #144                // class net/minecraft/util/Vec3
+     128: dup
+     129: dload         6
+     131: dload         8
+     133: dload         10
+     135: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     138: astore        12
+     140: aload         12
+     142: getfield      #150                // Field net/minecraft/util/Vec3.field_72450_a:D
+     145: dneg
+     146: aload         12
+     148: getfield      #153                // Field net/minecraft/util/Vec3.field_72448_b:D
+     151: dneg
+     152: aload         12
+     154: getfield      #156                // Field net/minecraft/util/Vec3.field_72449_c:D
+     157: dneg
+     158: invokestatic  #159                // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     161: sipush        2896
+     164: invokestatic  #162                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     167: sipush        3553
+     170: invokestatic  #162                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     173: sipush        2929
+     176: invokestatic  #165                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+     179: invokestatic  #170                // Method net/minecraft/client/renderer/GlStateManager.func_179084_k:()V
+     182: fconst_1
+     183: invokestatic  #173                // Method org/lwjgl/opengl/GL11.glLineWidth:(F)V
+     186: getstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+     189: getfield      #176                // Field com/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning.lightning:Lnet/minecraft/entity/effect/EntityLightningBolt;
+     192: getfield      #177                // Field net/minecraft/entity/effect/EntityLightningBolt.field_70165_t:D
+     195: ldc2_w        #178                // double 0.5d
+     198: dadd
+     199: dstore        13
+     201: getstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+     204: getfield      #176                // Field com/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning.lightning:Lnet/minecraft/entity/effect/EntityLightningBolt;
+     207: getfield      #180                // Field net/minecraft/entity/effect/EntityLightningBolt.field_70163_u:D
+     210: ldc2_w        #181                // double 2.0d
+     213: dsub
+     214: dstore        15
+     216: getstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+     219: getfield      #176                // Field com/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning.lightning:Lnet/minecraft/entity/effect/EntityLightningBolt;
+     222: getfield      #183                // Field net/minecraft/entity/effect/EntityLightningBolt.field_70161_v:D
+     225: ldc2_w        #178                // double 0.5d
+     228: dadd
+     229: dstore        17
+     231: ldc2_w        #184                // double 255.0d
+     234: dload         15
+     236: dsub
+     237: dstore        4
+     239: new           #187                // class java/awt/Color
+     242: dup
+     243: fconst_0
+     244: fconst_1
+     245: fconst_1
+     246: fconst_1
+     247: invokespecial #190                // Method java/awt/Color."<init>":(FFFF)V
+     250: astore        19
+     252: aload         19
+     254: invokevirtual #193                // Method java/awt/Color.getRed:()I
+     257: i2f
+     258: aload         19
+     260: invokevirtual #196                // Method java/awt/Color.getGreen:()I
+     263: i2f
+     264: aload         19
+     266: invokevirtual #199                // Method java/awt/Color.getBlue:()I
+     269: i2f
+     270: fconst_1
+     271: invokestatic  #202                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     274: getstatic     #208                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     277: dload         13
+     279: dload         15
+     281: dload         17
+     283: dload_2
+     284: dneg
+     285: dconst_0
+     286: dload_2
+     287: dneg
+     288: dload_2
+     289: dload         4
+     291: dload_2
+     292: invokevirtual #214                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.drawBoxAroundBlock:(DDDDDDDDD)V
+     295: new           #187                // class java/awt/Color
+     298: dup
+     299: fconst_1
+     300: fconst_1
+     301: fconst_1
+     302: fconst_1
+     303: invokespecial #190                // Method java/awt/Color."<init>":(FFFF)V
+     306: astore        19
+     308: aload         19
+     310: invokevirtual #193                // Method java/awt/Color.getRed:()I
+     313: i2f
+     314: aload         19
+     316: invokevirtual #196                // Method java/awt/Color.getGreen:()I
+     319: i2f
+     320: aload         19
+     322: invokevirtual #199                // Method java/awt/Color.getBlue:()I
+     325: i2f
+     326: fconst_1
+     327: invokestatic  #202                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+     330: dload_2
+     331: ldc2_w        #215                // double 0.01d
+     334: dadd
+     335: dstore_2
+     336: getstatic     #208                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     339: dload         13
+     341: dload_2
+     342: dsub
+     343: dload         15
+     345: dload         17
+     347: dload_2
+     348: dsub
+     349: dload         13
+     351: dload_2
+     352: dadd
+     353: dconst_1
+     354: dsub
+     355: dload         15
+     357: dload         4
+     359: dadd
+     360: dconst_1
+     361: dsub
+     362: dload         17
+     364: dload_2
+     365: dadd
+     366: dconst_1
+     367: dsub
+     368: invokevirtual #220                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.drawBox:(DDDDDD)V
+     371: invokestatic  #223                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     374: invokestatic  #226                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     377: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #87                 // Field isActive:Z
+       4: aconst_null
+       5: putstatic     #28                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+       8: return
+}

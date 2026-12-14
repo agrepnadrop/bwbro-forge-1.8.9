@@ -1,0 +1,31 @@
+Compiled from "MyChatListener.java"
+class com.dimchig.bedwarsbro.MyChatListener$1 extends java.util.TimerTask {
+  final com.dimchig.bedwarsbro.MyChatListener this$0;
+
+  com.dimchig.bedwarsbro.MyChatListener$1(com.dimchig.bedwarsbro.MyChatListener);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field this$0:Lcom/dimchig/bedwarsbro/MyChatListener;
+       5: aload_0
+       6: invokespecial #24                 // Method java/util/TimerTask."<init>":()V
+       9: return
+
+  public void run();
+    Code:
+       0: invokestatic  #33                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: ifnull        27
+       6: invokestatic  #33                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       9: getfield      #37                 // Field net/minecraft/client/Minecraft.field_71456_v:Lnet/minecraft/client/gui/GuiIngame;
+      12: ifnull        27
+      15: invokestatic  #33                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      18: getfield      #37                 // Field net/minecraft/client/Minecraft.field_71456_v:Lnet/minecraft/client/gui/GuiIngame;
+      21: invokevirtual #43                 // Method net/minecraft/client/gui/GuiIngame.func_146158_b:()Lnet/minecraft/client/gui/GuiNewChat;
+      24: ifnonnull     28
+      27: return
+      28: invokestatic  #33                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      31: getfield      #37                 // Field net/minecraft/client/Minecraft.field_71456_v:Lnet/minecraft/client/gui/GuiIngame;
+      34: invokevirtual #43                 // Method net/minecraft/client/gui/GuiIngame.func_146158_b:()Lnet/minecraft/client/gui/GuiNewChat;
+      37: invokevirtual #48                 // Method net/minecraft/client/gui/GuiNewChat.func_146231_a:()V
+      40: return
+}

@@ -1,0 +1,58 @@
+Compiled from "HintsPlayerScanner.java"
+public class com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer {
+  public net.minecraft.entity.player.EntityPlayer en;
+
+  public java.lang.String name;
+
+  public com.dimchig.bedwarsbro.stuff.BWItem item_in_hand;
+
+  public int item_in_hand_amount;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel armourLevel;
+
+  public double posX;
+
+  public double posY;
+
+  public double posZ;
+
+  public double distToPlayer;
+
+  public com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR team_color;
+
+  public com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer(net.minecraft.entity.player.EntityPlayer, java.lang.String, com.dimchig.bedwarsbro.stuff.BWItem, int, com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel, double, double, double, double);
+    Code:
+       0: aload_0
+       1: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #42                 // Field en:Lnet/minecraft/entity/player/EntityPlayer;
+       9: aload_0
+      10: aload_2
+      11: putfield      #44                 // Field name:Ljava/lang/String;
+      14: aload_0
+      15: aload_3
+      16: putfield      #46                 // Field item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+      19: aload_0
+      20: iload         4
+      22: putfield      #48                 // Field item_in_hand_amount:I
+      25: aload_0
+      26: aload         5
+      28: putfield      #50                 // Field armourLevel:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      31: aload_0
+      32: dload         6
+      34: putfield      #52                 // Field posX:D
+      37: aload_0
+      38: dload         8
+      40: putfield      #54                 // Field posY:D
+      43: aload_0
+      44: dload         10
+      46: putfield      #56                 // Field posZ:D
+      49: aload_0
+      50: dload         12
+      52: putfield      #58                 // Field distToPlayer:D
+      55: aload_0
+      56: getstatic     #61                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      59: putfield      #63                 // Field team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      62: return
+}

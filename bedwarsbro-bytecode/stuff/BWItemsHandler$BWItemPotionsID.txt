@@ -1,0 +1,117 @@
+Compiled from "BWItemsHandler.java"
+public final class com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID extends java.lang.Enum<com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID> {
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID NONE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID STRENGTH;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID JUMP;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID SPEED;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID REGEN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID INVIS;
+
+  public int id;
+
+  private static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID[] values();
+    Code:
+       0: getstatic     #24                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+       3: invokevirtual #29                 // Method "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;".clone:()Ljava/lang/Object;
+       6: checkcast     #25                 // class "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+       2: aload_0
+       3: invokestatic  #34                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+       9: areturn
+
+  private com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemPotionsID(int);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #41                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: aload_0
+       7: iload_3
+       8: putfield      #43                 // Field id:I
+      11: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+       3: dup
+       4: ldc           #47                 // String NONE
+       6: iconst_0
+       7: iconst_m1
+       8: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      11: putstatic     #51                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      14: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      17: dup
+      18: ldc           #52                 // String STRENGTH
+      20: iconst_1
+      21: iconst_5
+      22: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      25: putstatic     #54                 // Field STRENGTH:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      28: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      31: dup
+      32: ldc           #55                 // String JUMP
+      34: iconst_2
+      35: bipush        8
+      37: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      40: putstatic     #57                 // Field JUMP:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      43: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      46: dup
+      47: ldc           #58                 // String SPEED
+      49: iconst_3
+      50: iconst_1
+      51: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      54: putstatic     #60                 // Field SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      57: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      60: dup
+      61: ldc           #61                 // String REGEN
+      63: iconst_4
+      64: bipush        10
+      66: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      69: putstatic     #63                 // Field REGEN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      72: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      75: dup
+      76: ldc           #64                 // String INVIS
+      78: iconst_5
+      79: bipush        14
+      81: invokespecial #49                 // Method "<init>":(Ljava/lang/String;II)V
+      84: putstatic     #66                 // Field INVIS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      87: bipush        6
+      89: anewarray     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID
+      92: dup
+      93: iconst_0
+      94: getstatic     #51                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+      97: aastore
+      98: dup
+      99: iconst_1
+     100: getstatic     #54                 // Field STRENGTH:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     103: aastore
+     104: dup
+     105: iconst_2
+     106: getstatic     #57                 // Field JUMP:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     109: aastore
+     110: dup
+     111: iconst_3
+     112: getstatic     #60                 // Field SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     115: aastore
+     116: dup
+     117: iconst_4
+     118: getstatic     #63                 // Field REGEN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     121: aastore
+     122: dup
+     123: iconst_5
+     124: getstatic     #66                 // Field INVIS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     127: aastore
+     128: putstatic     #24                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemPotionsID;
+     131: return
+}

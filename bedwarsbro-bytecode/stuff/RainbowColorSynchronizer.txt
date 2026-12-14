@@ -1,0 +1,229 @@
+Compiled from "RainbowColorSynchronizer.java"
+public class com.dimchig.bedwarsbro.stuff.RainbowColorSynchronizer {
+  public static java.util.ArrayList<java.awt.Color> gradient_colors;
+
+  static java.util.Random rnd;
+
+  static net.minecraft.client.Minecraft mc;
+
+  public static int rainbowSpeed;
+
+  public com.dimchig.bedwarsbro.stuff.RainbowColorSynchronizer();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: new           #28                 // class java/util/ArrayList
+      13: dup
+      14: invokespecial #29                 // Method java/util/ArrayList."<init>":()V
+      17: putstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      20: iconst_0
+      21: istore_1
+      22: iload_1
+      23: bipush        100
+      25: if_icmpge     60
+      28: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      31: new           #33                 // class java/awt/Color
+      34: dup
+      35: iload_1
+      36: sipush        255
+      39: imul
+      40: bipush        100
+      42: idiv
+      43: sipush        255
+      46: iconst_0
+      47: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+      50: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      53: pop
+      54: iinc          1, 1
+      57: goto          22
+      60: bipush        100
+      62: istore_1
+      63: iload_1
+      64: ifle          99
+      67: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      70: new           #33                 // class java/awt/Color
+      73: dup
+      74: sipush        255
+      77: iload_1
+      78: sipush        255
+      81: imul
+      82: bipush        100
+      84: idiv
+      85: iconst_0
+      86: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+      89: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      92: pop
+      93: iinc          1, -1
+      96: goto          63
+      99: iconst_0
+     100: istore_1
+     101: iload_1
+     102: bipush        100
+     104: if_icmpge     139
+     107: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+     110: new           #33                 // class java/awt/Color
+     113: dup
+     114: sipush        255
+     117: iconst_0
+     118: iload_1
+     119: sipush        255
+     122: imul
+     123: bipush        100
+     125: idiv
+     126: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+     129: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     132: pop
+     133: iinc          1, 1
+     136: goto          101
+     139: bipush        100
+     141: istore_1
+     142: iload_1
+     143: ifle          178
+     146: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+     149: new           #33                 // class java/awt/Color
+     152: dup
+     153: iload_1
+     154: sipush        255
+     157: imul
+     158: bipush        100
+     160: idiv
+     161: iconst_0
+     162: sipush        255
+     165: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+     168: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     171: pop
+     172: iinc          1, -1
+     175: goto          142
+     178: iconst_0
+     179: istore_1
+     180: iload_1
+     181: bipush        100
+     183: if_icmpge     218
+     186: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+     189: new           #33                 // class java/awt/Color
+     192: dup
+     193: iconst_0
+     194: iload_1
+     195: sipush        255
+     198: imul
+     199: bipush        100
+     201: idiv
+     202: sipush        255
+     205: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+     208: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     211: pop
+     212: iinc          1, 1
+     215: goto          180
+     218: bipush        100
+     220: istore_1
+     221: iload_1
+     222: ifle          257
+     225: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+     228: new           #33                 // class java/awt/Color
+     231: dup
+     232: iconst_0
+     233: sipush        255
+     236: iload_1
+     237: sipush        255
+     240: imul
+     241: bipush        100
+     243: idiv
+     244: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+     247: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     250: pop
+     251: iinc          1, -1
+     254: goto          221
+     257: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+     260: new           #33                 // class java/awt/Color
+     263: dup
+     264: iconst_0
+     265: sipush        255
+     268: iconst_0
+     269: invokespecial #36                 // Method java/awt/Color."<init>":(III)V
+     272: invokevirtual #40                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     275: pop
+     276: aload_0
+     277: invokevirtual #43                 // Method updateBooleans:()V
+     280: return
+
+  public void updateBooleans();
+    Code:
+       0: invokestatic  #54                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.getRainbowSpeed:()I
+       3: putstatic     #56                 // Field rainbowSpeed:I
+       6: return
+
+  public java.awt.Color getColor();
+    Code:
+       0: aload_0
+       1: iconst_0
+       2: invokevirtual #61                 // Method getColor:(I)Ljava/awt/Color;
+       5: areturn
+
+  public java.awt.Color getColor(int);
+    Code:
+       0: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+       3: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+       6: ifne          20
+       9: new           #33                 // class java/awt/Color
+      12: dup
+      13: fconst_1
+      14: fconst_1
+      15: fconst_1
+      16: invokespecial #67                 // Method java/awt/Color."<init>":(FFF)V
+      19: areturn
+      20: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      23: getfield      #71                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      26: invokevirtual #77                 // Method net/minecraft/client/multiplayer/WorldClient.func_82737_E:()J
+      29: getstatic     #56                 // Field rainbowSpeed:I
+      32: i2l
+      33: lmul
+      34: iload_1
+      35: i2l
+      36: ladd
+      37: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      40: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+      43: i2l
+      44: ladd
+      45: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      48: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+      51: i2l
+      52: lrem
+      53: l2i
+      54: istore_2
+      55: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      58: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      61: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+      64: iload_2
+      65: isub
+      66: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      69: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+      72: irem
+      73: invokevirtual #81                 // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      76: checkcast     #33                 // class java/awt/Color
+      79: areturn
+
+  public java.awt.Color getRandomColor();
+    Code:
+       0: getstatic     #86                 // Field rnd:Ljava/util/Random;
+       3: ifnonnull     18
+       6: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+       9: getfield      #71                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      12: getfield      #89                 // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+      15: putstatic     #86                 // Field rnd:Ljava/util/Random;
+      18: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      21: getstatic     #86                 // Field rnd:Ljava/util/Random;
+      24: getstatic     #31                 // Field gradient_colors:Ljava/util/ArrayList;
+      27: invokevirtual #64                 // Method java/util/ArrayList.size:()I
+      30: invokevirtual #95                 // Method java/util/Random.nextInt:(I)I
+      33: invokevirtual #81                 // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      36: checkcast     #33                 // class java/awt/Color
+      39: areturn
+
+  static {};
+    Code:
+       0: iconst_1
+       1: putstatic     #56                 // Field rainbowSpeed:I
+       4: return
+}

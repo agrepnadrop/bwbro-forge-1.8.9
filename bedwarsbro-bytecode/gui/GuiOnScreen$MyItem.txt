@@ -1,0 +1,60 @@
+Compiled from "GuiOnScreen.java"
+public class com.dimchig.bedwarsbro.gui.GuiOnScreen$MyItem {
+  public int offsetX;
+
+  public int offsetY;
+
+  public int width;
+
+  public int height;
+
+  public net.minecraft.item.ItemStack stack;
+
+  final com.dimchig.bedwarsbro.gui.GuiOnScreen this$0;
+
+  public com.dimchig.bedwarsbro.gui.GuiOnScreen$MyItem(com.dimchig.bedwarsbro.gui.GuiOnScreen, int, int, int, int, net.minecraft.item.Item);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field this$0:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+       5: aload_0
+       6: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: iload_2
+      11: putfield      #26                 // Field offsetX:I
+      14: aload_0
+      15: iload_3
+      16: putfield      #28                 // Field offsetY:I
+      19: aload_0
+      20: iload         4
+      22: putfield      #30                 // Field width:I
+      25: aload_0
+      26: iload         5
+      28: putfield      #32                 // Field height:I
+      31: aload_0
+      32: new           #34                 // class net/minecraft/item/ItemStack
+      35: dup
+      36: aload         6
+      38: invokespecial #37                 // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;)V
+      41: putfield      #39                 // Field stack:Lnet/minecraft/item/ItemStack;
+      44: return
+
+  public void drawOnGui(int, int);
+    Code:
+       0: aload_0
+       1: getfield      #21                 // Field this$0:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+       4: invokestatic  #49                 // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.access$000:(Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;)Lnet/minecraft/client/Minecraft;
+       7: invokevirtual #55                 // Method net/minecraft/client/Minecraft.func_175599_af:()Lnet/minecraft/client/renderer/entity/RenderItem;
+      10: aload_0
+      11: getfield      #39                 // Field stack:Lnet/minecraft/item/ItemStack;
+      14: iload_1
+      15: aload_0
+      16: getfield      #26                 // Field offsetX:I
+      19: iadd
+      20: iload_2
+      21: aload_0
+      22: getfield      #28                 // Field offsetY:I
+      25: iadd
+      26: invokevirtual #61                 // Method net/minecraft/client/renderer/entity/RenderItem.func_175042_a:(Lnet/minecraft/item/ItemStack;II)V
+      29: return
+}

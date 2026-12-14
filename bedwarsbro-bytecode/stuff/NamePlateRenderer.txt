@@ -1,0 +1,262 @@
+Compiled from "NamePlateRenderer.java"
+public class com.dimchig.bedwarsbro.stuff.NamePlateRenderer {
+  static net.minecraft.client.Minecraft mc;
+
+  static boolean isCrossedNicknamesActive;
+
+  public static java.util.ArrayList<java.lang.String> friends;
+
+  public com.dimchig.bedwarsbro.stuff.NamePlateRenderer();
+    Code:
+       0: aload_0
+       1: invokespecial #31                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #37                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: return
+
+  public void updateBooleans();
+    Code:
+       0: getstatic     #46                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.BETTER_TAB_CROSSED_NICKNAMES:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #50                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: putstatic     #52                 // Field isCrossedNicknamesActive:Z
+       9: return
+
+  public void onMyRender(net.minecraftforge.event.entity.player.PlayerEvent$NameFormat);
+    Code:
+       0: ldc           #57                 // String &f
+       2: astore_2
+       3: aload_1
+       4: getfield      #61                 // Field net/minecraftforge/event/entity/player/PlayerEvent$NameFormat.entityPlayer:Lnet/minecraft/entity/player/EntityPlayer;
+       7: invokestatic  #67                 // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      10: astore_3
+      11: aload_3
+      12: getstatic     #71                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      15: if_acmpeq     41
+      18: new           #73                 // class java/lang/StringBuilder
+      21: dup
+      22: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+      25: ldc           #76                 // String &
+      27: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      30: aload_3
+      31: invokestatic  #84                 // Method com/dimchig/bedwarsbro/CustomScoreboard.getCodeByTeamColor:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/lang/String;
+      34: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      37: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      40: astore_2
+      41: aload_0
+      42: aload_1
+      43: getfield      #94                 // Field net/minecraftforge/event/entity/player/PlayerEvent$NameFormat.username:Ljava/lang/String;
+      46: invokevirtual #98                 // Method getPrefixByName:(Ljava/lang/String;)Ljava/lang/String;
+      49: astore        4
+      51: aload_1
+      52: getfield      #101                // Field net/minecraftforge/event/entity/player/PlayerEvent$NameFormat.displayname:Ljava/lang/String;
+      55: astore        5
+      57: aload         5
+      59: invokestatic  #106                // Method com/dimchig/bedwarsbro/ChatSender.parseText:(Ljava/lang/String;)Ljava/lang/String;
+      62: astore        5
+      64: aload         4
+      66: invokevirtual #110                // Method java/lang/String.length:()I
+      69: ifle          94
+      72: aload         5
+      74: invokevirtual #110                // Method java/lang/String.length:()I
+      77: iconst_2
+      78: if_icmple     94
+      81: getstatic     #114                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+      84: pop
+      85: getstatic     #117                // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+      88: ifne          94
+      91: ldc           #119                // String
+      93: astore_2
+      94: aload_1
+      95: new           #73                 // class java/lang/StringBuilder
+      98: dup
+      99: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     102: aload         4
+     104: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     107: aload_2
+     108: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     111: aload         5
+     113: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     116: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     119: invokestatic  #124                // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     122: putfield      #101                // Field net/minecraftforge/event/entity/player/PlayerEvent$NameFormat.displayname:Ljava/lang/String;
+     125: aload_0
+     126: invokevirtual #127                // Method updateGameTab:()V
+     129: return
+
+  public void updateGameTab();
+    Code:
+       0: return
+
+  public void printSameUsersInGame();
+    Code:
+       0: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: ifnull        15
+       6: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+       9: getfield      #154                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      12: ifnonnull     16
+      15: return
+      16: invokestatic  #157                // Method com/dimchig/bedwarsbro/Main.getPropAuthorPrefix:()Ljava/lang/String;
+      19: ldc           #159                // String none
+      21: invokevirtual #163                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      24: ifeq          28
+      27: return
+      28: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+      31: invokevirtual #167                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+      34: ifnull        49
+      37: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+      40: invokevirtual #167                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+      43: invokevirtual #173                // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+      46: ifnonnull     50
+      49: return
+      50: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+      53: invokevirtual #167                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+      56: invokevirtual #173                // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+      59: astore_1
+      60: aload_1
+      61: ifnull        73
+      64: aload_1
+      65: invokeinterface #178,  1          // InterfaceMethod java/util/Collection.size:()I
+      70: ifne          74
+      73: return
+      74: getstatic     #39                 // Field mc:Lnet/minecraft/client/Minecraft;
+      77: getfield      #154                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      80: astore_2
+      81: iconst_0
+      82: istore_3
+      83: new           #180                // class java/util/ArrayList
+      86: dup
+      87: invokespecial #181                // Method java/util/ArrayList."<init>":()V
+      90: astore        4
+      92: aload_1
+      93: invokeinterface #185,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      98: astore        5
+     100: aload         5
+     102: invokeinterface #193,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     107: ifeq          275
+     110: aload         5
+     112: invokeinterface #197,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     117: checkcast     #199                // class net/minecraft/client/network/NetworkPlayerInfo
+     120: astore        6
+     122: aload         6
+     124: invokevirtual #203                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     127: ifnull        100
+     130: aload         6
+     132: invokevirtual #207                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178850_i:()Lnet/minecraft/scoreboard/ScorePlayerTeam;
+     135: ifnonnull     141
+     138: goto          100
+     141: aload         6
+     143: invokevirtual #203                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     146: invokevirtual #212                // Method com/mojang/authlib/GameProfile.getName:()Ljava/lang/String;
+     149: astore        7
+     151: aload_0
+     152: aload         7
+     154: invokevirtual #98                 // Method getPrefixByName:(Ljava/lang/String;)Ljava/lang/String;
+     157: astore        8
+     159: aload         8
+     161: invokevirtual #110                // Method java/lang/String.length:()I
+     164: ifeq          100
+     167: aload_2
+     168: invokevirtual #215                // Method net/minecraft/client/entity/EntityPlayerSP.func_70005_c_:()Ljava/lang/String;
+     171: aload         7
+     173: invokevirtual #163                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     176: ifeq          182
+     179: goto          100
+     182: aload         6
+     184: invokevirtual #207                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178850_i:()Lnet/minecraft/scoreboard/ScorePlayerTeam;
+     187: invokevirtual #220                // Method net/minecraft/scoreboard/ScorePlayerTeam.func_96661_b:()Ljava/lang/String;
+     190: astore        9
+     192: getstatic     #114                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     195: pop
+     196: aload         9
+     198: invokestatic  #224                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColorByTeam:(Ljava/lang/String;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     201: astore        10
+     203: ldc           #57                 // String &f
+     205: astore        11
+     207: aload         10
+     209: getstatic     #71                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     212: if_acmpeq     240
+     215: new           #73                 // class java/lang/StringBuilder
+     218: dup
+     219: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     222: ldc           #76                 // String &
+     224: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     227: aload         10
+     229: invokestatic  #84                 // Method com/dimchig/bedwarsbro/CustomScoreboard.getCodeByTeamColor:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/lang/String;
+     232: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     235: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     238: astore        11
+     240: iinc          3, 1
+     243: aload         4
+     245: new           #73                 // class java/lang/StringBuilder
+     248: dup
+     249: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     252: aload         11
+     254: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     257: aload         7
+     259: invokestatic  #227                // Method com/dimchig/bedwarsbro/ColorCodesManager.removeColorCodes:(Ljava/lang/String;)Ljava/lang/String;
+     262: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     265: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     268: invokevirtual #230                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     271: pop
+     272: goto          100
+     275: iload_3
+     276: ifle          287
+     279: aload         4
+     281: invokevirtual #231                // Method java/util/ArrayList.size:()I
+     284: ifne          288
+     287: return
+     288: new           #73                 // class java/lang/StringBuilder
+     291: dup
+     292: invokespecial #74                 // Method java/lang/StringBuilder."<init>":()V
+     295: getstatic     #234                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_BEDWARSBRO:Ljava/lang/String;
+     298: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     301: ldc           #236                // String ? ????? ? ????? ?????? &aDimChig &f??? ????? \"
+     303: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     306: aload         4
+     308: iconst_0
+     309: invokevirtual #240                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+     312: checkcast     #90                 // class java/lang/String
+     315: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     318: ldc           #242                // String &f\"! ??? ????? ? ????????? ???? &r&cBedwars&fBro!
+     320: invokevirtual #80                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     323: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     326: astore        5
+     328: aload         5
+     330: invokestatic  #246                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     333: return
+
+  public java.lang.String getPrefixByName(java.lang.String);
+    Code:
+       0: aload_1
+       1: invokestatic  #253                // Method com/dimchig/bedwarsbro/Main.isPropUserAdmin:(Ljava/lang/String;)Z
+       4: ifne          10
+       7: ldc           #119                // String
+       9: areturn
+      10: invokestatic  #157                // Method com/dimchig/bedwarsbro/Main.getPropAuthorPrefix:()Ljava/lang/String;
+      13: astore_2
+      14: aload_2
+      15: ldc           #159                // String none
+      17: invokevirtual #163                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      20: ifeq          26
+      23: ldc           #119                // String
+      25: areturn
+      26: aload_2
+      27: ifnull        37
+      30: aload_2
+      31: invokevirtual #110                // Method java/lang/String.length:()I
+      34: ifne          40
+      37: ldc           #255                // String &c&l[&6&l?&e&l?&a&l?&b&l?&d&l?&c&l?&6&l?&e&l?&a&l?&c&l]&r
+      39: areturn
+      40: aload_2
+      41: areturn
+
+  static {};
+    Code:
+       0: iconst_1
+       1: putstatic     #52                 // Field isCrossedNicknamesActive:Z
+       4: new           #180                // class java/util/ArrayList
+       7: dup
+       8: invokespecial #181                // Method java/util/ArrayList."<init>":()V
+      11: putstatic     #258                // Field friends:Ljava/util/ArrayList;
+      14: return
+}

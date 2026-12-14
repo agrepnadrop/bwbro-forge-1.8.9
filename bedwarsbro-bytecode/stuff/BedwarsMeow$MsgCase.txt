@@ -1,0 +1,147 @@
+Compiled from "BedwarsMeow.java"
+public final class com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase extends java.lang.Enum<com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase> {
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase KILL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase FINAL_KILL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase DEATH;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase DEATH_VOID;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase BED_SINGLE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase BED_MULTI;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase BED_OWN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase WIN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase GAME_START;
+
+  private static final com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase[] values();
+    Code:
+       0: getstatic     #31                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+       3: invokevirtual #35                 // Method "[Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;".clone:()Ljava/lang/Object;
+       6: checkcast     #36                 // class "[Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase valueOf(java.lang.String);
+    Code:
+       0: ldc           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+       2: aload_0
+       3: invokestatic  #40                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+       9: areturn
+
+  private com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #46                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  private static com.dimchig.bedwarsbro.stuff.BedwarsMeow$MsgCase[] $values();
+    Code:
+       0: bipush        9
+       2: anewarray     #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+       5: dup
+       6: iconst_0
+       7: getstatic     #3                  // Field KILL:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      10: aastore
+      11: dup
+      12: iconst_1
+      13: getstatic     #7                  // Field FINAL_KILL:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      16: aastore
+      17: dup
+      18: iconst_2
+      19: getstatic     #10                 // Field DEATH:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      22: aastore
+      23: dup
+      24: iconst_3
+      25: getstatic     #13                 // Field DEATH_VOID:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      28: aastore
+      29: dup
+      30: iconst_4
+      31: getstatic     #16                 // Field BED_SINGLE:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      34: aastore
+      35: dup
+      36: iconst_5
+      37: getstatic     #19                 // Field BED_MULTI:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      40: aastore
+      41: dup
+      42: bipush        6
+      44: getstatic     #22                 // Field BED_OWN:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      47: aastore
+      48: dup
+      49: bipush        7
+      51: getstatic     #25                 // Field WIN:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      54: aastore
+      55: dup
+      56: bipush        8
+      58: getstatic     #28                 // Field GAME_START:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      61: aastore
+      62: areturn
+
+  static {};
+    Code:
+       0: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+       3: dup
+       4: ldc           #50                 // String KILL
+       6: iconst_0
+       7: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #3                  // Field KILL:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      13: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      16: dup
+      17: ldc           #52                 // String FINAL_KILL
+      19: iconst_1
+      20: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #7                  // Field FINAL_KILL:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      26: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      29: dup
+      30: ldc           #53                 // String DEATH
+      32: iconst_2
+      33: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #10                 // Field DEATH:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      39: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      42: dup
+      43: ldc           #54                 // String DEATH_VOID
+      45: iconst_3
+      46: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #13                 // Field DEATH_VOID:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      52: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      55: dup
+      56: ldc           #55                 // String BED_SINGLE
+      58: iconst_4
+      59: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #16                 // Field BED_SINGLE:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      65: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      68: dup
+      69: ldc           #56                 // String BED_MULTI
+      71: iconst_5
+      72: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #19                 // Field BED_MULTI:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      78: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      81: dup
+      82: ldc           #57                 // String BED_OWN
+      84: bipush        6
+      86: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #22                 // Field BED_OWN:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+      92: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+      95: dup
+      96: ldc           #58                 // String WIN
+      98: bipush        7
+     100: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #25                 // Field WIN:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+     106: new           #1                  // class com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase
+     109: dup
+     110: ldc           #59                 // String GAME_START
+     112: bipush        8
+     114: invokespecial #51                 // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #28                 // Field GAME_START:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+     120: invokestatic  #60                 // Method $values:()[Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+     123: putstatic     #31                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+     126: return
+}

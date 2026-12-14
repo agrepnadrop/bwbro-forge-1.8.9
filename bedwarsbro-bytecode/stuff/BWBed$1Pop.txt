@@ -1,0 +1,23 @@
+Compiled from "BWBed.java"
+class com.dimchig.bedwarsbro.stuff.BWBed$1Pop {
+  public net.minecraft.util.BlockPos pos;
+
+  public net.minecraft.block.state.IBlockState state;
+
+  final com.dimchig.bedwarsbro.stuff.BWBed this$0;
+
+  public com.dimchig.bedwarsbro.stuff.BWBed$1Pop(com.dimchig.bedwarsbro.stuff.BWBed, net.minecraft.util.BlockPos, net.minecraft.block.state.IBlockState);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #21                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+       5: aload_0
+       6: invokespecial #24                 // Method java/lang/Object."<init>":()V
+       9: aload_0
+      10: aload_2
+      11: putfield      #26                 // Field pos:Lnet/minecraft/util/BlockPos;
+      14: aload_0
+      15: aload_3
+      16: putfield      #28                 // Field state:Lnet/minecraft/block/state/IBlockState;
+      19: return
+}

@@ -1,0 +1,142 @@
+Compiled from "BWItemsHandler.java"
+public final class com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor extends java.lang.Enum<com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor> {
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor NONE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor RED;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor YELLOW;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor GREEN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor AQUA;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor BLUE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor PINK;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor GRAY;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor WHITE;
+
+  private static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor[] values();
+    Code:
+       0: getstatic     #25                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+       3: invokevirtual #30                 // Method "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;".clone:()Ljava/lang/Object;
+       6: checkcast     #26                 // class "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+       2: aload_0
+       3: invokestatic  #35                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+       9: areturn
+
+  private com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #41                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+       3: dup
+       4: ldc           #45                 // String NONE
+       6: iconst_0
+       7: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #48                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      13: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      16: dup
+      17: ldc           #49                 // String RED
+      19: iconst_1
+      20: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #51                 // Field RED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      26: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      29: dup
+      30: ldc           #52                 // String YELLOW
+      32: iconst_2
+      33: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #54                 // Field YELLOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      39: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      42: dup
+      43: ldc           #55                 // String GREEN
+      45: iconst_3
+      46: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #57                 // Field GREEN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      52: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      55: dup
+      56: ldc           #58                 // String AQUA
+      58: iconst_4
+      59: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #60                 // Field AQUA:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      65: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      68: dup
+      69: ldc           #61                 // String BLUE
+      71: iconst_5
+      72: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #63                 // Field BLUE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      78: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      81: dup
+      82: ldc           #64                 // String PINK
+      84: bipush        6
+      86: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #66                 // Field PINK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      92: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+      95: dup
+      96: ldc           #67                 // String GRAY
+      98: bipush        7
+     100: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #69                 // Field GRAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     106: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+     109: dup
+     110: ldc           #70                 // String WHITE
+     112: bipush        8
+     114: invokespecial #46                 // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #72                 // Field WHITE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     120: bipush        9
+     122: anewarray     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor
+     125: dup
+     126: iconst_0
+     127: getstatic     #48                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     130: aastore
+     131: dup
+     132: iconst_1
+     133: getstatic     #51                 // Field RED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     136: aastore
+     137: dup
+     138: iconst_2
+     139: getstatic     #54                 // Field YELLOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     142: aastore
+     143: dup
+     144: iconst_3
+     145: getstatic     #57                 // Field GREEN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     148: aastore
+     149: dup
+     150: iconst_4
+     151: getstatic     #60                 // Field AQUA:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     154: aastore
+     155: dup
+     156: iconst_5
+     157: getstatic     #63                 // Field BLUE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     160: aastore
+     161: dup
+     162: bipush        6
+     164: getstatic     #66                 // Field PINK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     167: aastore
+     168: dup
+     169: bipush        7
+     171: getstatic     #69                 // Field GRAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     174: aastore
+     175: dup
+     176: bipush        8
+     178: getstatic     #72                 // Field WHITE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     181: aastore
+     182: putstatic     #25                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     185: return
+}

@@ -1,0 +1,316 @@
+Compiled from "GuiPlayer.java"
+public class com.dimchig.bedwarsbro.gui.GuiPlayer extends net.minecraft.client.gui.GuiScreen {
+  static net.minecraft.client.Minecraft mc;
+
+  private java.lang.String chosen_player_name;
+
+  private static boolean isPartyMod;
+
+  public com.dimchig.bedwarsbro.gui.GuiPlayer();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method net/minecraft/client/gui/GuiScreen."<init>":()V
+       4: aload_0
+       5: ldc           #17                 // String
+       7: putfield      #19                 // Field chosen_player_name:Ljava/lang/String;
+      10: invokestatic  #25                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      13: putstatic     #27                 // Field mc:Lnet/minecraft/client/Minecraft;
+      16: return
+
+  public void func_73866_w_();
+    Code:
+       0: aload_0
+       1: invokespecial #32                 // Method net/minecraft/client/gui/GuiScreen.func_73866_w_:()V
+       4: return
+
+  public void func_73876_c();
+    Code:
+       0: new           #35                 // class net/minecraft/client/gui/ScaledResolution
+       3: dup
+       4: getstatic     #27                 // Field mc:Lnet/minecraft/client/Minecraft;
+       7: invokespecial #38                 // Method net/minecraft/client/gui/ScaledResolution."<init>":(Lnet/minecraft/client/Minecraft;)V
+      10: astore_1
+      11: aload_1
+      12: invokevirtual #42                 // Method net/minecraft/client/gui/ScaledResolution.func_78326_a:()I
+      15: istore_2
+      16: aload_1
+      17: invokevirtual #45                 // Method net/minecraft/client/gui/ScaledResolution.func_78328_b:()I
+      20: istore_3
+      21: iload_2
+      22: iconst_2
+      23: idiv
+      24: istore        4
+      26: iload_3
+      27: iconst_2
+      28: idiv
+      29: istore        5
+      31: aload_0
+      32: getfield      #49                 // Field field_146292_n:Ljava/util/List;
+      35: invokeinterface #54,  1           // InterfaceMethod java/util/List.clear:()V
+      40: bipush        100
+      42: istore        6
+      44: bipush        20
+      46: istore        7
+      48: iload         4
+      50: iload         6
+      52: iconst_2
+      53: idiv
+      54: isub
+      55: istore        8
+      57: iload         5
+      59: istore        9
+      61: new           #56                 // class java/util/ArrayList
+      64: dup
+      65: invokespecial #57                 // Method java/util/ArrayList."<init>":()V
+      68: astore        10
+      70: aload         10
+      72: new           #59                 // class java/lang/StringBuilder
+      75: dup
+      76: invokespecial #60                 // Method java/lang/StringBuilder."<init>":()V
+      79: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+      82: pop
+      83: getstatic     #71                 // Field com/dimchig/bedwarsbro/testing/BowAimbot.isActive:Z
+      86: ifeq          94
+      89: ldc           #73                 // String &a
+      91: goto          96
+      94: ldc           #75                 // String &c
+      96: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: ldc           #83                 // String Bow Aimbot
+     101: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     104: invokevirtual #87                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     107: invokevirtual #91                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     110: pop
+     111: aload         10
+     113: new           #59                 // class java/lang/StringBuilder
+     116: dup
+     117: invokespecial #60                 // Method java/lang/StringBuilder."<init>":()V
+     120: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+     123: pop
+     124: getstatic     #94                 // Field com/dimchig/bedwarsbro/testing/BowAimbot.isDrawActive:Z
+     127: ifeq          135
+     130: ldc           #73                 // String &a
+     132: goto          137
+     135: ldc           #75                 // String &c
+     137: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     140: ldc           #96                 // String Bow Aimbot Visualization
+     142: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     145: invokevirtual #87                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     148: invokevirtual #91                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     151: pop
+     152: aload         10
+     154: new           #59                 // class java/lang/StringBuilder
+     157: dup
+     158: invokespecial #60                 // Method java/lang/StringBuilder."<init>":()V
+     161: getstatic     #100                // Field com/dimchig/bedwarsbro/Main.aimHelper:Lcom/dimchig/bedwarsbro/testing/AimHelper;
+     164: pop
+     165: getstatic     #103                // Field com/dimchig/bedwarsbro/testing/AimHelper.isActive:Z
+     168: ifeq          176
+     171: ldc           #73                 // String &a
+     173: goto          178
+     176: ldc           #75                 // String &c
+     178: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     181: ldc           #105                // String Aim Helper
+     183: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     186: invokevirtual #87                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     189: invokevirtual #91                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     192: pop
+     193: aload         10
+     195: new           #59                 // class java/lang/StringBuilder
+     198: dup
+     199: invokespecial #60                 // Method java/lang/StringBuilder."<init>":()V
+     202: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     205: pop
+     206: getstatic     #114                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     209: ifeq          217
+     212: ldc           #73                 // String &a
+     214: goto          219
+     217: ldc           #75                 // String &c
+     219: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     222: ldc           #116                // String ESP
+     224: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     227: invokevirtual #87                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     230: invokevirtual #91                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     233: pop
+     234: aload         10
+     236: new           #59                 // class java/lang/StringBuilder
+     239: dup
+     240: invokespecial #60                 // Method java/lang/StringBuilder."<init>":()V
+     243: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     246: pop
+     247: getstatic     #119                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isT_Active:Z
+     250: ifeq          258
+     253: ldc           #73                 // String &a
+     255: goto          260
+     258: ldc           #75                 // String &c
+     260: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     263: ldc           #121                // String Tracers
+     265: invokevirtual #81                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     268: invokevirtual #87                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     271: invokevirtual #91                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     274: pop
+     275: sipush        200
+     278: istore        6
+     280: iload         4
+     282: iload         6
+     284: iconst_2
+     285: idiv
+     286: isub
+     287: istore        8
+     289: iload         9
+     291: aload         10
+     293: invokevirtual #124                // Method java/util/ArrayList.size:()I
+     296: i2f
+     297: fconst_2
+     298: fdiv
+     299: fconst_1
+     300: fadd
+     301: iload         7
+     303: i2f
+     304: fmul
+     305: f2i
+     306: isub
+     307: istore        9
+     309: iconst_0
+     310: istore        11
+     312: iload         11
+     314: aload         10
+     316: invokevirtual #124                // Method java/util/ArrayList.size:()I
+     319: if_icmpge     377
+     322: aload_0
+     323: getfield      #49                 // Field field_146292_n:Ljava/util/List;
+     326: new           #126                // class net/minecraft/client/gui/GuiButton
+     329: dup
+     330: iload         11
+     332: iload         8
+     334: iload         9
+     336: iload         6
+     338: bipush        20
+     340: aload         10
+     342: iload         11
+     344: invokevirtual #130                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+     347: checkcast     #77                 // class java/lang/String
+     350: invokestatic  #136                // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     353: invokespecial #139                // Method net/minecraft/client/gui/GuiButton."<init>":(IIIIILjava/lang/String;)V
+     356: invokeinterface #140,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     361: pop
+     362: iload         9
+     364: iload         7
+     366: iconst_5
+     367: iadd
+     368: iadd
+     369: istore        9
+     371: iinc          11, 1
+     374: goto          312
+     377: return
+
+  public void func_73863_a(int, int, float);
+    Code:
+       0: aload_0
+       1: invokevirtual #160                // Method func_146276_q_:()V
+       4: aload_0
+       5: iload_1
+       6: iload_2
+       7: fload_3
+       8: invokespecial #162                // Method net/minecraft/client/gui/GuiScreen.func_73863_a:(IIF)V
+      11: return
+
+  protected void func_146284_a(net.minecraft.client.gui.GuiButton);
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field field_146292_n:Ljava/util/List;
+       4: invokeinterface #172,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+       9: astore_2
+      10: aload_2
+      11: invokeinterface #178,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      16: ifeq          187
+      19: aload_2
+      20: invokeinterface #182,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      25: checkcast     #126                // class net/minecraft/client/gui/GuiButton
+      28: astore_3
+      29: aload_3
+      30: aload_1
+      31: if_acmpne     184
+      34: aload_3
+      35: getfield      #185                // Field net/minecraft/client/gui/GuiButton.field_146127_k:I
+      38: ifne          50
+      41: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+      44: invokevirtual #188                // Method com/dimchig/bedwarsbro/testing/BowAimbot.toggle:()V
+      47: goto          183
+      50: aload_3
+      51: getfield      #185                // Field net/minecraft/client/gui/GuiButton.field_146127_k:I
+      54: iconst_1
+      55: if_icmpne     85
+      58: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+      61: invokevirtual #191                // Method com/dimchig/bedwarsbro/testing/BowAimbot.toggleDraw:()V
+      64: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+      67: pop
+      68: getstatic     #94                 // Field com/dimchig/bedwarsbro/testing/BowAimbot.isDrawActive:Z
+      71: ifeq          183
+      74: getstatic     #66                 // Field com/dimchig/bedwarsbro/Main.bowAimbot:Lcom/dimchig/bedwarsbro/testing/BowAimbot;
+      77: pop
+      78: iconst_1
+      79: putstatic     #71                 // Field com/dimchig/bedwarsbro/testing/BowAimbot.isActive:Z
+      82: goto          183
+      85: aload_3
+      86: getfield      #185                // Field net/minecraft/client/gui/GuiButton.field_146127_k:I
+      89: iconst_2
+      90: if_icmpne     102
+      93: getstatic     #100                // Field com/dimchig/bedwarsbro/Main.aimHelper:Lcom/dimchig/bedwarsbro/testing/AimHelper;
+      96: invokevirtual #192                // Method com/dimchig/bedwarsbro/testing/AimHelper.toggle:()V
+      99: goto          183
+     102: aload_3
+     103: getfield      #185                // Field net/minecraft/client/gui/GuiButton.field_146127_k:I
+     106: iconst_3
+     107: if_icmpne     135
+     110: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     113: pop
+     114: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     117: pop
+     118: getstatic     #114                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     121: ifne          128
+     124: iconst_1
+     125: goto          129
+     128: iconst_0
+     129: putstatic     #114                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     132: goto          183
+     135: aload_3
+     136: getfield      #185                // Field net/minecraft/client/gui/GuiButton.field_146127_k:I
+     139: iconst_4
+     140: if_icmpne     183
+     143: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     146: pop
+     147: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     150: pop
+     151: getstatic     #119                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isT_Active:Z
+     154: ifne          161
+     157: iconst_1
+     158: goto          162
+     161: iconst_0
+     162: putstatic     #119                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isT_Active:Z
+     165: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     168: pop
+     169: getstatic     #119                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isT_Active:Z
+     172: ifeq          183
+     175: getstatic     #109                // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     178: pop
+     179: iconst_1
+     180: putstatic     #114                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     183: return
+     184: goto          10
+     187: return
+
+  public boolean func_73868_f();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public void func_146281_b();
+    Code:
+       0: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #200                // Field isPartyMod:Z
+       4: return
+}

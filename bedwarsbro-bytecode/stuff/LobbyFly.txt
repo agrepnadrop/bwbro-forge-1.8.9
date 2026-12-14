@@ -1,0 +1,123 @@
+Compiled from "LobbyFly.java"
+public class com.dimchig.bedwarsbro.stuff.LobbyFly {
+  static net.minecraft.client.Minecraft mc;
+
+  public static boolean isActive;
+
+  public static com.dimchig.bedwarsbro.stuff.LightningLocator$MyLightning last_lightning;
+
+  public static float speed;
+
+  public com.dimchig.bedwarsbro.stuff.LobbyFly();
+    Code:
+       0: aload_0
+       1: invokespecial #27                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #33                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: iconst_0
+      11: putstatic     #37                 // Field isActive:Z
+      14: fconst_1
+      15: putstatic     #39                 // Field speed:F
+      18: return
+
+  public void playerTick(net.minecraftforge.fml.common.gameevent.TickEvent$ClientTickEvent);
+    Code:
+       0: getstatic     #37                 // Field isActive:Z
+       3: ifeq          173
+       6: getstatic     #39                 // Field speed:F
+       9: fconst_1
+      10: fcmpl
+      11: ifle          25
+      14: getstatic     #39                 // Field speed:F
+      17: f2d
+      18: invokestatic  #50                 // Method java/lang/Math.floor:(D)D
+      21: d2f
+      22: putstatic     #39                 // Field speed:F
+      25: getstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+      28: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      31: getfield      #59                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+      34: f2d
+      35: dstore_2
+      36: getstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+      39: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      42: getfield      #62                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      45: f2d
+      46: ldc2_w        #63                 // double 15.0d
+      49: dsub
+      50: dstore        4
+      52: getstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+      55: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      58: getfield      #62                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      61: ldc           #65                 // float -90.0f
+      63: fcmpl
+      64: ifne          79
+      67: getstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+      70: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      73: getfield      #62                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+      76: f2d
+      77: dstore        4
+      79: dload_2
+      80: ldc2_w        #66                 // double 0.01745329238474369d
+      83: dmul
+      84: d2f
+      85: invokestatic  #73                 // Method net/minecraft/util/MathHelper.func_76126_a:(F)F
+      88: fneg
+      89: dload         4
+      91: ldc2_w        #66                 // double 0.01745329238474369d
+      94: dmul
+      95: d2f
+      96: invokestatic  #76                 // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+      99: fmul
+     100: f2d
+     101: dstore        6
+     103: dload         4
+     105: ldc2_w        #66                 // double 0.01745329238474369d
+     108: dmul
+     109: d2f
+     110: invokestatic  #73                 // Method net/minecraft/util/MathHelper.func_76126_a:(F)F
+     113: fneg
+     114: f2d
+     115: dstore        8
+     117: dload_2
+     118: ldc2_w        #66                 // double 0.01745329238474369d
+     121: dmul
+     122: d2f
+     123: invokestatic  #76                 // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+     126: dload         4
+     128: ldc2_w        #66                 // double 0.01745329238474369d
+     131: dmul
+     132: d2f
+     133: invokestatic  #76                 // Method net/minecraft/util/MathHelper.func_76134_b:(F)F
+     136: fmul
+     137: f2d
+     138: dstore        10
+     140: getstatic     #35                 // Field mc:Lnet/minecraft/client/Minecraft;
+     143: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     146: dload         6
+     148: getstatic     #39                 // Field speed:F
+     151: f2d
+     152: dmul
+     153: dload         8
+     155: getstatic     #39                 // Field speed:F
+     158: f2d
+     159: dmul
+     160: dload         10
+     162: getstatic     #39                 // Field speed:F
+     165: f2d
+     166: dmul
+     167: invokevirtual #80                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70016_h:(DDD)V
+     170: goto          177
+     173: fconst_1
+     174: putstatic     #39                 // Field speed:F
+     177: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #37                 // Field isActive:Z
+       4: aconst_null
+       5: putstatic     #91                 // Field last_lightning:Lcom/dimchig/bedwarsbro/stuff/LightningLocator$MyLightning;
+       8: fconst_1
+       9: putstatic     #39                 // Field speed:F
+      12: return
+}

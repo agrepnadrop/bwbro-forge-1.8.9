@@ -1,0 +1,57 @@
+Compiled from "TabReader.java"
+public class com.dimchig.bedwarsbro.TabReader {
+  public com.dimchig.bedwarsbro.TabReader();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.util.List<java.lang.String> getTabNames();
+    Code:
+       0: new           #17                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #18                 // Method java/util/ArrayList."<init>":()V
+       7: astore_0
+       8: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      11: invokevirtual #28                 // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+      14: invokevirtual #34                 // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+      17: astore_1
+      18: iconst_0
+      19: istore_2
+      20: aload_1
+      21: invokeinterface #40,  1           // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+      26: astore_3
+      27: aload_3
+      28: invokeinterface #46,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      33: ifeq          89
+      36: aload_3
+      37: invokeinterface #50,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      42: checkcast     #52                 // class net/minecraft/client/network/NetworkPlayerInfo
+      45: astore        4
+      47: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      50: getfield      #56                 // Field net/minecraft/client/Minecraft.field_71456_v:Lnet/minecraft/client/gui/GuiIngame;
+      53: invokevirtual #62                 // Method net/minecraft/client/gui/GuiIngame.func_175181_h:()Lnet/minecraft/client/gui/GuiPlayerTabOverlay;
+      56: aload         4
+      58: invokevirtual #68                 // Method net/minecraft/client/gui/GuiPlayerTabOverlay.func_175243_a:(Lnet/minecraft/client/network/NetworkPlayerInfo;)Ljava/lang/String;
+      61: invokevirtual #74                 // Method java/lang/String.trim:()Ljava/lang/String;
+      64: astore        5
+      66: aload_0
+      67: aload         5
+      69: invokevirtual #78                 // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      72: pop
+      73: iload_2
+      74: sipush        10000
+      77: if_icmple     83
+      80: goto          89
+      83: iinc          2, 1
+      86: goto          27
+      89: goto          97
+      92: astore_1
+      93: aload_1
+      94: invokevirtual #81                 // Method java/lang/Exception.printStackTrace:()V
+      97: aload_0
+      98: areturn
+    Exception table:
+       from    to  target type
+           8    89    92   Class java/lang/Exception
+}

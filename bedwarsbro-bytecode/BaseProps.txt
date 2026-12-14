@@ -1,0 +1,319 @@
+Compiled from "BaseProps.java"
+public class com.dimchig.bedwarsbro.BaseProps {
+  private java.lang.String mod_last_version;
+
+  private java.lang.String mod_update_link;
+
+  private java.lang.String discord_link;
+
+  private java.lang.String mod_autor;
+
+  private java.lang.String mod_autor_prefix;
+
+  private java.util.ArrayList<java.lang.String> banned_users;
+
+  private java.util.ArrayList<java.lang.String> admin_users;
+
+  public java.util.ArrayList<com.dimchig.bedwarsbro.BaseProps$MyMessage> my_messages;
+
+  public com.dimchig.bedwarsbro.BaseProps();
+    Code:
+       0: aload_0
+       1: invokespecial #28                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #30                 // class java/util/ArrayList
+       8: dup
+       9: invokespecial #31                 // Method java/util/ArrayList."<init>":()V
+      12: putfield      #33                 // Field my_messages:Ljava/util/ArrayList;
+      15: aload_0
+      16: aconst_null
+      17: putfield      #35                 // Field mod_last_version:Ljava/lang/String;
+      20: aload_0
+      21: aconst_null
+      22: putfield      #37                 // Field mod_update_link:Ljava/lang/String;
+      25: aload_0
+      26: aconst_null
+      27: putfield      #39                 // Field discord_link:Ljava/lang/String;
+      30: aload_0
+      31: aconst_null
+      32: putfield      #41                 // Field mod_autor:Ljava/lang/String;
+      35: aload_0
+      36: ldc           #43                 // String &c&l[&6&l?&e&l?&a&l?&b&l?&d&l?&c&l?&6&l?&e&l?&a&l?&c&l]&r
+      38: putfield      #45                 // Field mod_autor_prefix:Ljava/lang/String;
+      41: aload_0
+      42: new           #30                 // class java/util/ArrayList
+      45: dup
+      46: invokespecial #31                 // Method java/util/ArrayList."<init>":()V
+      49: putfield      #47                 // Field banned_users:Ljava/util/ArrayList;
+      52: aload_0
+      53: new           #30                 // class java/util/ArrayList
+      56: dup
+      57: invokespecial #31                 // Method java/util/ArrayList."<init>":()V
+      60: putfield      #49                 // Field admin_users:Ljava/util/ArrayList;
+      63: return
+
+  public java.lang.String getModLastVersion();
+    Code:
+       0: aload_0
+       1: getfield      #35                 // Field mod_last_version:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getModUpdateLink();
+    Code:
+       0: aload_0
+       1: getfield      #37                 // Field mod_update_link:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getDiscordLink();
+    Code:
+       0: aload_0
+       1: getfield      #39                 // Field discord_link:Ljava/lang/String;
+       4: areturn
+
+  public java.lang.String getModAuthor();
+    Code:
+       0: ldc           #58                 // String
+       2: areturn
+
+  public java.lang.String getModAuthorPrefix();
+    Code:
+       0: ldc           #58                 // String
+       2: areturn
+
+  public java.util.ArrayList<java.lang.String> getModBannedUsers();
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field banned_users:Ljava/util/ArrayList;
+       4: areturn
+
+  public boolean isUserBanned(java.lang.String);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public java.util.ArrayList<java.lang.String> getModAdminUsers();
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field admin_users:Ljava/util/ArrayList;
+       4: areturn
+
+  public boolean isUserAdmin(java.lang.String);
+    Code:
+       0: iconst_0
+       1: ireturn
+
+  public void printProps();
+    Code:
+       0: ldc           #70                 // String &5=====&dBASE PROPS&5=====
+       2: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+       5: new           #78                 // class java/lang/StringBuilder
+       8: dup
+       9: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      12: ldc           #81                 // String  &5mod_last_version &5? &d
+      14: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      17: aload_0
+      18: getfield      #35                 // Field mod_last_version:Ljava/lang/String;
+      21: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      24: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      27: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      30: new           #78                 // class java/lang/StringBuilder
+      33: dup
+      34: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      37: ldc           #90                 // String  &5yt &5? &d
+      39: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      42: aload_0
+      43: getfield      #37                 // Field mod_update_link:Ljava/lang/String;
+      46: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      49: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      52: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      55: new           #78                 // class java/lang/StringBuilder
+      58: dup
+      59: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      62: ldc           #92                 // String  &5discord_link &5? &d
+      64: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      67: aload_0
+      68: getfield      #39                 // Field discord_link:Ljava/lang/String;
+      71: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      74: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      77: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      80: new           #78                 // class java/lang/StringBuilder
+      83: dup
+      84: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      87: ldc           #94                 // String  &5autor &5? &d
+      89: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: aload_0
+      93: getfield      #41                 // Field mod_autor:Ljava/lang/String;
+      96: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     102: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     105: new           #78                 // class java/lang/StringBuilder
+     108: dup
+     109: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+     112: ldc           #96                 // String  &5autor_prefix &5? &d
+     114: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     117: aload_0
+     118: getfield      #45                 // Field mod_autor_prefix:Ljava/lang/String;
+     121: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     124: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     127: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     130: ldc           #98                 // String  &5admin users:
+     132: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     135: aload_0
+     136: getfield      #49                 // Field admin_users:Ljava/util/ArrayList;
+     139: invokevirtual #102                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     142: astore_1
+     143: aload_1
+     144: invokeinterface #108,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     149: ifeq          187
+     152: aload_1
+     153: invokeinterface #112,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     158: checkcast     #114                // class java/lang/String
+     161: astore_2
+     162: new           #78                 // class java/lang/StringBuilder
+     165: dup
+     166: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+     169: ldc           #116                // String  &5? &d
+     171: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     174: aload_2
+     175: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     178: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     181: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     184: goto          143
+     187: ldc           #118                // String  &5banned users:
+     189: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     192: aload_0
+     193: getfield      #47                 // Field banned_users:Ljava/util/ArrayList;
+     196: invokevirtual #102                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     199: astore_1
+     200: aload_1
+     201: invokeinterface #108,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     206: ifeq          244
+     209: aload_1
+     210: invokeinterface #112,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     215: checkcast     #114                // class java/lang/String
+     218: astore_2
+     219: new           #78                 // class java/lang/StringBuilder
+     222: dup
+     223: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+     226: ldc           #116                // String  &5? &d
+     228: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     231: aload_2
+     232: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     235: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     238: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     241: goto          200
+     244: ldc           #120                // String &5======================
+     246: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     249: return
+
+  public void printMessages();
+    Code:
+       0: ldc           #125                // String &2=====&aMESSAGES&2=====
+       2: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+       5: aload_0
+       6: getfield      #33                 // Field my_messages:Ljava/util/ArrayList;
+       9: invokevirtual #102                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      12: astore_1
+      13: aload_1
+      14: invokeinterface #108,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      19: ifeq          114
+      22: aload_1
+      23: invokeinterface #112,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      28: checkcast     #7                  // class com/dimchig/bedwarsbro/BaseProps$MyMessage
+      31: astore_2
+      32: new           #78                 // class java/lang/StringBuilder
+      35: dup
+      36: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      39: ldc           #127                // String  &a
+      41: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      44: aload_2
+      45: getfield      #130                // Field com/dimchig/bedwarsbro/BaseProps$MyMessage.trigger:Ljava/lang/String;
+      48: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      51: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      54: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      57: aload_2
+      58: getfield      #133                // Field com/dimchig/bedwarsbro/BaseProps$MyMessage.messages:Ljava/util/ArrayList;
+      61: invokevirtual #102                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      64: astore_3
+      65: aload_3
+      66: invokeinterface #108,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      71: ifeq          111
+      74: aload_3
+      75: invokeinterface #112,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      80: checkcast     #114                // class java/lang/String
+      83: astore        4
+      85: new           #78                 // class java/lang/StringBuilder
+      88: dup
+      89: invokespecial #79                 // Method java/lang/StringBuilder."<init>":()V
+      92: ldc           #135                // String   &2?
+      94: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      97: aload         4
+      99: invokevirtual #85                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     102: invokevirtual #88                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     105: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     108: goto          65
+     111: goto          13
+     114: ldc           #137                // String &2==================
+     116: invokestatic  #76                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     119: return
+
+  public void readMessages();
+    Code:
+       0: return
+
+  public void readProps();
+    Code:
+       0: return
+
+  static java.lang.String access$002(com.dimchig.bedwarsbro.BaseProps, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dup_x1
+       3: putfield      #35                 // Field mod_last_version:Ljava/lang/String;
+       6: areturn
+
+  static java.lang.String access$102(com.dimchig.bedwarsbro.BaseProps, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dup_x1
+       3: putfield      #37                 // Field mod_update_link:Ljava/lang/String;
+       6: areturn
+
+  static java.lang.String access$202(com.dimchig.bedwarsbro.BaseProps, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dup_x1
+       3: putfield      #39                 // Field discord_link:Ljava/lang/String;
+       6: areturn
+
+  static java.lang.String access$302(com.dimchig.bedwarsbro.BaseProps, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dup_x1
+       3: putfield      #41                 // Field mod_autor:Ljava/lang/String;
+       6: areturn
+
+  static java.lang.String access$402(com.dimchig.bedwarsbro.BaseProps, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dup_x1
+       3: putfield      #45                 // Field mod_autor_prefix:Ljava/lang/String;
+       6: areturn
+
+  static java.util.ArrayList access$500(com.dimchig.bedwarsbro.BaseProps);
+    Code:
+       0: aload_0
+       1: getfield      #49                 // Field admin_users:Ljava/util/ArrayList;
+       4: areturn
+
+  static java.util.ArrayList access$600(com.dimchig.bedwarsbro.BaseProps);
+    Code:
+       0: aload_0
+       1: getfield      #47                 // Field banned_users:Ljava/util/ArrayList;
+       4: areturn
+}

@@ -1,0 +1,38 @@
+Compiled from "BWItem.java"
+public class com.dimchig.bedwarsbro.stuff.BWItem {
+  public java.lang.String local_name;
+
+  public java.lang.String display_name;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType type;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemToolLevel toolLevel;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemColor color;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel armourLevel;
+
+  public com.dimchig.bedwarsbro.stuff.BWItem(java.lang.String, java.lang.String, com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType, com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemToolLevel, com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel);
+    Code:
+       0: aload_0
+       1: invokespecial #35                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #37                 // Field local_name:Ljava/lang/String;
+       9: aload_0
+      10: aload_2
+      11: putfield      #39                 // Field display_name:Ljava/lang/String;
+      14: aload_0
+      15: aload_3
+      16: putfield      #41                 // Field type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      19: aload_0
+      20: aload         4
+      22: putfield      #43                 // Field toolLevel:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+      25: aload_0
+      26: aload         5
+      28: putfield      #45                 // Field armourLevel:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      31: aload_0
+      32: getstatic     #48                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      35: putfield      #50                 // Field color:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      38: return
+}

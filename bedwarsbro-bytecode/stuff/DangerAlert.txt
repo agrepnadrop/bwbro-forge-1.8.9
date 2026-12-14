@@ -1,0 +1,272 @@
+Compiled from "DangerAlert.java"
+public class com.dimchig.bedwarsbro.stuff.DangerAlert {
+  private static int danger_zone_radius;
+
+  private static int max_ray_distance;
+
+  private static long prev_sound_time;
+
+  private static long sound_freq;
+
+  private static long prev_message_time;
+
+  private static long message_freq;
+
+  public com.dimchig.bedwarsbro.stuff.DangerAlert();
+    Code:
+       0: aload_0
+       1: invokespecial #37                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void scan(java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer>, net.minecraft.client.entity.EntityPlayerSP);
+    Code:
+       0: new           #43                 // class java/util/Date
+       3: dup
+       4: invokespecial #44                 // Method java/util/Date."<init>":()V
+       7: invokevirtual #48                 // Method java/util/Date.getTime:()J
+      10: lstore_3
+      11: invokestatic  #54                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      14: getfield      #58                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      17: astore        5
+      19: getstatic     #62                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      22: invokevirtual #67                 // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.clearLines:()V
+      25: aload_1
+      26: invokevirtual #73                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      29: astore        6
+      31: aload         6
+      33: invokeinterface #81,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      38: ifeq          475
+      41: aload         6
+      43: invokeinterface #85,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      48: checkcast     #7                  // class com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer
+      51: astore        7
+      53: aload         7
+      55: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+      58: invokevirtual #95                 // Method net/minecraft/entity/player/EntityPlayer.func_70005_c_:()Ljava/lang/String;
+      61: aload_2
+      62: invokevirtual #98                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70005_c_:()Ljava/lang/String;
+      65: invokevirtual #104                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      68: ifeq          74
+      71: goto          31
+      74: aload_2
+      75: invokevirtual #108                // Method net/minecraft/client/entity/EntityPlayerSP.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+      78: aload         7
+      80: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+      83: invokevirtual #109                // Method net/minecraft/entity/player/EntityPlayer.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+      86: if_acmpne     92
+      89: goto          31
+      92: aload         7
+      94: getfield      #113                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+      97: ifnonnull     103
+     100: goto          31
+     103: aload         7
+     105: getfield      #113                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+     108: getfield      #119                // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     111: getstatic     #122                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     114: if_acmpeq     131
+     117: aload         7
+     119: getfield      #113                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+     122: getfield      #119                // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     125: getstatic     #125                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.FIREBALL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     128: if_acmpne     472
+     131: aconst_null
+     132: astore        8
+     134: iconst_1
+     135: istore        9
+     137: iload         9
+     139: getstatic     #129                // Field max_ray_distance:I
+     142: if_icmpge     472
+     145: aload         7
+     147: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     150: iload         9
+     152: i2d
+     153: fconst_1
+     154: invokevirtual #133                // Method net/minecraft/entity/player/EntityPlayer.func_174822_a:(DF)Lnet/minecraft/util/MovingObjectPosition;
+     157: astore        8
+     159: aload         8
+     161: ifnonnull     167
+     164: goto          466
+     167: aload_0
+     168: aload_2
+     169: aload         8
+     171: getfield      #137                // Field net/minecraft/util/MovingObjectPosition.field_72307_f:Lnet/minecraft/util/Vec3;
+     174: getfield      #143                // Field net/minecraft/util/Vec3.field_72450_a:D
+     177: aload         8
+     179: getfield      #137                // Field net/minecraft/util/MovingObjectPosition.field_72307_f:Lnet/minecraft/util/Vec3;
+     182: getfield      #146                // Field net/minecraft/util/Vec3.field_72448_b:D
+     185: aload         8
+     187: getfield      #137                // Field net/minecraft/util/MovingObjectPosition.field_72307_f:Lnet/minecraft/util/Vec3;
+     190: getfield      #149                // Field net/minecraft/util/Vec3.field_72449_c:D
+     193: invokevirtual #153                // Method isPlayerInDangerZone:(Lnet/minecraft/client/entity/EntityPlayerSP;DDD)Z
+     196: istore        10
+     198: iload         10
+     200: ifeq          466
+     203: getstatic     #157                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+     206: iconst_1
+     207: if_icmpne     284
+     210: aconst_null
+     211: astore        11
+     213: new           #139                // class net/minecraft/util/Vec3
+     216: dup
+     217: aload         7
+     219: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     222: getfield      #160                // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     225: aload         7
+     227: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     230: getfield      #163                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     233: aload         7
+     235: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     238: getfield      #167                // Field net/minecraft/entity/player/EntityPlayer.eyeHeight:F
+     241: f2d
+     242: dadd
+     243: aload         7
+     245: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     248: getfield      #170                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     251: invokespecial #173                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     254: astore        12
+     256: getstatic     #62                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     259: aload         11
+     261: aload         12
+     263: getstatic     #62                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+     266: getstatic     #177                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     269: pop
+     270: aload         7
+     272: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     275: invokestatic  #183                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     278: invokevirtual #187                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.getColorByTeam:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/awt/Color;
+     281: invokevirtual #191                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus.addLine:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;Ljava/awt/Color;)V
+     284: lload_3
+     285: getstatic     #193                // Field prev_sound_time:J
+     288: lsub
+     289: getstatic     #195                // Field sound_freq:J
+     292: lcmp
+     293: ifle          368
+     296: getstatic     #199                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.DANGER_ALERT_SOUND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     299: invokestatic  #203                // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+     302: ifeq          368
+     305: lload_3
+     306: putstatic     #193                // Field prev_sound_time:J
+     309: aload_2
+     310: aload         7
+     312: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     315: invokevirtual #207                // Method net/minecraft/client/entity/EntityPlayerSP.func_70032_d:(Lnet/minecraft/entity/Entity;)F
+     318: ldc           #208                // float 12.0f
+     320: fdiv
+     321: fstore        11
+     323: aload         5
+     325: aload         7
+     327: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     330: getfield      #160                // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     333: aload         7
+     335: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     338: getfield      #163                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     341: aload         7
+     343: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     346: getfield      #167                // Field net/minecraft/entity/player/EntityPlayer.eyeHeight:F
+     349: f2d
+     350: dadd
+     351: aload         7
+     353: getfield      #89                 // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.en:Lnet/minecraft/entity/player/EntityPlayer;
+     356: getfield      #170                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     359: ldc           #210                // String note.pling
+     361: fload         11
+     363: fconst_1
+     364: iconst_0
+     365: invokevirtual #214                // Method net/minecraft/world/World.func_72980_b:(DDDLjava/lang/String;FFZ)V
+     368: lload_3
+     369: getstatic     #216                // Field prev_message_time:J
+     372: lsub
+     373: getstatic     #218                // Field message_freq:J
+     376: lcmp
+     377: ifle          472
+     380: lload_3
+     381: putstatic     #216                // Field prev_message_time:J
+     384: aload         7
+     386: getfield      #113                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+     389: getfield      #119                // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     392: getstatic     #122                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     395: if_acmpne     425
+     398: new           #220                // class java/lang/StringBuilder
+     401: dup
+     402: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     405: getstatic     #225                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_DANGER_ALERT:Ljava/lang/String;
+     408: invokevirtual #229                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     411: ldc           #231                // String &f?? ???? ??????? ?? &c????
+     413: invokevirtual #229                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     416: invokevirtual #234                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     419: invokestatic  #240                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     422: goto          472
+     425: aload         7
+     427: getfield      #113                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+     430: getfield      #119                // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     433: getstatic     #125                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.FIREBALL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     436: if_acmpne     472
+     439: new           #220                // class java/lang/StringBuilder
+     442: dup
+     443: invokespecial #221                // Method java/lang/StringBuilder."<init>":()V
+     446: getstatic     #225                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_DANGER_ALERT:Ljava/lang/String;
+     449: invokevirtual #229                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     452: ldc           #242                // String &f?? ???? ??????? &6?????????
+     454: invokevirtual #229                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     457: invokevirtual #234                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     460: invokestatic  #240                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     463: goto          472
+     466: iinc          9, 1
+     469: goto          137
+     472: goto          31
+     475: return
+
+  boolean isPlayerInDangerZone(net.minecraft.client.entity.EntityPlayerSP, double, double, double);
+    Code:
+       0: aload_1
+       1: getfield      #260                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+       4: dload_2
+       5: dsub
+       6: ldc2_w        #261                // double 2.0d
+       9: invokestatic  #268                // Method java/lang/Math.pow:(DD)D
+      12: aload_1
+      13: getfield      #269                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+      16: aload_1
+      17: invokevirtual #273                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+      20: f2d
+      21: dadd
+      22: dload         4
+      24: dsub
+      25: ldc2_w        #261                // double 2.0d
+      28: invokestatic  #268                // Method java/lang/Math.pow:(DD)D
+      31: dadd
+      32: aload_1
+      33: getfield      #274                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+      36: dload         6
+      38: dsub
+      39: ldc2_w        #261                // double 2.0d
+      42: invokestatic  #268                // Method java/lang/Math.pow:(DD)D
+      45: dadd
+      46: invokestatic  #278                // Method java/lang/Math.sqrt:(D)D
+      49: dstore        8
+      51: dload         8
+      53: getstatic     #280                // Field danger_zone_radius:I
+      56: i2d
+      57: dcmpg
+      58: ifge          63
+      61: iconst_1
+      62: ireturn
+      63: iconst_0
+      64: ireturn
+
+  static {};
+    Code:
+       0: iconst_5
+       1: putstatic     #280                // Field danger_zone_radius:I
+       4: bipush        100
+       6: putstatic     #129                // Field max_ray_distance:I
+       9: lconst_0
+      10: putstatic     #193                // Field prev_sound_time:J
+      13: ldc2_w        #286                // long 150l
+      16: putstatic     #195                // Field sound_freq:J
+      19: lconst_0
+      20: putstatic     #216                // Field prev_message_time:J
+      23: ldc2_w        #288                // long 3000l
+      26: putstatic     #218                // Field message_freq:J
+      29: return
+}

@@ -1,0 +1,810 @@
+Compiled from "CustomScoreboard.java"
+public class com.dimchig.bedwarsbro.CustomScoreboard {
+  private static com.dimchig.bedwarsbro.ScoreboardManager sm;
+
+  private static boolean isEnglishScoreboard;
+
+  private static java.lang.String[] russianTranslations;
+
+  private static java.lang.String[] englishTranslations;
+
+  public static java.lang.String[] team_names;
+
+  public static java.lang.String[] team_names_english;
+
+  public static java.lang.String[] team_names_single_player;
+
+  public com.dimchig.bedwarsbro.CustomScoreboard();
+    Code:
+       0: aload_0
+       1: invokespecial #36                 // Method java/lang/Object."<init>":()V
+       4: new           #38                 // class com/dimchig/bedwarsbro/ScoreboardManager
+       7: dup
+       8: invokespecial #39                 // Method com/dimchig/bedwarsbro/ScoreboardManager."<init>":()V
+      11: putstatic     #41                 // Field sm:Lcom/dimchig/bedwarsbro/ScoreboardManager;
+      14: aload_0
+      15: invokevirtual #44                 // Method updateBooleans:()V
+      18: return
+
+  public void updateBooleans();
+    Code:
+       0: getstatic     #50                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.SCOREBOARD_ENGLISH:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #54                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+       6: putstatic     #56                 // Field isEnglishScoreboard:Z
+       9: return
+
+  public static void updateScoreboard();
+    Code:
+       0: return
+
+  public static com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR getTeamColorByCode(java.lang.String);
+    Code:
+       0: aload_0
+       1: ldc           #88                 // String &
+       3: invokevirtual #94                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+       6: ifne          18
+       9: aload_0
+      10: ldc           #96                 // String ?
+      12: invokevirtual #94                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      15: ifeq          24
+      18: aload_0
+      19: iconst_1
+      20: invokevirtual #100                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      23: astore_0
+      24: aload_0
+      25: ldc           #102                // String c
+      27: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      30: ifeq          37
+      33: getstatic     #109                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      36: areturn
+      37: aload_0
+      38: ldc           #111                // String e
+      40: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      43: ifeq          50
+      46: getstatic     #114                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      49: areturn
+      50: aload_0
+      51: ldc           #116                // String a
+      53: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      56: ifeq          63
+      59: getstatic     #119                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      62: areturn
+      63: aload_0
+      64: ldc           #121                // String b
+      66: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      69: ifeq          76
+      72: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      75: areturn
+      76: aload_0
+      77: ldc           #126                // String 9
+      79: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      82: ifeq          89
+      85: getstatic     #129                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      88: areturn
+      89: aload_0
+      90: ldc           #131                // String d
+      92: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      95: ifeq          102
+      98: getstatic     #134                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     101: areturn
+     102: aload_0
+     103: ldc           #136                // String 7
+     105: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     108: ifeq          115
+     111: getstatic     #139                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     114: areturn
+     115: aload_0
+     116: ldc           #141                // String f
+     118: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     121: ifeq          128
+     124: getstatic     #144                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     127: areturn
+     128: getstatic     #147                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     131: areturn
+
+  public static java.lang.String getTeamNameByTeamColor(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: aload_0
+       1: getstatic     #109                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+       4: if_acmpne     13
+       7: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      10: iconst_0
+      11: aaload
+      12: areturn
+      13: aload_0
+      14: getstatic     #114                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      17: if_acmpne     26
+      20: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      23: iconst_1
+      24: aaload
+      25: areturn
+      26: aload_0
+      27: getstatic     #119                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      30: if_acmpne     39
+      33: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      36: iconst_2
+      37: aaload
+      38: areturn
+      39: aload_0
+      40: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      43: if_acmpne     52
+      46: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      49: iconst_3
+      50: aaload
+      51: areturn
+      52: aload_0
+      53: getstatic     #129                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      56: if_acmpne     65
+      59: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      62: iconst_4
+      63: aaload
+      64: areturn
+      65: aload_0
+      66: getstatic     #134                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      69: if_acmpne     78
+      72: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      75: iconst_5
+      76: aaload
+      77: areturn
+      78: aload_0
+      79: getstatic     #139                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      82: if_acmpne     92
+      85: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      88: bipush        6
+      90: aaload
+      91: areturn
+      92: aload_0
+      93: getstatic     #144                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      96: if_acmpne     106
+      99: getstatic     #152                // Field team_names:[Ljava/lang/String;
+     102: bipush        7
+     104: aaload
+     105: areturn
+     106: ldc           #154                // String -
+     108: areturn
+
+  public static java.lang.String getTeamNameSinglePlayerByTeamColor(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: aload_0
+       1: getstatic     #109                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+       4: if_acmpne     13
+       7: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      10: iconst_0
+      11: aaload
+      12: areturn
+      13: aload_0
+      14: getstatic     #114                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      17: if_acmpne     26
+      20: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      23: iconst_1
+      24: aaload
+      25: areturn
+      26: aload_0
+      27: getstatic     #119                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      30: if_acmpne     39
+      33: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      36: iconst_2
+      37: aaload
+      38: areturn
+      39: aload_0
+      40: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      43: if_acmpne     52
+      46: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      49: iconst_3
+      50: aaload
+      51: areturn
+      52: aload_0
+      53: getstatic     #129                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      56: if_acmpne     65
+      59: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      62: iconst_4
+      63: aaload
+      64: areturn
+      65: aload_0
+      66: getstatic     #134                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      69: if_acmpne     78
+      72: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      75: iconst_5
+      76: aaload
+      77: areturn
+      78: aload_0
+      79: getstatic     #139                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      82: if_acmpne     92
+      85: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+      88: bipush        6
+      90: aaload
+      91: areturn
+      92: aload_0
+      93: getstatic     #144                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      96: if_acmpne     106
+      99: getstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+     102: bipush        7
+     104: aaload
+     105: areturn
+     106: ldc           #154                // String -
+     108: areturn
+
+  public static com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR getTeamColorByName(java.lang.String);
+    Code:
+       0: aload_0
+       1: getstatic     #152                // Field team_names:[Ljava/lang/String;
+       4: iconst_0
+       5: aaload
+       6: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+       9: ifeq          16
+      12: getstatic     #109                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      15: areturn
+      16: aload_0
+      17: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      20: iconst_1
+      21: aaload
+      22: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      25: ifeq          32
+      28: getstatic     #114                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      31: areturn
+      32: aload_0
+      33: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      36: iconst_2
+      37: aaload
+      38: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      41: ifeq          48
+      44: getstatic     #119                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      47: areturn
+      48: aload_0
+      49: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      52: iconst_3
+      53: aaload
+      54: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      57: ifeq          64
+      60: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      63: areturn
+      64: aload_0
+      65: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      68: iconst_4
+      69: aaload
+      70: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      73: ifeq          80
+      76: getstatic     #129                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      79: areturn
+      80: aload_0
+      81: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      84: iconst_5
+      85: aaload
+      86: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      89: ifeq          96
+      92: getstatic     #134                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      95: areturn
+      96: aload_0
+      97: getstatic     #152                // Field team_names:[Ljava/lang/String;
+     100: bipush        6
+     102: aaload
+     103: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     106: ifeq          113
+     109: getstatic     #139                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     112: areturn
+     113: aload_0
+     114: getstatic     #152                // Field team_names:[Ljava/lang/String;
+     117: bipush        7
+     119: aaload
+     120: invokevirtual #106                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     123: ifeq          130
+     126: getstatic     #144                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     129: areturn
+     130: getstatic     #147                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     133: areturn
+
+  public static java.lang.String getCodeByTeamColor(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: aload_0
+       1: getstatic     #109                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+       4: if_acmpne     10
+       7: ldc           #102                // String c
+       9: areturn
+      10: aload_0
+      11: getstatic     #114                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      14: if_acmpne     20
+      17: ldc           #111                // String e
+      19: areturn
+      20: aload_0
+      21: getstatic     #119                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      24: if_acmpne     30
+      27: ldc           #116                // String a
+      29: areturn
+      30: aload_0
+      31: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      34: if_acmpne     40
+      37: ldc           #121                // String b
+      39: areturn
+      40: aload_0
+      41: getstatic     #129                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      44: if_acmpne     50
+      47: ldc           #126                // String 9
+      49: areturn
+      50: aload_0
+      51: getstatic     #134                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      54: if_acmpne     60
+      57: ldc           #131                // String d
+      59: areturn
+      60: aload_0
+      61: getstatic     #139                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      64: if_acmpne     70
+      67: ldc           #136                // String 7
+      69: areturn
+      70: aload_0
+      71: getstatic     #144                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      74: if_acmpne     80
+      77: ldc           #141                // String f
+      79: areturn
+      80: ldc           #162                // String r
+      82: areturn
+
+  public static java.util.List<com.dimchig.bedwarsbro.CustomScoreboard$BedwarsTeam> readBedwarsGame();
+    Code:
+       0: new           #170                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #171                // Method java/util/ArrayList."<init>":()V
+       7: astore_0
+       8: getstatic     #41                 // Field sm:Lcom/dimchig/bedwarsbro/ScoreboardManager;
+      11: pop
+      12: invokestatic  #174                // Method com/dimchig/bedwarsbro/ScoreboardManager.readScoreboard:()V
+      15: iconst_0
+      16: istore_1
+      17: iload_1
+      18: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      21: arraylength
+      22: if_icmpge     260
+      25: getstatic     #152                // Field team_names:[Ljava/lang/String;
+      28: iload_1
+      29: aaload
+      30: astore_2
+      31: getstatic     #176                // Field team_names_english:[Ljava/lang/String;
+      34: iload_1
+      35: aaload
+      36: astore_3
+      37: getstatic     #41                 // Field sm:Lcom/dimchig/bedwarsbro/ScoreboardManager;
+      40: pop
+      41: aload_2
+      42: invokestatic  #180                // Method com/dimchig/bedwarsbro/ScoreboardManager.getText:(Ljava/lang/String;)Ljava/lang/String;
+      45: astore        4
+      47: aload         4
+      49: ifnonnull     62
+      52: getstatic     #41                 // Field sm:Lcom/dimchig/bedwarsbro/ScoreboardManager;
+      55: pop
+      56: aload_3
+      57: invokestatic  #180                // Method com/dimchig/bedwarsbro/ScoreboardManager.getText:(Ljava/lang/String;)Ljava/lang/String;
+      60: astore        4
+      62: aload         4
+      64: ifnull        254
+      67: new           #7                  // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam
+      70: dup
+      71: aload_2
+      72: invokestatic  #182                // Method getTeamColorByName:(Ljava/lang/String;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      75: invokespecial #185                // Method com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam."<init>":(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)V
+      78: astore        5
+      80: ldc           #187                // String
+      82: astore        6
+      84: aload         4
+      86: ldc           #189                // String :
+      88: invokevirtual #94                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      91: ifeq          121
+      94: aload         4
+      96: ldc           #189                // String :
+      98: invokevirtual #193                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     101: iconst_1
+     102: aaload
+     103: invokevirtual #197                // Method java/lang/String.trim:()Ljava/lang/String;
+     106: ldc           #199                // String
+     108: invokevirtual #193                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     111: iconst_0
+     112: aaload
+     113: invokevirtual #197                // Method java/lang/String.trim:()Ljava/lang/String;
+     116: astore        6
+     118: goto          155
+     121: aload         4
+     123: ldc           #201                // String ?
+     125: invokevirtual #94                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     128: ifeq          155
+     131: aload         4
+     133: ldc           #201                // String ?
+     135: invokevirtual #193                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     138: iconst_1
+     139: aaload
+     140: invokevirtual #197                // Method java/lang/String.trim:()Ljava/lang/String;
+     143: ldc           #199                // String
+     145: invokevirtual #193                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     148: iconst_0
+     149: aaload
+     150: invokevirtual #197                // Method java/lang/String.trim:()Ljava/lang/String;
+     153: astore        6
+     155: aload         6
+     157: iconst_0
+     158: invokevirtual #205                // Method java/lang/String.codePointAt:(I)I
+     161: sipush        10004
+     164: if_icmpne     178
+     167: aload         5
+     169: getstatic     #209                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.BED_ALIVE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     172: putfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     175: goto          228
+     178: aload         6
+     180: iconst_0
+     181: invokevirtual #205                // Method java/lang/String.codePointAt:(I)I
+     184: sipush        10007
+     187: if_icmpne     201
+     190: aload         5
+     192: getstatic     #215                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.DESTROYED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     195: putfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     198: goto          228
+     201: aload         6
+     203: invokestatic  #221                // Method java/lang/Integer.parseInt:(Ljava/lang/String;)I
+     206: pop
+     207: aload         5
+     209: getstatic     #224                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.BED_BROKEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     212: putfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     215: goto          228
+     218: astore        7
+     220: aload         5
+     222: getstatic     #226                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     225: putfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     228: aload         5
+     230: getfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     233: getstatic     #226                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     236: if_acmpne     242
+     239: goto          254
+     242: aload_0
+     243: aload         5
+     245: invokevirtual #229                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     248: pop
+     249: goto          254
+     252: astore        6
+     254: iinc          1, 1
+     257: goto          17
+     260: invokestatic  #235                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     263: astore_1
+     264: aload_1
+     265: ifnull        275
+     268: aload_1
+     269: getfield      #239                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     272: ifnonnull     277
+     275: aload_0
+     276: areturn
+     277: aload_1
+     278: invokevirtual #243                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+     281: ifnull        294
+     284: aload_1
+     285: invokevirtual #243                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+     288: invokevirtual #249                // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+     291: ifnonnull     296
+     294: aload_0
+     295: areturn
+     296: aload_1
+     297: invokevirtual #243                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+     300: invokevirtual #249                // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+     303: astore_2
+     304: aload_2
+     305: ifnull        317
+     308: aload_2
+     309: invokeinterface #255,  1          // InterfaceMethod java/util/Collection.size:()I
+     314: ifne          319
+     317: aload_0
+     318: areturn
+     319: aload_1
+     320: getfield      #239                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     323: astore_3
+     324: aload_2
+     325: invokeinterface #259,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     330: astore        4
+     332: aload         4
+     334: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     339: ifeq          488
+     342: aload         4
+     344: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     349: checkcast     #273                // class net/minecraft/client/network/NetworkPlayerInfo
+     352: astore        5
+     354: aload         5
+     356: invokevirtual #277                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     359: ifnull        332
+     362: aload         5
+     364: invokevirtual #281                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178850_i:()Lnet/minecraft/scoreboard/ScorePlayerTeam;
+     367: ifnonnull     373
+     370: goto          332
+     373: aload         5
+     375: invokevirtual #277                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     378: invokevirtual #286                // Method com/mojang/authlib/GameProfile.getName:()Ljava/lang/String;
+     381: astore        6
+     383: aload         5
+     385: invokevirtual #281                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178850_i:()Lnet/minecraft/scoreboard/ScorePlayerTeam;
+     388: invokevirtual #291                // Method net/minecraft/scoreboard/ScorePlayerTeam.func_96661_b:()Ljava/lang/String;
+     391: astore        7
+     393: getstatic     #295                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     396: pop
+     397: aload         7
+     399: invokestatic  #300                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColorByTeam:(Ljava/lang/String;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     402: astore        8
+     404: aconst_null
+     405: astore        9
+     407: aload_0
+     408: invokevirtual #301                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     411: astore        10
+     413: aload         10
+     415: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     420: ifeq          455
+     423: aload         10
+     425: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     430: checkcast     #7                  // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam
+     433: astore        11
+     435: aload         11
+     437: getfield      #303                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     440: aload         8
+     442: if_acmpne     452
+     445: aload         11
+     447: astore        9
+     449: goto          455
+     452: goto          413
+     455: aload         9
+     457: ifnonnull     463
+     460: goto          332
+     463: aload         9
+     465: getfield      #307                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.players:Ljava/util/List;
+     468: new           #10                 // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsPlayer
+     471: dup
+     472: aload         6
+     474: aload         9
+     476: invokespecial #310                // Method com/dimchig/bedwarsbro/CustomScoreboard$BedwarsPlayer."<init>":(Ljava/lang/String;Lcom/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam;)V
+     479: invokeinterface #313,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     484: pop
+     485: goto          332
+     488: aload_0
+     489: areturn
+    Exception table:
+       from    to  target type
+         201   215   218   Class java/lang/NumberFormatException
+          80   239   252   Class java/lang/Exception
+         242   249   252   Class java/lang/Exception
+
+  public static void printData();
+    Code:
+       0: invokestatic  #336                // Method readBedwarsGame:()Ljava/util/List;
+       3: astore_0
+       4: invokestatic  #235                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: getfield      #239                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      10: new           #338                // class net/minecraft/util/ChatComponentText
+      13: dup
+      14: new           #340                // class java/lang/StringBuilder
+      17: dup
+      18: invokespecial #341                // Method java/lang/StringBuilder."<init>":()V
+      21: ldc_w         #343                // String teams:
+      24: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      27: aload_0
+      28: invokeinterface #348,  1          // InterfaceMethod java/util/List.size:()I
+      33: invokevirtual #351                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+      36: invokevirtual #354                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      39: invokespecial #357                // Method net/minecraft/util/ChatComponentText."<init>":(Ljava/lang/String;)V
+      42: invokevirtual #361                // Method net/minecraft/client/entity/EntityPlayerSP.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+      45: aload_0
+      46: invokeinterface #362,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      51: astore_1
+      52: aload_1
+      53: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      58: ifeq          246
+      61: aload_1
+      62: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      67: checkcast     #7                  // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam
+      70: astore_2
+      71: ldc_w         #364                // String &a
+      74: astore_3
+      75: aload_2
+      76: getfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      79: getstatic     #224                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.BED_BROKEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      82: if_acmpne     89
+      85: ldc_w         #366                // String &e
+      88: astore_3
+      89: aload_2
+      90: getfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      93: getstatic     #215                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.DESTROYED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      96: if_acmpne     103
+      99: ldc_w         #368                // String &c
+     102: astore_3
+     103: new           #340                // class java/lang/StringBuilder
+     106: dup
+     107: invokespecial #341                // Method java/lang/StringBuilder."<init>":()V
+     110: aload_3
+     111: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     114: aload_2
+     115: getfield      #212                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+     118: invokevirtual #371                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     121: ldc_w         #373                // String  &
+     124: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     127: aload_2
+     128: getfield      #303                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     131: invokestatic  #375                // Method getCodeByTeamColor:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/lang/String;
+     134: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     137: aload_2
+     138: getfield      #303                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     141: invokevirtual #371                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     144: ldc_w         #377                // String :\n   &f-
+     147: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     150: invokevirtual #354                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     153: astore        4
+     155: aload_2
+     156: getfield      #307                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.players:Ljava/util/List;
+     159: invokeinterface #362,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     164: astore        5
+     166: aload         5
+     168: invokeinterface #267,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     173: ifeq          222
+     176: aload         5
+     178: invokeinterface #271,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     183: checkcast     #10                 // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsPlayer
+     186: astore        6
+     188: new           #340                // class java/lang/StringBuilder
+     191: dup
+     192: invokespecial #341                // Method java/lang/StringBuilder."<init>":()V
+     195: aload         4
+     197: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     200: aload         6
+     202: getfield      #379                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsPlayer.name:Ljava/lang/String;
+     205: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     208: ldc_w         #381                // String ,
+     211: invokevirtual #347                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     214: invokevirtual #354                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     217: astore        4
+     219: goto          166
+     222: invokestatic  #235                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     225: getfield      #239                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     228: new           #338                // class net/minecraft/util/ChatComponentText
+     231: dup
+     232: aload         4
+     234: invokestatic  #386                // Method com/dimchig/bedwarsbro/ColorCodesManager.replaceColorCodesInString:(Ljava/lang/String;)Ljava/lang/String;
+     237: invokespecial #357                // Method net/minecraft/util/ChatComponentText."<init>":(Ljava/lang/String;)V
+     240: invokevirtual #361                // Method net/minecraft/client/entity/EntityPlayerSP.func_145747_a:(Lnet/minecraft/util/IChatComponent;)V
+     243: goto          52
+     246: goto          254
+     249: astore_0
+     250: aload_0
+     251: invokevirtual #389                // Method java/lang/Exception.printStackTrace:()V
+     254: return
+    Exception table:
+       from    to  target type
+           0   246   249   Class java/lang/Exception
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #56                 // Field isEnglishScoreboard:Z
+       4: iconst_3
+       5: anewarray     #90                 // class java/lang/String
+       8: dup
+       9: iconst_0
+      10: ldc_w         #398                // String ???????
+      13: aastore
+      14: dup
+      15: iconst_1
+      16: ldc_w         #400                // String ??????????f ???????
+      19: aastore
+      20: dup
+      21: iconst_2
+      22: ldc_w         #402                // String ??????? ??f???????
+      25: aastore
+      26: putstatic     #404                // Field russianTranslations:[Ljava/lang/String;
+      29: iconst_3
+      30: anewarray     #90                 // class java/lang/String
+      33: dup
+      34: iconst_0
+      35: ldc_w         #406                // String Kills
+      38: aastore
+      39: dup
+      40: iconst_1
+      41: ldc_w         #408                // String Finals
+      44: aastore
+      45: dup
+      46: iconst_2
+      47: ldc_w         #410                // String Beds
+      50: aastore
+      51: putstatic     #412                // Field englishTranslations:[Ljava/lang/String;
+      54: bipush        8
+      56: anewarray     #90                 // class java/lang/String
+      59: dup
+      60: iconst_0
+      61: ldc_w         #414                // String ???????
+      64: aastore
+      65: dup
+      66: iconst_1
+      67: ldc_w         #416                // String ??????
+      70: aastore
+      71: dup
+      72: iconst_2
+      73: ldc_w         #418                // String ???????
+      76: aastore
+      77: dup
+      78: iconst_3
+      79: ldc_w         #420                // String ???????
+      82: aastore
+      83: dup
+      84: iconst_4
+      85: ldc_w         #422                // String ?????
+      88: aastore
+      89: dup
+      90: iconst_5
+      91: ldc_w         #424                // String ???????
+      94: aastore
+      95: dup
+      96: bipush        6
+      98: ldc_w         #426                // String ?????
+     101: aastore
+     102: dup
+     103: bipush        7
+     105: ldc_w         #428                // String ?????
+     108: aastore
+     109: putstatic     #152                // Field team_names:[Ljava/lang/String;
+     112: bipush        8
+     114: anewarray     #90                 // class java/lang/String
+     117: dup
+     118: iconst_0
+     119: ldc_w         #430                // String Red
+     122: aastore
+     123: dup
+     124: iconst_1
+     125: ldc_w         #432                // String Yellow
+     128: aastore
+     129: dup
+     130: iconst_2
+     131: ldc_w         #434                // String Green
+     134: aastore
+     135: dup
+     136: iconst_3
+     137: ldc_w         #436                // String Aqua
+     140: aastore
+     141: dup
+     142: iconst_4
+     143: ldc_w         #438                // String Blue
+     146: aastore
+     147: dup
+     148: iconst_5
+     149: ldc_w         #440                // String Pink
+     152: aastore
+     153: dup
+     154: bipush        6
+     156: ldc_w         #442                // String Gray
+     159: aastore
+     160: dup
+     161: bipush        7
+     163: ldc_w         #444                // String White
+     166: aastore
+     167: putstatic     #176                // Field team_names_english:[Ljava/lang/String;
+     170: bipush        8
+     172: anewarray     #90                 // class java/lang/String
+     175: dup
+     176: iconst_0
+     177: ldc_w         #446                // String ???????
+     180: aastore
+     181: dup
+     182: iconst_1
+     183: ldc_w         #448                // String ??????
+     186: aastore
+     187: dup
+     188: iconst_2
+     189: ldc_w         #450                // String ???????
+     192: aastore
+     193: dup
+     194: iconst_3
+     195: ldc_w         #452                // String ???????
+     198: aastore
+     199: dup
+     200: iconst_4
+     201: ldc_w         #454                // String ?????
+     204: aastore
+     205: dup
+     206: iconst_5
+     207: ldc_w         #456                // String ???????
+     210: aastore
+     211: dup
+     212: bipush        6
+     214: ldc_w         #458                // String ?????
+     217: aastore
+     218: dup
+     219: bipush        7
+     221: ldc_w         #460                // String ?????
+     224: aastore
+     225: putstatic     #157                // Field team_names_single_player:[Ljava/lang/String;
+     228: return
+}

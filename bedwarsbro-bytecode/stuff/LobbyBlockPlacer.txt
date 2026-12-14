@@ -1,0 +1,122 @@
+Compiled from "LobbyBlockPlacer.java"
+public class com.dimchig.bedwarsbro.stuff.LobbyBlockPlacer {
+  public static boolean state;
+
+  public static int block_idx;
+
+  public static net.minecraft.item.EnumDyeColor[] colors;
+
+  public com.dimchig.bedwarsbro.stuff.LobbyBlockPlacer();
+    Code:
+       0: aload_0
+       1: invokespecial #15                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void place();
+    Code:
+       0: getstatic     #20                 // Field state:Z
+       3: ifne          7
+       6: return
+       7: invokestatic  #26                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      10: astore_0
+      11: aload_0
+      12: ifnull        22
+      15: aload_0
+      16: getfield      #30                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      19: ifnonnull     23
+      22: return
+      23: aload_0
+      24: getfield      #30                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      27: astore_1
+      28: new           #32                 // class java/util/Random
+      31: dup
+      32: invokespecial #33                 // Method java/util/Random."<init>":()V
+      35: astore_2
+      36: new           #35                 // class net/minecraft/util/BlockPos
+      39: dup
+      40: aload_1
+      41: getfield      #41                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+      44: aload_1
+      45: getfield      #44                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+      48: dconst_1
+      49: dsub
+      50: aload_1
+      51: getfield      #47                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+      54: invokespecial #50                 // Method net/minecraft/util/BlockPos."<init>":(DDD)V
+      57: astore_3
+      58: invokestatic  #26                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      61: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      64: aload_3
+      65: invokevirtual #60                 // Method net/minecraft/client/multiplayer/WorldClient.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+      68: invokeinterface #66,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+      73: getstatic     #72                 // Field net/minecraft/init/Blocks.field_150350_a:Lnet/minecraft/block/Block;
+      76: if_acmpeq     80
+      79: return
+      80: getstatic     #74                 // Field block_idx:I
+      83: iconst_1
+      84: iadd
+      85: getstatic     #76                 // Field colors:[Lnet/minecraft/item/EnumDyeColor;
+      88: arraylength
+      89: irem
+      90: putstatic     #74                 // Field block_idx:I
+      93: invokestatic  #26                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      96: getfield      #54                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      99: aload_3
+     100: getstatic     #79                 // Field net/minecraft/init/Blocks.field_150325_L:Lnet/minecraft/block/Block;
+     103: invokevirtual #85                 // Method net/minecraft/block/Block.func_176223_P:()Lnet/minecraft/block/state/IBlockState;
+     106: getstatic     #89                 // Field net/minecraft/init/Blocks.field_150399_cn:Lnet/minecraft/block/BlockStainedGlass;
+     109: pop
+     110: getstatic     #95                 // Field net/minecraft/block/BlockStainedGlass.field_176547_a:Lnet/minecraft/block/properties/PropertyEnum;
+     113: getstatic     #76                 // Field colors:[Lnet/minecraft/item/EnumDyeColor;
+     116: getstatic     #74                 // Field block_idx:I
+     119: aaload
+     120: invokeinterface #99,  3           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177226_a:(Lnet/minecraft/block/properties/IProperty;Ljava/lang/Comparable;)Lnet/minecraft/block/state/IBlockState;
+     125: invokevirtual #103                // Method net/minecraft/client/multiplayer/WorldClient.func_175656_a:(Lnet/minecraft/util/BlockPos;Lnet/minecraft/block/state/IBlockState;)Z
+     128: pop
+     129: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #74                 // Field block_idx:I
+       4: bipush        9
+       6: anewarray     #113                // class net/minecraft/item/EnumDyeColor
+       9: dup
+      10: iconst_0
+      11: getstatic     #117                // Field net/minecraft/item/EnumDyeColor.RED:Lnet/minecraft/item/EnumDyeColor;
+      14: aastore
+      15: dup
+      16: iconst_1
+      17: getstatic     #120                // Field net/minecraft/item/EnumDyeColor.ORANGE:Lnet/minecraft/item/EnumDyeColor;
+      20: aastore
+      21: dup
+      22: iconst_2
+      23: getstatic     #123                // Field net/minecraft/item/EnumDyeColor.YELLOW:Lnet/minecraft/item/EnumDyeColor;
+      26: aastore
+      27: dup
+      28: iconst_3
+      29: getstatic     #126                // Field net/minecraft/item/EnumDyeColor.LIME:Lnet/minecraft/item/EnumDyeColor;
+      32: aastore
+      33: dup
+      34: iconst_4
+      35: getstatic     #129                // Field net/minecraft/item/EnumDyeColor.LIGHT_BLUE:Lnet/minecraft/item/EnumDyeColor;
+      38: aastore
+      39: dup
+      40: iconst_5
+      41: getstatic     #132                // Field net/minecraft/item/EnumDyeColor.BLUE:Lnet/minecraft/item/EnumDyeColor;
+      44: aastore
+      45: dup
+      46: bipush        6
+      48: getstatic     #135                // Field net/minecraft/item/EnumDyeColor.PURPLE:Lnet/minecraft/item/EnumDyeColor;
+      51: aastore
+      52: dup
+      53: bipush        7
+      55: getstatic     #138                // Field net/minecraft/item/EnumDyeColor.MAGENTA:Lnet/minecraft/item/EnumDyeColor;
+      58: aastore
+      59: dup
+      60: bipush        8
+      62: getstatic     #141                // Field net/minecraft/item/EnumDyeColor.PINK:Lnet/minecraft/item/EnumDyeColor;
+      65: aastore
+      66: putstatic     #76                 // Field colors:[Lnet/minecraft/item/EnumDyeColor;
+      69: return
+}

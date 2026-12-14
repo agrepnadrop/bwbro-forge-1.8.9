@@ -1,0 +1,399 @@
+Compiled from "NamePlate.java"
+public class com.dimchig.bedwarsbro.stuff.NamePlate extends net.minecraft.client.gui.Gui {
+  static net.minecraft.client.Minecraft mc;
+
+  private static float color_idx;
+
+  public com.dimchig.bedwarsbro.stuff.NamePlate();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method net/minecraft/client/gui/Gui."<init>":()V
+       4: invokestatic  #24                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: return
+
+  public void draw(net.minecraft.util.Vec3, boolean, boolean, int, java.lang.String);
+    Code:
+       0: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: ifnull        15
+       6: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+       9: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      12: ifnonnull     16
+      15: return
+      16: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      19: getfield      #40                 // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+      22: getfield      #46                 // Field net/minecraft/client/settings/GameSettings.field_74320_O:I
+      25: istore        6
+      27: iload         6
+      29: ifne          33
+      32: return
+      33: ldc2_w        #47                 // double 0.03d
+      36: dstore        7
+      38: aload_1
+      39: new           #50                 // class net/minecraft/util/Vec3
+      42: dup
+      43: dconst_0
+      44: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+      47: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      50: invokevirtual #56                 // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+      53: f2d
+      54: ldc2_w        #57                 // double 0.6d
+      57: dadd
+      58: dconst_0
+      59: invokespecial #61                 // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      62: invokevirtual #65                 // Method net/minecraft/util/Vec3.func_178787_e:(Lnet/minecraft/util/Vec3;)Lnet/minecraft/util/Vec3;
+      65: astore        9
+      67: invokestatic  #70                 // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+      70: invokestatic  #75                 // Method net/minecraft/client/renderer/GlStateManager.func_179084_k:()V
+      73: aload_1
+      74: getfield      #79                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      77: dneg
+      78: aload         9
+      80: getfield      #79                 // Field net/minecraft/util/Vec3.field_72450_a:D
+      83: dadd
+      84: aload_1
+      85: getfield      #82                 // Field net/minecraft/util/Vec3.field_72448_b:D
+      88: dneg
+      89: aload         9
+      91: getfield      #82                 // Field net/minecraft/util/Vec3.field_72448_b:D
+      94: dadd
+      95: aload_1
+      96: getfield      #85                 // Field net/minecraft/util/Vec3.field_72449_c:D
+      99: dneg
+     100: aload         9
+     102: getfield      #85                 // Field net/minecraft/util/Vec3.field_72449_c:D
+     105: dadd
+     106: invokestatic  #88                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     109: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     112: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     115: getfield      #91                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70177_z:F
+     118: fneg
+     119: fconst_0
+     120: fconst_1
+     121: fconst_0
+     122: invokestatic  #95                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     125: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     128: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     131: getfield      #98                 // Field net/minecraft/client/entity/EntityPlayerSP.field_70125_A:F
+     134: fconst_1
+     135: fconst_0
+     136: fconst_0
+     137: invokestatic  #95                 // Method org/lwjgl/opengl/GL11.glRotatef:(FFFF)V
+     140: iload         6
+     142: iconst_1
+     143: if_icmpne     152
+     146: dload         7
+     148: dneg
+     149: goto          154
+     152: dload         7
+     154: dload         7
+     156: dneg
+     157: dload         7
+     159: invokestatic  #101                // Method org/lwjgl/opengl/GL11.glScaled:(DDD)V
+     162: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     165: getfield      #105                // Field net/minecraft/client/Minecraft.field_71466_p:Lnet/minecraft/client/gui/FontRenderer;
+     168: astore        10
+     170: iload_3
+     171: ifeq          316
+     174: getstatic     #111                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     177: pop
+     178: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     181: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     184: invokestatic  #117                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     187: astore        11
+     189: aload         11
+     191: getstatic     #121                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     194: if_acmpeq     316
+     197: iconst_0
+     198: istore_2
+     199: aload         11
+     201: getstatic     #124                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     204: if_acmpne     214
+     207: ldc           #126                // String #ff0000
+     209: astore        5
+     211: goto          316
+     214: aload         11
+     216: getstatic     #131                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     219: if_acmpne     229
+     222: ldc           #133                // String #ffff00
+     224: astore        5
+     226: goto          316
+     229: aload         11
+     231: getstatic     #136                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     234: if_acmpne     244
+     237: ldc           #138                // String #00ff00
+     239: astore        5
+     241: goto          316
+     244: aload         11
+     246: getstatic     #141                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     249: if_acmpne     259
+     252: ldc           #143                // String #00ffff
+     254: astore        5
+     256: goto          316
+     259: aload         11
+     261: getstatic     #146                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     264: if_acmpne     274
+     267: ldc           #148                // String #0055ff
+     269: astore        5
+     271: goto          316
+     274: aload         11
+     276: getstatic     #151                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     279: if_acmpne     289
+     282: ldc           #153                // String #ff00ff
+     284: astore        5
+     286: goto          316
+     289: aload         11
+     291: getstatic     #156                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     294: if_acmpne     304
+     297: ldc           #158                // String #ffffff
+     299: astore        5
+     301: goto          316
+     304: aload         11
+     306: getstatic     #161                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     309: if_acmpne     316
+     312: ldc           #163                // String #b5b5b5
+     314: astore        5
+     316: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     319: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     322: invokevirtual #167                // Method net/minecraft/client/entity/EntityPlayerSP.func_70005_c_:()Ljava/lang/String;
+     325: astore        11
+     327: aload         11
+     329: invokestatic  #173                // Method com/dimchig/bedwarsbro/ChatSender.parseText:(Ljava/lang/String;)Ljava/lang/String;
+     332: astore        11
+     334: aload         11
+     336: astore        12
+     338: aload         10
+     340: aload         11
+     342: invokevirtual #177                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     345: istore        13
+     347: iload_2
+     348: ifne          401
+     351: aload         5
+     353: invokevirtual #183                // Method java/lang/String.length:()I
+     356: bipush        7
+     358: if_icmpeq     401
+     361: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     364: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     367: invokevirtual #187                // Method net/minecraft/client/entity/EntityPlayerSP.func_145748_c_:()Lnet/minecraft/util/IChatComponent;
+     370: invokeinterface #192,  1          // InterfaceMethod net/minecraft/util/IChatComponent.func_150254_d:()Ljava/lang/String;
+     375: invokestatic  #173                // Method com/dimchig/bedwarsbro/ChatSender.parseText:(Ljava/lang/String;)Ljava/lang/String;
+     378: astore        12
+     380: aload         10
+     382: getstatic     #26                 // Field mc:Lnet/minecraft/client/Minecraft;
+     385: getfield      #36                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     388: invokevirtual #187                // Method net/minecraft/client/entity/EntityPlayerSP.func_145748_c_:()Lnet/minecraft/util/IChatComponent;
+     391: invokeinterface #195,  1          // InterfaceMethod net/minecraft/util/IChatComponent.func_150260_c:()Ljava/lang/String;
+     396: invokevirtual #177                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     399: istore        13
+     401: dconst_0
+     402: aload         10
+     404: getfield      #198                // Field net/minecraft/client/gui/FontRenderer.field_78288_b:I
+     407: ineg
+     408: iconst_2
+     409: idiv
+     410: i2d
+     411: dconst_0
+     412: invokestatic  #88                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     415: aload         5
+     417: invokevirtual #183                // Method java/lang/String.length:()I
+     420: bipush        7
+     422: if_icmpne     547
+     425: aload         5
+     427: ldc           #200                // String #
+     429: invokevirtual #204                // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+     432: ifeq          547
+     435: sipush        -999
+     438: istore        14
+     440: aload_0
+     441: new           #206                // class java/lang/StringBuilder
+     444: dup
+     445: invokespecial #207                // Method java/lang/StringBuilder."<init>":()V
+     448: aload         5
+     450: iconst_1
+     451: invokevirtual #211                // Method java/lang/String.substring:(I)Ljava/lang/String;
+     454: invokevirtual #215                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     457: ldc           #217                // String ff
+     459: invokevirtual #215                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     462: invokevirtual #220                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     465: invokespecial #223                // Method getColor:(Ljava/lang/String;)I
+     468: istore        14
+     470: goto          480
+     473: astore        15
+     475: aload         15
+     477: invokevirtual #226                // Method java/lang/Exception.printStackTrace:()V
+     480: iload         14
+     482: sipush        -999
+     485: if_icmpne     528
+     488: ldc           #228                // String ?????? ????? ? ???????!
+     490: astore        15
+     492: aload         10
+     494: aload         15
+     496: aload         10
+     498: aload         15
+     500: invokevirtual #177                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     503: ineg
+     504: iconst_2
+     505: idiv
+     506: iconst_0
+     507: new           #230                // class java/awt/Color
+     510: dup
+     511: fconst_1
+     512: fconst_0
+     513: fconst_0
+     514: fconst_1
+     515: invokespecial #232                // Method java/awt/Color."<init>":(FFFF)V
+     518: invokevirtual #235                // Method java/awt/Color.getRGB:()I
+     521: invokevirtual #239                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     524: pop
+     525: goto          544
+     528: aload         10
+     530: aload         12
+     532: iload         13
+     534: ineg
+     535: iconst_2
+     536: idiv
+     537: iconst_0
+     538: iload         14
+     540: invokevirtual #239                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     543: pop
+     544: goto          688
+     547: iload_2
+     548: ifne          582
+     551: aload         10
+     553: aload         12
+     555: iload         13
+     557: ineg
+     558: iconst_2
+     559: idiv
+     560: iconst_0
+     561: new           #230                // class java/awt/Color
+     564: dup
+     565: fconst_1
+     566: fconst_1
+     567: fconst_1
+     568: fconst_1
+     569: invokespecial #232                // Method java/awt/Color."<init>":(FFFF)V
+     572: invokevirtual #235                // Method java/awt/Color.getRGB:()I
+     575: invokevirtual #239                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     578: pop
+     579: goto          688
+     582: iload         13
+     584: ineg
+     585: iconst_2
+     586: idiv
+     587: istore        14
+     589: bipush        10
+     591: istore        15
+     593: iconst_0
+     594: istore        16
+     596: iload         16
+     598: aload         11
+     600: invokevirtual #183                // Method java/lang/String.length:()I
+     603: if_icmpge     688
+     606: new           #206                // class java/lang/StringBuilder
+     609: dup
+     610: invokespecial #207                // Method java/lang/StringBuilder."<init>":()V
+     613: ldc           #241                // String
+     615: invokevirtual #215                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     618: aload         11
+     620: iload         16
+     622: invokevirtual #245                // Method java/lang/String.charAt:(I)C
+     625: invokevirtual #248                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     628: invokevirtual #220                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     631: astore        17
+     633: aload         10
+     635: aload         17
+     637: invokevirtual #177                // Method net/minecraft/client/gui/FontRenderer.func_78256_a:(Ljava/lang/String;)I
+     640: istore        18
+     642: aload         10
+     644: aload         17
+     646: iload         14
+     648: iconst_0
+     649: getstatic     #252                // Field com/dimchig/bedwarsbro/Main.rainbowColorSynchronizer:Lcom/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer;
+     652: iload         16
+     654: iload         15
+     656: imul
+     657: aload         12
+     659: invokevirtual #183                // Method java/lang/String.length:()I
+     662: iconst_2
+     663: idiv
+     664: isub
+     665: invokevirtual #257                // Method com/dimchig/bedwarsbro/stuff/RainbowColorSynchronizer.getColor:(I)Ljava/awt/Color;
+     668: invokevirtual #235                // Method java/awt/Color.getRGB:()I
+     671: invokevirtual #239                // Method net/minecraft/client/gui/FontRenderer.func_78276_b:(Ljava/lang/String;III)I
+     674: pop
+     675: iload         14
+     677: iload         18
+     679: iadd
+     680: istore        14
+     682: iinc          16, 1
+     685: goto          596
+     688: ldc2_w        #258                // double 0.10000000149011612d
+     691: dstore        14
+     693: dconst_0
+     694: dconst_0
+     695: dload         14
+     697: invokestatic  #88                 // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     700: iload         13
+     702: ineg
+     703: iconst_2
+     704: idiv
+     705: iconst_1
+     706: isub
+     707: iconst_m1
+     708: iload         13
+     710: iconst_2
+     711: idiv
+     712: iconst_1
+     713: iadd
+     714: bipush        8
+     716: new           #230                // class java/awt/Color
+     719: dup
+     720: fconst_0
+     721: fconst_0
+     722: fconst_0
+     723: ldc_w         #260                // float 0.2f
+     726: invokespecial #232                // Method java/awt/Color."<init>":(FFFF)V
+     729: invokevirtual #235                // Method java/awt/Color.getRGB:()I
+     732: invokestatic  #264                // Method func_73734_a:(IIIII)V
+     735: invokestatic  #267                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     738: return
+    Exception table:
+       from    to  target type
+         440   470   473   Class java/lang/Exception
+
+  private int getColor(java.lang.String);
+    Code:
+       0: new           #206                // class java/lang/StringBuilder
+       3: dup
+       4: invokespecial #207                // Method java/lang/StringBuilder."<init>":()V
+       7: ldc_w         #295                // String 0x
+      10: invokevirtual #215                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      13: aload_1
+      14: iconst_0
+      15: bipush        6
+      17: invokevirtual #298                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      20: invokevirtual #215                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      23: invokevirtual #220                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      26: invokestatic  #302                // Method java/awt/Color.decode:(Ljava/lang/String;)Ljava/awt/Color;
+      29: astore_2
+      30: aload_1
+      31: bipush        6
+      33: bipush        8
+      35: invokevirtual #298                // Method java/lang/String.substring:(II)Ljava/lang/String;
+      38: bipush        16
+      40: invokestatic  #308                // Method java/lang/Integer.parseInt:(Ljava/lang/String;I)I
+      43: istore_3
+      44: new           #230                // class java/awt/Color
+      47: dup
+      48: aload_2
+      49: invokevirtual #311                // Method java/awt/Color.getRed:()I
+      52: aload_2
+      53: invokevirtual #314                // Method java/awt/Color.getGreen:()I
+      56: aload_2
+      57: invokevirtual #317                // Method java/awt/Color.getBlue:()I
+      60: iload_3
+      61: invokespecial #320                // Method java/awt/Color."<init>":(IIII)V
+      64: invokevirtual #235                // Method java/awt/Color.getRGB:()I
+      67: ireturn
+}

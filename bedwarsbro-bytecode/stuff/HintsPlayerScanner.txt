@@ -1,0 +1,163 @@
+Compiled from "HintsPlayerScanner.java"
+public class com.dimchig.bedwarsbro.stuff.HintsPlayerScanner {
+  public com.dimchig.bedwarsbro.stuff.HintsPlayerScanner();
+    Code:
+       0: aload_0
+       1: invokespecial #22                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer> scanPlayers();
+    Code:
+       0: new           #30                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #31                 // Method java/util/ArrayList."<init>":()V
+       7: astore_0
+       8: invokestatic  #37                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      11: getfield      #41                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      14: astore_1
+      15: invokestatic  #37                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      18: getfield      #45                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      21: getfield      #51                 // Field net/minecraft/client/multiplayer/WorldClient.field_73010_i:Ljava/util/List;
+      24: checkcast     #30                 // class java/util/ArrayList
+      27: astore_2
+      28: aload_2
+      29: invokevirtual #55                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      32: astore_3
+      33: aload_3
+      34: invokeinterface #63,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      39: ifeq          177
+      42: aload_3
+      43: invokeinterface #67,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      48: checkcast     #69                 // class net/minecraft/entity/player/EntityPlayer
+      51: astore        4
+      53: aload         4
+      55: getfield      #73                 // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+      58: dstore        5
+      60: aload         4
+      62: getfield      #76                 // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+      65: dstore        7
+      67: aload         4
+      69: getfield      #79                 // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+      72: dstore        9
+      74: aload_1
+      75: getfield      #80                 // Field net/minecraft/entity/Entity.field_70165_t:D
+      78: dload         5
+      80: dsub
+      81: ldc2_w        #81                 // double 2.0d
+      84: invokestatic  #88                 // Method java/lang/Math.pow:(DD)D
+      87: aload_1
+      88: getfield      #89                 // Field net/minecraft/entity/Entity.field_70161_v:D
+      91: dload         9
+      93: dsub
+      94: ldc2_w        #81                 // double 2.0d
+      97: invokestatic  #88                 // Method java/lang/Math.pow:(DD)D
+     100: dadd
+     101: invokestatic  #93                 // Method java/lang/Math.sqrt:(D)D
+     104: dstore        11
+     106: new           #7                  // class com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer
+     109: dup
+     110: aload         4
+     112: aload         4
+     114: invokevirtual #97                 // Method net/minecraft/entity/player/EntityPlayer.func_70005_c_:()Ljava/lang/String;
+     117: aconst_null
+     118: iconst_0
+     119: getstatic     #101                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     122: dload         5
+     124: dload         7
+     126: dload         9
+     128: dload         11
+     130: invokespecial #104                // Method com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer."<init>":(Lnet/minecraft/entity/player/EntityPlayer;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItem;ILcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;DDDD)V
+     133: astore        13
+     135: aload         13
+     137: aload         4
+     139: invokestatic  #110                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     142: putfield      #114                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     145: aload         4
+     147: aload         13
+     149: invokestatic  #118                // Method setPlayerHoldingItem:(Lnet/minecraft/entity/player/EntityPlayer;Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;)V
+     152: aload         13
+     154: aload         4
+     156: invokestatic  #122                // Method getPlayerArmourLevel:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     159: putfield      #125                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.armourLevel:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     162: aload_0
+     163: aload         13
+     165: invokevirtual #129                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     168: pop
+     169: goto          174
+     172: astore        5
+     174: goto          33
+     177: aload_0
+     178: areturn
+     179: astore_0
+     180: new           #30                 // class java/util/ArrayList
+     183: dup
+     184: invokespecial #31                 // Method java/util/ArrayList."<init>":()V
+     187: areturn
+    Exception table:
+       from    to  target type
+          53   169   172   Class java/lang/Exception
+           0   178   179   Class java/lang/Exception
+
+  public static void setPlayerHoldingItem(net.minecraft.entity.player.EntityPlayer, com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer);
+    Code:
+       0: aload_0
+       1: invokevirtual #148                // Method net/minecraft/entity/player/EntityPlayer.func_70035_c:()[Lnet/minecraft/item/ItemStack;
+       4: ifnull        52
+       7: aload_0
+       8: getfield      #152                // Field net/minecraft/entity/player/EntityPlayer.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+      11: invokevirtual #158                // Method net/minecraft/entity/player/InventoryPlayer.func_70448_g:()Lnet/minecraft/item/ItemStack;
+      14: astore_2
+      15: aload_2
+      16: ifnull        52
+      19: aload_2
+      20: invokevirtual #163                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+      23: astore_3
+      24: aload_2
+      25: invokevirtual #166                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+      28: iconst_5
+      29: invokevirtual #172                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      32: astore        4
+      34: aload_1
+      35: aload         4
+      37: aload_3
+      38: invokestatic  #176                // Method com/dimchig/bedwarsbro/stuff/BWItemsHandler.findItem:(Ljava/lang/String;Ljava/lang/String;)Lcom/dimchig/bedwarsbro/stuff/BWItem;
+      41: putfield      #180                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand:Lcom/dimchig/bedwarsbro/stuff/BWItem;
+      44: aload_1
+      45: aload_2
+      46: getfield      #184                // Field net/minecraft/item/ItemStack.field_77994_a:I
+      49: putfield      #187                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.item_in_hand_amount:I
+      52: return
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel getPlayerArmourLevel(net.minecraft.entity.player.EntityPlayer);
+    Code:
+       0: aload_0
+       1: invokevirtual #148                // Method net/minecraft/entity/player/EntityPlayer.func_70035_c:()[Lnet/minecraft/item/ItemStack;
+       4: arraylength
+       5: ifne          12
+       8: getstatic     #101                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      11: areturn
+      12: aload_0
+      13: invokevirtual #148                // Method net/minecraft/entity/player/EntityPlayer.func_70035_c:()[Lnet/minecraft/item/ItemStack;
+      16: iconst_1
+      17: aaload
+      18: astore_1
+      19: aload_1
+      20: ifnonnull     27
+      23: getstatic     #101                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      26: areturn
+      27: aload_1
+      28: invokevirtual #163                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+      31: astore_2
+      32: aload_1
+      33: invokevirtual #166                // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+      36: iconst_5
+      37: invokevirtual #172                // Method java/lang/String.substring:(I)Ljava/lang/String;
+      40: astore_3
+      41: aload_3
+      42: aload_2
+      43: invokestatic  #176                // Method com/dimchig/bedwarsbro/stuff/BWItemsHandler.findItem:(Ljava/lang/String;Ljava/lang/String;)Lcom/dimchig/bedwarsbro/stuff/BWItem;
+      46: astore        4
+      48: aload         4
+      50: getfield      #195                // Field com/dimchig/bedwarsbro/stuff/BWItem.armourLevel:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      53: areturn
+}

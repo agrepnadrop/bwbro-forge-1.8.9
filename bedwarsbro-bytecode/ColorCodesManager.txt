@@ -1,0 +1,392 @@
+Compiled from "ColorCodesManager.java"
+public class com.dimchig.bedwarsbro.ColorCodesManager {
+  public com.dimchig.bedwarsbro.ColorCodesManager();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static java.lang.String replaceColorCodesInString(java.lang.String);
+    Code:
+       0: aload_0
+       1: ifnonnull     7
+       4: ldc           #15                 // String
+       6: areturn
+       7: aload_0
+       8: astore_1
+       9: aload_1
+      10: ldc           #17                 // String &4
+      12: new           #19                 // class java/lang/StringBuilder
+      15: dup
+      16: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+      19: ldc           #15                 // String
+      21: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      24: getstatic     #30                 // Field net/minecraft/util/EnumChatFormatting.DARK_RED:Lnet/minecraft/util/EnumChatFormatting;
+      27: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      30: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      33: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      36: ldc           #45                 // String &c
+      38: new           #19                 // class java/lang/StringBuilder
+      41: dup
+      42: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+      45: ldc           #15                 // String
+      47: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      50: getstatic     #48                 // Field net/minecraft/util/EnumChatFormatting.RED:Lnet/minecraft/util/EnumChatFormatting;
+      53: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      56: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      59: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      62: ldc           #50                 // String &6
+      64: new           #19                 // class java/lang/StringBuilder
+      67: dup
+      68: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+      71: ldc           #15                 // String
+      73: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: getstatic     #53                 // Field net/minecraft/util/EnumChatFormatting.GOLD:Lnet/minecraft/util/EnumChatFormatting;
+      79: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      82: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      85: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      88: ldc           #55                 // String &e
+      90: new           #19                 // class java/lang/StringBuilder
+      93: dup
+      94: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+      97: ldc           #15                 // String
+      99: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     102: getstatic     #58                 // Field net/minecraft/util/EnumChatFormatting.YELLOW:Lnet/minecraft/util/EnumChatFormatting;
+     105: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     108: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     111: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     114: ldc           #60                 // String &2
+     116: new           #19                 // class java/lang/StringBuilder
+     119: dup
+     120: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     123: ldc           #15                 // String
+     125: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     128: getstatic     #63                 // Field net/minecraft/util/EnumChatFormatting.DARK_GREEN:Lnet/minecraft/util/EnumChatFormatting;
+     131: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     134: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     137: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     140: ldc           #65                 // String &a
+     142: new           #19                 // class java/lang/StringBuilder
+     145: dup
+     146: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     149: ldc           #15                 // String
+     151: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     154: getstatic     #68                 // Field net/minecraft/util/EnumChatFormatting.GREEN:Lnet/minecraft/util/EnumChatFormatting;
+     157: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     160: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     163: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     166: ldc           #70                 // String &b
+     168: new           #19                 // class java/lang/StringBuilder
+     171: dup
+     172: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     175: ldc           #15                 // String
+     177: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     180: getstatic     #73                 // Field net/minecraft/util/EnumChatFormatting.AQUA:Lnet/minecraft/util/EnumChatFormatting;
+     183: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     186: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     189: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     192: ldc           #75                 // String &3
+     194: new           #19                 // class java/lang/StringBuilder
+     197: dup
+     198: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     201: ldc           #15                 // String
+     203: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     206: getstatic     #78                 // Field net/minecraft/util/EnumChatFormatting.DARK_AQUA:Lnet/minecraft/util/EnumChatFormatting;
+     209: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     212: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     215: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     218: ldc           #80                 // String &1
+     220: new           #19                 // class java/lang/StringBuilder
+     223: dup
+     224: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     227: ldc           #15                 // String
+     229: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     232: getstatic     #83                 // Field net/minecraft/util/EnumChatFormatting.DARK_BLUE:Lnet/minecraft/util/EnumChatFormatting;
+     235: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     238: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     241: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     244: ldc           #85                 // String &9
+     246: new           #19                 // class java/lang/StringBuilder
+     249: dup
+     250: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     253: ldc           #15                 // String
+     255: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     258: getstatic     #88                 // Field net/minecraft/util/EnumChatFormatting.BLUE:Lnet/minecraft/util/EnumChatFormatting;
+     261: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     264: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     267: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     270: ldc           #90                 // String &d
+     272: new           #19                 // class java/lang/StringBuilder
+     275: dup
+     276: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     279: ldc           #15                 // String
+     281: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     284: getstatic     #93                 // Field net/minecraft/util/EnumChatFormatting.LIGHT_PURPLE:Lnet/minecraft/util/EnumChatFormatting;
+     287: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     290: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     293: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     296: ldc           #95                 // String &5
+     298: new           #19                 // class java/lang/StringBuilder
+     301: dup
+     302: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     305: ldc           #15                 // String
+     307: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     310: getstatic     #98                 // Field net/minecraft/util/EnumChatFormatting.DARK_PURPLE:Lnet/minecraft/util/EnumChatFormatting;
+     313: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     316: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     319: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     322: ldc           #100                // String &f
+     324: new           #19                 // class java/lang/StringBuilder
+     327: dup
+     328: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     331: ldc           #15                 // String
+     333: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     336: getstatic     #103                // Field net/minecraft/util/EnumChatFormatting.WHITE:Lnet/minecraft/util/EnumChatFormatting;
+     339: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     342: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     345: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     348: ldc           #105                // String &F
+     350: new           #19                 // class java/lang/StringBuilder
+     353: dup
+     354: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     357: ldc           #15                 // String
+     359: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     362: getstatic     #103                // Field net/minecraft/util/EnumChatFormatting.WHITE:Lnet/minecraft/util/EnumChatFormatting;
+     365: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     368: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     371: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     374: ldc           #107                // String &7
+     376: new           #19                 // class java/lang/StringBuilder
+     379: dup
+     380: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     383: ldc           #15                 // String
+     385: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     388: getstatic     #110                // Field net/minecraft/util/EnumChatFormatting.GRAY:Lnet/minecraft/util/EnumChatFormatting;
+     391: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     394: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     397: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     400: ldc           #112                // String &8
+     402: new           #19                 // class java/lang/StringBuilder
+     405: dup
+     406: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     409: ldc           #15                 // String
+     411: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     414: getstatic     #115                // Field net/minecraft/util/EnumChatFormatting.DARK_GRAY:Lnet/minecraft/util/EnumChatFormatting;
+     417: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     420: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     423: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     426: ldc           #117                // String &0
+     428: new           #19                 // class java/lang/StringBuilder
+     431: dup
+     432: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     435: ldc           #15                 // String
+     437: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     440: getstatic     #120                // Field net/minecraft/util/EnumChatFormatting.BLACK:Lnet/minecraft/util/EnumChatFormatting;
+     443: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     446: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     449: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     452: ldc           #122                // String &k
+     454: new           #19                 // class java/lang/StringBuilder
+     457: dup
+     458: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     461: ldc           #15                 // String
+     463: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     466: getstatic     #125                // Field net/minecraft/util/EnumChatFormatting.OBFUSCATED:Lnet/minecraft/util/EnumChatFormatting;
+     469: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     472: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     475: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     478: ldc           #127                // String &m
+     480: new           #19                 // class java/lang/StringBuilder
+     483: dup
+     484: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     487: ldc           #15                 // String
+     489: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     492: getstatic     #130                // Field net/minecraft/util/EnumChatFormatting.STRIKETHROUGH:Lnet/minecraft/util/EnumChatFormatting;
+     495: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     498: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     501: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     504: ldc           #132                // String &o
+     506: new           #19                 // class java/lang/StringBuilder
+     509: dup
+     510: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     513: ldc           #15                 // String
+     515: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     518: getstatic     #135                // Field net/minecraft/util/EnumChatFormatting.ITALIC:Lnet/minecraft/util/EnumChatFormatting;
+     521: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     524: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     527: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     530: ldc           #137                // String &l
+     532: new           #19                 // class java/lang/StringBuilder
+     535: dup
+     536: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     539: ldc           #15                 // String
+     541: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     544: getstatic     #140                // Field net/minecraft/util/EnumChatFormatting.BOLD:Lnet/minecraft/util/EnumChatFormatting;
+     547: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     550: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     553: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     556: ldc           #142                // String &n
+     558: new           #19                 // class java/lang/StringBuilder
+     561: dup
+     562: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     565: ldc           #15                 // String
+     567: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     570: getstatic     #145                // Field net/minecraft/util/EnumChatFormatting.UNDERLINE:Lnet/minecraft/util/EnumChatFormatting;
+     573: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     576: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     579: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     582: ldc           #147                // String &r
+     584: new           #19                 // class java/lang/StringBuilder
+     587: dup
+     588: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     591: ldc           #15                 // String
+     593: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     596: getstatic     #150                // Field net/minecraft/util/EnumChatFormatting.RESET:Lnet/minecraft/util/EnumChatFormatting;
+     599: invokevirtual #33                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+     602: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     605: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     608: astore_1
+     609: aload_1
+     610: areturn
+
+  public static java.lang.String removeColorCodes(java.lang.String);
+    Code:
+       0: aload_0
+       1: astore_1
+       2: bipush        23
+       4: anewarray     #39                 // class java/lang/String
+       7: dup
+       8: iconst_0
+       9: ldc           #156                // String 4
+      11: aastore
+      12: dup
+      13: iconst_1
+      14: ldc           #158                // String c
+      16: aastore
+      17: dup
+      18: iconst_2
+      19: ldc           #160                // String 6
+      21: aastore
+      22: dup
+      23: iconst_3
+      24: ldc           #162                // String e
+      26: aastore
+      27: dup
+      28: iconst_4
+      29: ldc           #164                // String 2
+      31: aastore
+      32: dup
+      33: iconst_5
+      34: ldc           #166                // String a
+      36: aastore
+      37: dup
+      38: bipush        6
+      40: ldc           #168                // String b
+      42: aastore
+      43: dup
+      44: bipush        7
+      46: ldc           #170                // String 3
+      48: aastore
+      49: dup
+      50: bipush        8
+      52: ldc           #172                // String 1
+      54: aastore
+      55: dup
+      56: bipush        9
+      58: ldc           #174                // String 9
+      60: aastore
+      61: dup
+      62: bipush        10
+      64: ldc           #176                // String d
+      66: aastore
+      67: dup
+      68: bipush        11
+      70: ldc           #178                // String 5
+      72: aastore
+      73: dup
+      74: bipush        12
+      76: ldc           #180                // String f
+      78: aastore
+      79: dup
+      80: bipush        13
+      82: ldc           #182                // String F
+      84: aastore
+      85: dup
+      86: bipush        14
+      88: ldc           #184                // String 7
+      90: aastore
+      91: dup
+      92: bipush        15
+      94: ldc           #186                // String 8
+      96: aastore
+      97: dup
+      98: bipush        16
+     100: ldc           #188                // String 0
+     102: aastore
+     103: dup
+     104: bipush        17
+     106: ldc           #190                // String k
+     108: aastore
+     109: dup
+     110: bipush        18
+     112: ldc           #192                // String m
+     114: aastore
+     115: dup
+     116: bipush        19
+     118: ldc           #194                // String o
+     120: aastore
+     121: dup
+     122: bipush        20
+     124: ldc           #196                // String l
+     126: aastore
+     127: dup
+     128: bipush        21
+     130: ldc           #198                // String n
+     132: aastore
+     133: dup
+     134: bipush        22
+     136: ldc           #200                // String r
+     138: aastore
+     139: astore_2
+     140: aload_2
+     141: astore_3
+     142: aload_3
+     143: arraylength
+     144: istore        4
+     146: iconst_0
+     147: istore        5
+     149: iload         5
+     151: iload         4
+     153: if_icmpge     220
+     156: aload_3
+     157: iload         5
+     159: aaload
+     160: astore        6
+     162: aload_1
+     163: new           #19                 // class java/lang/StringBuilder
+     166: dup
+     167: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     170: ldc           #204                // String &
+     172: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     175: aload         6
+     177: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     180: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     183: ldc           #15                 // String
+     185: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     188: new           #19                 // class java/lang/StringBuilder
+     191: dup
+     192: invokespecial #20                 // Method java/lang/StringBuilder."<init>":()V
+     195: ldc           #206                // String ?
+     197: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     200: aload         6
+     202: invokevirtual #24                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     205: invokevirtual #37                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     208: ldc           #15                 // String
+     210: invokevirtual #43                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     213: astore_1
+     214: iinc          5, 1
+     217: goto          149
+     220: aload_1
+     221: invokevirtual #209                // Method java/lang/String.trim:()Ljava/lang/String;
+     224: areturn
+}

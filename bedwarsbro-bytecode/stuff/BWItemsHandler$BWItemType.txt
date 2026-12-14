@@ -1,0 +1,490 @@
+Compiled from "BWItemsHandler.java"
+public final class com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType extends java.lang.Enum<com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType> {
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType NONE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_WOOL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_CLAY;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_WOOD;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_ENDSTONE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_GLASS;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_LADDER;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BLOCK_OBSIDIAN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType ARMOUR_BOOTS;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType ARMOUR_LEGGINGS;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType ARMOUR_CHESTPLATE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType ARMOUR_HELMET;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType SWORD;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType PICKAXE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType AXE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType SHEARS;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType STICK;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType FOOD;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BOW;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType ARROW;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType FIREBALL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType EMERALD;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType DIAMOND;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType IRON_INGOT;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType GOLD_INGOT;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BUCKET;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType COMPASS;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType BRIDGE_EGG;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType PEARL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType SPONGE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType TNT;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_SPEED;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_HEAL;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_REGENERATION;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_STRENGTH;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_JUMP;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType POTION_EMPTY;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType IGNORE;
+
+  private static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType[] values();
+    Code:
+       0: getstatic     #54                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+       3: invokevirtual #59                 // Method "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;".clone:()Ljava/lang/Object;
+       6: checkcast     #55                 // class "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+       2: aload_0
+       3: invokestatic  #64                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+       9: areturn
+
+  private com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemType();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #70                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+       3: dup
+       4: ldc           #74                 // String NONE
+       6: iconst_0
+       7: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #77                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      13: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      16: dup
+      17: ldc           #78                 // String BLOCK_WOOL
+      19: iconst_1
+      20: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #80                 // Field BLOCK_WOOL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      26: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      29: dup
+      30: ldc           #81                 // String BLOCK_CLAY
+      32: iconst_2
+      33: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #83                 // Field BLOCK_CLAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      39: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      42: dup
+      43: ldc           #84                 // String BLOCK_WOOD
+      45: iconst_3
+      46: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #86                 // Field BLOCK_WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      52: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      55: dup
+      56: ldc           #87                 // String BLOCK_ENDSTONE
+      58: iconst_4
+      59: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #89                 // Field BLOCK_ENDSTONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      65: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      68: dup
+      69: ldc           #90                 // String BLOCK_GLASS
+      71: iconst_5
+      72: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      75: putstatic     #92                 // Field BLOCK_GLASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      78: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      81: dup
+      82: ldc           #93                 // String BLOCK_LADDER
+      84: bipush        6
+      86: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+      89: putstatic     #95                 // Field BLOCK_LADDER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      92: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+      95: dup
+      96: ldc           #96                 // String BLOCK_OBSIDIAN
+      98: bipush        7
+     100: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     103: putstatic     #98                 // Field BLOCK_OBSIDIAN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     106: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     109: dup
+     110: ldc           #99                 // String ARMOUR_BOOTS
+     112: bipush        8
+     114: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     117: putstatic     #101                // Field ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     120: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     123: dup
+     124: ldc           #102                // String ARMOUR_LEGGINGS
+     126: bipush        9
+     128: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     131: putstatic     #104                // Field ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     134: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     137: dup
+     138: ldc           #105                // String ARMOUR_CHESTPLATE
+     140: bipush        10
+     142: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     145: putstatic     #107                // Field ARMOUR_CHESTPLATE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     148: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     151: dup
+     152: ldc           #108                // String ARMOUR_HELMET
+     154: bipush        11
+     156: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     159: putstatic     #110                // Field ARMOUR_HELMET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     162: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     165: dup
+     166: ldc           #111                // String SWORD
+     168: bipush        12
+     170: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     173: putstatic     #113                // Field SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     176: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     179: dup
+     180: ldc           #114                // String PICKAXE
+     182: bipush        13
+     184: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     187: putstatic     #116                // Field PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     190: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     193: dup
+     194: ldc           #117                // String AXE
+     196: bipush        14
+     198: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     201: putstatic     #119                // Field AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     204: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     207: dup
+     208: ldc           #120                // String SHEARS
+     210: bipush        15
+     212: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     215: putstatic     #122                // Field SHEARS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     218: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     221: dup
+     222: ldc           #123                // String STICK
+     224: bipush        16
+     226: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     229: putstatic     #125                // Field STICK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     232: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     235: dup
+     236: ldc           #126                // String FOOD
+     238: bipush        17
+     240: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     243: putstatic     #128                // Field FOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     246: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     249: dup
+     250: ldc           #129                // String BOW
+     252: bipush        18
+     254: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     257: putstatic     #131                // Field BOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     260: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     263: dup
+     264: ldc           #132                // String ARROW
+     266: bipush        19
+     268: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     271: putstatic     #134                // Field ARROW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     274: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     277: dup
+     278: ldc           #135                // String FIREBALL
+     280: bipush        20
+     282: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     285: putstatic     #137                // Field FIREBALL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     288: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     291: dup
+     292: ldc           #138                // String EMERALD
+     294: bipush        21
+     296: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     299: putstatic     #140                // Field EMERALD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     302: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     305: dup
+     306: ldc           #141                // String DIAMOND
+     308: bipush        22
+     310: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     313: putstatic     #143                // Field DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     316: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     319: dup
+     320: ldc           #144                // String IRON_INGOT
+     322: bipush        23
+     324: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     327: putstatic     #146                // Field IRON_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     330: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     333: dup
+     334: ldc           #147                // String GOLD_INGOT
+     336: bipush        24
+     338: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     341: putstatic     #149                // Field GOLD_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     344: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     347: dup
+     348: ldc           #150                // String BUCKET
+     350: bipush        25
+     352: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     355: putstatic     #152                // Field BUCKET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     358: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     361: dup
+     362: ldc           #153                // String COMPASS
+     364: bipush        26
+     366: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     369: putstatic     #155                // Field COMPASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     372: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     375: dup
+     376: ldc           #156                // String BRIDGE_EGG
+     378: bipush        27
+     380: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     383: putstatic     #158                // Field BRIDGE_EGG:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     386: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     389: dup
+     390: ldc           #159                // String PEARL
+     392: bipush        28
+     394: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     397: putstatic     #161                // Field PEARL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     400: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     403: dup
+     404: ldc           #162                // String SPONGE
+     406: bipush        29
+     408: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     411: putstatic     #164                // Field SPONGE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     414: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     417: dup
+     418: ldc           #165                // String TNT
+     420: bipush        30
+     422: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     425: putstatic     #167                // Field TNT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     428: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     431: dup
+     432: ldc           #168                // String POTION_SPEED
+     434: bipush        31
+     436: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     439: putstatic     #170                // Field POTION_SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     442: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     445: dup
+     446: ldc           #171                // String POTION_HEAL
+     448: bipush        32
+     450: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     453: putstatic     #173                // Field POTION_HEAL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     456: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     459: dup
+     460: ldc           #174                // String POTION_REGENERATION
+     462: bipush        33
+     464: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     467: putstatic     #176                // Field POTION_REGENERATION:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     470: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     473: dup
+     474: ldc           #177                // String POTION_STRENGTH
+     476: bipush        34
+     478: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     481: putstatic     #179                // Field POTION_STRENGTH:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     484: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     487: dup
+     488: ldc           #180                // String POTION_JUMP
+     490: bipush        35
+     492: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     495: putstatic     #182                // Field POTION_JUMP:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     498: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     501: dup
+     502: ldc           #183                // String POTION_EMPTY
+     504: bipush        36
+     506: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     509: putstatic     #185                // Field POTION_EMPTY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     512: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     515: dup
+     516: ldc           #186                // String IGNORE
+     518: bipush        37
+     520: invokespecial #75                 // Method "<init>":(Ljava/lang/String;I)V
+     523: putstatic     #188                // Field IGNORE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     526: bipush        38
+     528: anewarray     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType
+     531: dup
+     532: iconst_0
+     533: getstatic     #77                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     536: aastore
+     537: dup
+     538: iconst_1
+     539: getstatic     #80                 // Field BLOCK_WOOL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     542: aastore
+     543: dup
+     544: iconst_2
+     545: getstatic     #83                 // Field BLOCK_CLAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     548: aastore
+     549: dup
+     550: iconst_3
+     551: getstatic     #86                 // Field BLOCK_WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     554: aastore
+     555: dup
+     556: iconst_4
+     557: getstatic     #89                 // Field BLOCK_ENDSTONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     560: aastore
+     561: dup
+     562: iconst_5
+     563: getstatic     #92                 // Field BLOCK_GLASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     566: aastore
+     567: dup
+     568: bipush        6
+     570: getstatic     #95                 // Field BLOCK_LADDER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     573: aastore
+     574: dup
+     575: bipush        7
+     577: getstatic     #98                 // Field BLOCK_OBSIDIAN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     580: aastore
+     581: dup
+     582: bipush        8
+     584: getstatic     #101                // Field ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     587: aastore
+     588: dup
+     589: bipush        9
+     591: getstatic     #104                // Field ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     594: aastore
+     595: dup
+     596: bipush        10
+     598: getstatic     #107                // Field ARMOUR_CHESTPLATE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     601: aastore
+     602: dup
+     603: bipush        11
+     605: getstatic     #110                // Field ARMOUR_HELMET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     608: aastore
+     609: dup
+     610: bipush        12
+     612: getstatic     #113                // Field SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     615: aastore
+     616: dup
+     617: bipush        13
+     619: getstatic     #116                // Field PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     622: aastore
+     623: dup
+     624: bipush        14
+     626: getstatic     #119                // Field AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     629: aastore
+     630: dup
+     631: bipush        15
+     633: getstatic     #122                // Field SHEARS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     636: aastore
+     637: dup
+     638: bipush        16
+     640: getstatic     #125                // Field STICK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     643: aastore
+     644: dup
+     645: bipush        17
+     647: getstatic     #128                // Field FOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     650: aastore
+     651: dup
+     652: bipush        18
+     654: getstatic     #131                // Field BOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     657: aastore
+     658: dup
+     659: bipush        19
+     661: getstatic     #134                // Field ARROW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     664: aastore
+     665: dup
+     666: bipush        20
+     668: getstatic     #137                // Field FIREBALL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     671: aastore
+     672: dup
+     673: bipush        21
+     675: getstatic     #140                // Field EMERALD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     678: aastore
+     679: dup
+     680: bipush        22
+     682: getstatic     #143                // Field DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     685: aastore
+     686: dup
+     687: bipush        23
+     689: getstatic     #146                // Field IRON_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     692: aastore
+     693: dup
+     694: bipush        24
+     696: getstatic     #149                // Field GOLD_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     699: aastore
+     700: dup
+     701: bipush        25
+     703: getstatic     #152                // Field BUCKET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     706: aastore
+     707: dup
+     708: bipush        26
+     710: getstatic     #155                // Field COMPASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     713: aastore
+     714: dup
+     715: bipush        27
+     717: getstatic     #158                // Field BRIDGE_EGG:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     720: aastore
+     721: dup
+     722: bipush        28
+     724: getstatic     #161                // Field PEARL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     727: aastore
+     728: dup
+     729: bipush        29
+     731: getstatic     #164                // Field SPONGE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     734: aastore
+     735: dup
+     736: bipush        30
+     738: getstatic     #167                // Field TNT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     741: aastore
+     742: dup
+     743: bipush        31
+     745: getstatic     #170                // Field POTION_SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     748: aastore
+     749: dup
+     750: bipush        32
+     752: getstatic     #173                // Field POTION_HEAL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     755: aastore
+     756: dup
+     757: bipush        33
+     759: getstatic     #176                // Field POTION_REGENERATION:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     762: aastore
+     763: dup
+     764: bipush        34
+     766: getstatic     #179                // Field POTION_STRENGTH:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     769: aastore
+     770: dup
+     771: bipush        35
+     773: getstatic     #182                // Field POTION_JUMP:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     776: aastore
+     777: dup
+     778: bipush        36
+     780: getstatic     #185                // Field POTION_EMPTY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     783: aastore
+     784: dup
+     785: bipush        37
+     787: getstatic     #188                // Field IGNORE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     790: aastore
+     791: putstatic     #54                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     794: return
+}

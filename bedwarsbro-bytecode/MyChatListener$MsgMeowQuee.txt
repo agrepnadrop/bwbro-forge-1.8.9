@@ -1,0 +1,23 @@
+Compiled from "MyChatListener.java"
+public class com.dimchig.bedwarsbro.MyChatListener$MsgMeowQuee {
+  public java.lang.String text;
+
+  public long time;
+
+  public boolean isInGameOnly;
+
+  public com.dimchig.bedwarsbro.MyChatListener$MsgMeowQuee(java.lang.String, long, boolean);
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #21                 // Field text:Ljava/lang/String;
+       9: aload_0
+      10: lload_2
+      11: putfield      #23                 // Field time:J
+      14: aload_0
+      15: iload         4
+      17: putfield      #25                 // Field isInGameOnly:Z
+      20: return
+}

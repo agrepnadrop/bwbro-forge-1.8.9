@@ -1,0 +1,718 @@
+Compiled from "HintsBaseRadar.java"
+public class com.dimchig.bedwarsbro.stuff.HintsBaseRadar {
+  public static int RADAR_RANGE_1;
+
+  public static int RADAR_RANGE_2;
+
+  public static int basePosX;
+
+  public static int basePosY;
+
+  public static int basePosZ;
+
+  public static java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsBaseRadar$RadarAlert> alerts;
+
+  public static com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR mod_team_color;
+
+  public static int RADAR_TIME_TRESHOLD;
+
+  public static java.lang.String prefix;
+
+  public static boolean GAME_isBedBroken;
+
+  public static java.util.List<com.dimchig.bedwarsbro.CustomScoreboard$BedwarsTeam> game_bw_teams;
+
+  public static long time_last_message_sent_for_team;
+
+  public com.dimchig.bedwarsbro.stuff.HintsBaseRadar();
+    Code:
+       0: aload_0
+       1: invokespecial #54                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void setBase(int, int, int);
+    Code:
+       0: aload_0
+       1: pop
+       2: iload_1
+       3: putstatic     #60                 // Field basePosX:I
+       6: aload_0
+       7: pop
+       8: iload_2
+       9: putstatic     #62                 // Field basePosY:I
+      12: aload_0
+      13: pop
+      14: iload_3
+      15: putstatic     #64                 // Field basePosZ:I
+      18: new           #66                 // class java/util/ArrayList
+      21: dup
+      22: invokespecial #67                 // Method java/util/ArrayList."<init>":()V
+      25: putstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+      28: new           #66                 // class java/util/ArrayList
+      31: dup
+      32: invokespecial #67                 // Method java/util/ArrayList."<init>":()V
+      35: putstatic     #71                 // Field game_bw_teams:Ljava/util/List;
+      38: getstatic     #74                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      41: putstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      44: iconst_0
+      45: putstatic     #78                 // Field GAME_isBedBroken:Z
+      48: invokestatic  #81                 // Method recognizeTeamColor:()V
+      51: return
+
+  public void updateBooleans();
+    Code:
+       0: getstatic     #89                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_RANGE_FIRST:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #93                 // Method com/dimchig/bedwarsbro/Main.getConfigInt:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)I
+       6: putstatic     #95                 // Field RADAR_RANGE_1:I
+       9: getstatic     #98                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_RANGE_SECOND:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      12: invokestatic  #93                 // Method com/dimchig/bedwarsbro/Main.getConfigInt:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)I
+      15: putstatic     #100                // Field RADAR_RANGE_2:I
+      18: return
+
+  public static void recognizeTeamColor();
+    Code:
+       0: invokestatic  #104                // Method com/dimchig/bedwarsbro/CustomScoreboard.readBedwarsGame:()Ljava/util/List;
+       3: astore_0
+       4: aload_0
+       5: putstatic     #71                 // Field game_bw_teams:Ljava/util/List;
+       8: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      11: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      14: invokestatic  #120                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      17: putstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      20: getstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      23: getstatic     #74                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      26: if_acmpne     53
+      29: new           #122                // class java/lang/StringBuilder
+      32: dup
+      33: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+      36: getstatic     #125                // Field prefix:Ljava/lang/String;
+      39: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      42: ldc           #131                // String &c?? ??????? ?????????? ???? ????? ???????!
+      44: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      47: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      50: invokestatic  #141                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      53: return
+
+  public static void checkBedState();
+    Code:
+       0: getstatic     #78                 // Field GAME_isBedBroken:Z
+       3: iconst_1
+       4: if_icmpne     8
+       7: return
+       8: invokestatic  #104                // Method com/dimchig/bedwarsbro/CustomScoreboard.readBedwarsGame:()Ljava/util/List;
+      11: astore_0
+      12: aload_0
+      13: invokeinterface #149,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      18: astore_1
+      19: aload_1
+      20: invokeinterface #155,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      25: ifeq          109
+      28: aload_1
+      29: invokeinterface #159,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      34: checkcast     #15                 // class com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam
+      37: astore_2
+      38: aload_2
+      39: getfield      #162                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      42: getstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      45: if_acmpne     106
+      48: aload_2
+      49: getfield      #166                // Field com/dimchig/bedwarsbro/CustomScoreboard$BedwarsTeam.state:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      52: getstatic     #169                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE.BED_ALIVE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_STATE;
+      55: if_acmpeq     106
+      58: iconst_1
+      59: putstatic     #78                 // Field GAME_isBedBroken:Z
+      62: new           #122                // class java/lang/StringBuilder
+      65: dup
+      66: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+      69: getstatic     #125                // Field prefix:Ljava/lang/String;
+      72: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      75: ldc           #171                // String &c??????? ???????!
+      77: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      80: getstatic     #174                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RADAR_PLAYERS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      83: invokestatic  #178                // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+      86: ifeq          94
+      89: ldc           #180                // String  ????? ?????????? ? ????? &l???????&c!
+      91: goto          96
+      94: ldc           #182                // String
+      96: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      99: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     102: invokestatic  #141                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     105: return
+     106: goto          19
+     109: return
+
+  public static void scan(java.util.ArrayList<com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer>, boolean, boolean);
+    Code:
+       0: getstatic     #60                 // Field basePosX:I
+       3: ldc           #189                // int -99999
+       5: if_icmpeq     14
+       8: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+      11: ifnonnull     15
+      14: return
+      15: iconst_1
+      16: istore_3
+      17: getstatic     #78                 // Field GAME_isBedBroken:Z
+      20: iconst_1
+      21: if_icmpne     26
+      24: iconst_0
+      25: istore_3
+      26: iload_3
+      27: ifeq          35
+      30: iload_1
+      31: ifne          35
+      34: return
+      35: iload_3
+      36: ifne          44
+      39: iload_2
+      40: ifne          44
+      43: return
+      44: getstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      47: getstatic     #74                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      50: if_acmpne     75
+      53: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      56: getfield      #193                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      59: invokevirtual #199                // Method net/minecraft/client/multiplayer/WorldClient.func_82737_E:()J
+      62: ldc2_w        #200                // long 50l
+      65: lrem
+      66: lconst_0
+      67: lcmp
+      68: ifne          74
+      71: invokestatic  #81                 // Method recognizeTeamColor:()V
+      74: return
+      75: new           #203                // class java/util/Date
+      78: dup
+      79: invokespecial #204                // Method java/util/Date."<init>":()V
+      82: invokevirtual #207                // Method java/util/Date.getTime:()J
+      85: getstatic     #210                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_start_time:J
+      88: lsub
+      89: ldc2_w        #211                // long 3000l
+      92: lcmp
+      93: ifge          97
+      96: return
+      97: iload_3
+      98: ifeq          120
+     101: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     104: getfield      #193                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     107: getfield      #216                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     110: iconst_5
+     111: invokevirtual #222                // Method java/util/Random.nextInt:(I)I
+     114: ifne          120
+     117: invokestatic  #224                // Method checkBedState:()V
+     120: aload_0
+     121: invokevirtual #225                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     124: astore        4
+     126: aload         4
+     128: invokeinterface #155,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     133: ifeq          426
+     136: aload         4
+     138: invokeinterface #159,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     143: checkcast     #18                 // class com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer
+     146: astore        5
+     148: iconst_1
+     149: istore        6
+     151: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+     154: invokevirtual #225                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     157: astore        7
+     159: aload         7
+     161: invokeinterface #155,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     166: ifeq          239
+     169: aload         7
+     171: invokeinterface #159,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     176: checkcast     #7                  // class com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert
+     179: astore        8
+     181: aload         8
+     183: getfield      #229                // Field com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.player:Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;
+     186: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     189: aload         5
+     191: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     194: if_acmpne     236
+     197: aload         5
+     199: getfield      #236                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.distToPlayer:D
+     202: aload         8
+     204: getfield      #229                // Field com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.player:Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;
+     207: getfield      #236                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.distToPlayer:D
+     210: dcmpg
+     211: ifgt          236
+     214: aload         5
+     216: getfield      #239                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.name:Ljava/lang/String;
+     219: aload         8
+     221: getfield      #229                // Field com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.player:Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;
+     224: getfield      #239                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.name:Ljava/lang/String;
+     227: invokevirtual #243                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     230: ifne          236
+     233: iinc          6, 1
+     236: goto          159
+     239: ldc           #244                // int 99999
+     241: istore        7
+     243: iload_3
+     244: ifeq          289
+     247: aload         5
+     249: getfield      #247                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posX:D
+     252: getstatic     #60                 // Field basePosX:I
+     255: i2d
+     256: dsub
+     257: ldc2_w        #248                // double 2.0d
+     260: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+     263: aload         5
+     265: getfield      #258                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posZ:D
+     268: getstatic     #64                 // Field basePosZ:I
+     271: i2d
+     272: dsub
+     273: ldc2_w        #248                // double 2.0d
+     276: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+     279: dadd
+     280: invokestatic  #262                // Method java/lang/Math.sqrt:(D)D
+     283: d2i
+     284: istore        7
+     286: goto          338
+     289: aload         5
+     291: getfield      #247                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posX:D
+     294: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     297: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     300: getfield      #267                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+     303: dsub
+     304: ldc2_w        #248                // double 2.0d
+     307: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+     310: aload         5
+     312: getfield      #258                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posZ:D
+     315: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     318: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     321: getfield      #270                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     324: dsub
+     325: ldc2_w        #248                // double 2.0d
+     328: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+     331: dadd
+     332: invokestatic  #262                // Method java/lang/Math.sqrt:(D)D
+     335: d2i
+     336: istore        7
+     338: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     341: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     344: ifnonnull     348
+     347: return
+     348: iload_3
+     349: ifeq          365
+     352: aload         5
+     354: getfield      #273                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posY:D
+     357: getstatic     #62                 // Field basePosY:I
+     360: i2d
+     361: dsub
+     362: goto          380
+     365: aload         5
+     367: getfield      #273                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posY:D
+     370: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     373: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     376: getfield      #276                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+     379: dsub
+     380: dstore        8
+     382: iload         7
+     384: getstatic     #95                 // Field RADAR_RANGE_1:I
+     387: if_icmpge     404
+     390: aload         5
+     392: dload         8
+     394: iconst_1
+     395: iload         6
+     397: iload_3
+     398: invokestatic  #280                // Method alertPlayerRange:(Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;DIIZ)V
+     401: goto          423
+     404: iload         7
+     406: getstatic     #100                // Field RADAR_RANGE_2:I
+     409: if_icmpge     423
+     412: aload         5
+     414: dload         8
+     416: iconst_2
+     417: iload         6
+     419: iload_3
+     420: invokestatic  #280                // Method alertPlayerRange:(Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;DIIZ)V
+     423: goto          126
+     426: return
+
+  public static void alertPlayerRange(com.dimchig.bedwarsbro.stuff.HintsPlayerScanner$BWPlayer, double, int, int, boolean);
+    Code:
+       0: getstatic     #293                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+       3: ldc_w         #295                // String ?????????? ??
+       6: invokevirtual #301                // Method com/dimchig/bedwarsbro/stuff/ShopManager.findItemInInventory:(Ljava/lang/String;)I
+       9: iconst_m1
+      10: if_icmpeq     14
+      13: return
+      14: aload_0
+      15: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      18: getstatic     #74                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      21: if_acmpeq     34
+      24: aload_0
+      25: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      28: getstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      31: if_acmpne     35
+      34: return
+      35: getstatic     #62                 // Field basePosY:I
+      38: i2d
+      39: aload_0
+      40: getfield      #273                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.posY:D
+      43: dsub
+      44: ldc2_w        #302                // double 5.0d
+      47: dcmpl
+      48: iflt          52
+      51: return
+      52: iconst_0
+      53: istore        6
+      55: iload         6
+      57: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+      60: invokevirtual #307                // Method java/util/ArrayList.size:()I
+      63: if_icmpge     172
+      66: iload         6
+      68: iflt          172
+      71: iload         6
+      73: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+      76: invokevirtual #307                // Method java/util/ArrayList.size:()I
+      79: if_icmplt     85
+      82: goto          172
+      85: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+      88: iload         6
+      90: invokevirtual #311                // Method java/util/ArrayList.get:(I)Ljava/lang/Object;
+      93: checkcast     #7                  // class com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert
+      96: astore        7
+      98: aload         7
+     100: invokevirtual #314                // Method com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.getTimePassed:()J
+     103: getstatic     #316                // Field RADAR_TIME_TRESHOLD:I
+     106: i2l
+     107: lcmp
+     108: ifle          126
+     111: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+     114: aload         7
+     116: invokevirtual #319                // Method java/util/ArrayList.remove:(Ljava/lang/Object;)Z
+     119: pop
+     120: iconst_0
+     121: istore        6
+     123: goto          166
+     126: aload         7
+     128: getfield      #229                // Field com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.player:Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;
+     131: getfield      #239                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.name:Ljava/lang/String;
+     134: aload_0
+     135: getfield      #239                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.name:Ljava/lang/String;
+     138: invokevirtual #243                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     141: ifeq          166
+     144: aload         7
+     146: getfield      #322                // Field com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert.range_id:I
+     149: iload_3
+     150: if_icmpgt     154
+     153: return
+     154: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+     157: aload         7
+     159: invokevirtual #319                // Method java/util/ArrayList.remove:(Ljava/lang/Object;)Z
+     162: pop
+     163: iinc          6, -1
+     166: iinc          6, 1
+     169: goto          55
+     172: new           #7                  // class com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert
+     175: dup
+     176: aload_0
+     177: dload_1
+     178: iload_3
+     179: invokespecial #325                // Method com/dimchig/bedwarsbro/stuff/HintsBaseRadar$RadarAlert."<init>":(Lcom/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer;DI)V
+     182: astore        6
+     184: getstatic     #69                 // Field alerts:Ljava/util/ArrayList;
+     187: aload         6
+     189: invokevirtual #328                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     192: pop
+     193: ldc           #182                // String
+     195: astore        7
+     197: aload_0
+     198: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     201: invokestatic  #332                // Method com/dimchig/bedwarsbro/CustomScoreboard.getCodeByTeamColor:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/lang/String;
+     204: astore        8
+     206: aload_0
+     207: getfield      #232                // Field com/dimchig/bedwarsbro/stuff/HintsPlayerScanner$BWPlayer.team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     210: invokestatic  #335                // Method com/dimchig/bedwarsbro/CustomScoreboard.getTeamNameSinglePlayerByTeamColor:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/lang/String;
+     213: astore        9
+     215: dload_1
+     216: dstore        10
+     218: iload_3
+     219: iconst_1
+     220: if_icmpne     320
+     223: dload         10
+     225: ldc2_w        #302                // double 5.0d
+     228: dcmpl
+     229: ifle          269
+     232: new           #122                // class java/lang/StringBuilder
+     235: dup
+     236: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     239: aload         7
+     241: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     244: iload         5
+     246: ifeq          255
+     249: ldc_w         #337                // String &c?????? ????
+     252: goto          258
+     255: ldc_w         #339                // String &c??????
+     258: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     261: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     264: astore        7
+     266: goto          303
+     269: new           #122                // class java/lang/StringBuilder
+     272: dup
+     273: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     276: aload         7
+     278: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     281: iload         5
+     283: ifeq          292
+     286: ldc_w         #341                // String &c??? ??????
+     289: goto          295
+     292: ldc_w         #343                // String &c?????
+     295: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     298: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     301: astore        7
+     303: getstatic     #346                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_RADAR_CLOSE:Ljava/lang/String;
+     306: invokestatic  #349                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     309: getstatic     #353                // Field com/dimchig/bedwarsbro/Main.guiRadarIcon:Lcom/dimchig/bedwarsbro/gui/GuiRadarIcon;
+     312: iload         5
+     314: invokevirtual #359                // Method com/dimchig/bedwarsbro/gui/GuiRadarIcon.show:(Z)V
+     317: goto          411
+     320: iload_3
+     321: iconst_2
+     322: if_icmpne     411
+     325: dload         10
+     327: ldc2_w        #360                // double 7.0d
+     330: dcmpl
+     331: ifle          371
+     334: new           #122                // class java/lang/StringBuilder
+     337: dup
+     338: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     341: aload         7
+     343: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     346: iload         5
+     348: ifeq          357
+     351: ldc_w         #363                // String &e??? ?????? ?????
+     354: goto          360
+     357: ldc_w         #365                // String &e??????
+     360: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     363: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     366: astore        7
+     368: goto          405
+     371: new           #122                // class java/lang/StringBuilder
+     374: dup
+     375: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     378: aload         7
+     380: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     383: iload         5
+     385: ifeq          394
+     388: ldc_w         #367                // String &e??? ?????
+     391: goto          397
+     394: ldc_w         #369                // String &e?????
+     397: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     400: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     403: astore        7
+     405: getstatic     #372                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_RADAR_FAR:Ljava/lang/String;
+     408: invokestatic  #349                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     411: new           #122                // class java/lang/StringBuilder
+     414: dup
+     415: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     418: aload         7
+     420: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     423: ldc_w         #374                // String &
+     426: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     429: aload         8
+     431: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     434: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     437: astore        7
+     439: iload         4
+     441: iconst_1
+     442: if_icmple     479
+     445: new           #122                // class java/lang/StringBuilder
+     448: dup
+     449: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     452: aload         7
+     454: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     457: ldc_w         #376                // String
+     460: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     463: iload         4
+     465: invokevirtual #379                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     468: ldc_w         #381                // String -?
+     471: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     474: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     477: astore        7
+     479: new           #122                // class java/lang/StringBuilder
+     482: dup
+     483: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     486: aload         7
+     488: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     491: ldc_w         #376                // String
+     494: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     497: aload         9
+     499: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     502: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     505: astore        7
+     507: invokestatic  #386                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isRadarChatMessage:()Z
+     510: ifeq          585
+     513: iload         5
+     515: ifeq          585
+     518: new           #203                // class java/util/Date
+     521: dup
+     522: invokespecial #204                // Method java/util/Date."<init>":()V
+     525: invokevirtual #207                // Method java/util/Date.getTime:()J
+     528: getstatic     #388                // Field time_last_message_sent_for_team:J
+     531: lsub
+     532: getstatic     #391                // Field com/dimchig/bedwarsbro/Main.ANTIMUT_DELAY:I
+     535: i2l
+     536: lcmp
+     537: ifle          585
+     540: new           #203                // class java/util/Date
+     543: dup
+     544: invokespecial #204                // Method java/util/Date."<init>":()V
+     547: invokevirtual #207                // Method java/util/Date.getTime:()J
+     550: putstatic     #388                // Field time_last_message_sent_for_team:J
+     553: aload         7
+     555: astore        12
+     557: aload         7
+     559: astore        13
+     561: invokestatic  #394                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBedwarsMeowColorsActive:()Z
+     564: ifne          574
+     567: aload         12
+     569: invokestatic  #400                // Method com/dimchig/bedwarsbro/ColorCodesManager.removeColorCodes:(Ljava/lang/String;)Ljava/lang/String;
+     572: astore        12
+     574: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     577: getfield      #114                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     580: aload         12
+     582: invokevirtual #403                // Method net/minecraft/client/entity/EntityPlayerSP.func_71165_d:(Ljava/lang/String;)V
+     585: new           #122                // class java/lang/StringBuilder
+     588: dup
+     589: invokespecial #123                // Method java/lang/StringBuilder."<init>":()V
+     592: getstatic     #125                // Field prefix:Ljava/lang/String;
+     595: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     598: aload         7
+     600: invokevirtual #129                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     603: invokevirtual #135                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     606: invokestatic  #141                // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     609: return
+
+  public static void visualizeZone();
+    Code:
+       0: bipush        8
+       2: getstatic     #418                // Field net/minecraft/item/EnumDyeColor.RED:Lnet/minecraft/item/EnumDyeColor;
+       5: invokestatic  #422                // Method drawZone:(ILnet/minecraft/item/EnumDyeColor;)V
+       8: bipush        20
+      10: getstatic     #425                // Field net/minecraft/item/EnumDyeColor.YELLOW:Lnet/minecraft/item/EnumDyeColor;
+      13: invokestatic  #422                // Method drawZone:(ILnet/minecraft/item/EnumDyeColor;)V
+      16: bipush        35
+      18: getstatic     #428                // Field net/minecraft/item/EnumDyeColor.GREEN:Lnet/minecraft/item/EnumDyeColor;
+      21: invokestatic  #422                // Method drawZone:(ILnet/minecraft/item/EnumDyeColor;)V
+      24: return
+
+  public static void drawZone(int, net.minecraft.item.EnumDyeColor);
+    Code:
+       0: iconst_2
+       1: istore_2
+       2: iload_2
+       3: iconst_2
+       4: if_icmpgt     197
+       7: iload_0
+       8: ineg
+       9: iconst_2
+      10: imul
+      11: istore_3
+      12: iload_3
+      13: iload_0
+      14: iconst_2
+      15: imul
+      16: if_icmpge     191
+      19: iload_0
+      20: ineg
+      21: iconst_2
+      22: imul
+      23: istore        4
+      25: iload         4
+      27: iload_0
+      28: iconst_2
+      29: imul
+      30: if_icmpge     185
+      33: getstatic     #60                 // Field basePosX:I
+      36: iload_3
+      37: iadd
+      38: istore        5
+      40: getstatic     #62                 // Field basePosY:I
+      43: iload_2
+      44: iadd
+      45: istore        6
+      47: getstatic     #64                 // Field basePosZ:I
+      50: iload         4
+      52: iadd
+      53: istore        7
+      55: iload         5
+      57: getstatic     #60                 // Field basePosX:I
+      60: isub
+      61: i2d
+      62: ldc2_w        #248                // double 2.0d
+      65: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+      68: iload         7
+      70: getstatic     #64                 // Field basePosZ:I
+      73: isub
+      74: i2d
+      75: ldc2_w        #248                // double 2.0d
+      78: invokestatic  #255                // Method java/lang/Math.pow:(DD)D
+      81: dadd
+      82: invokestatic  #262                // Method java/lang/Math.sqrt:(D)D
+      85: d2i
+      86: istore        8
+      88: iload         8
+      90: iload_0
+      91: if_icmpne     179
+      94: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      97: getfield      #193                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     100: new           #430                // class net/minecraft/util/BlockPos
+     103: dup
+     104: iload         5
+     106: iload         6
+     108: iload         7
+     110: invokespecial #432                // Method net/minecraft/util/BlockPos."<init>":(III)V
+     113: invokevirtual #436                // Method net/minecraft/client/multiplayer/WorldClient.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+     116: invokeinterface #442,  1          // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     121: astore        9
+     123: aload         9
+     125: invokevirtual #447                // Method net/minecraft/block/Block.func_149732_F:()Ljava/lang/String;
+     128: ldc_w         #449                // String air
+     131: invokevirtual #453                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     134: ifeq          179
+     137: invokestatic  #110                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     140: getfield      #193                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     143: new           #430                // class net/minecraft/util/BlockPos
+     146: dup
+     147: iload         5
+     149: iload         6
+     151: iload         7
+     153: invokespecial #432                // Method net/minecraft/util/BlockPos."<init>":(III)V
+     156: getstatic     #459                // Field net/minecraft/init/Blocks.field_150399_cn:Lnet/minecraft/block/BlockStainedGlass;
+     159: invokevirtual #465                // Method net/minecraft/block/BlockStainedGlass.func_176223_P:()Lnet/minecraft/block/state/IBlockState;
+     162: getstatic     #459                // Field net/minecraft/init/Blocks.field_150399_cn:Lnet/minecraft/block/BlockStainedGlass;
+     165: pop
+     166: getstatic     #469                // Field net/minecraft/block/BlockStainedGlass.field_176547_a:Lnet/minecraft/block/properties/PropertyEnum;
+     169: aload_1
+     170: invokeinterface #473,  3          // InterfaceMethod net/minecraft/block/state/IBlockState.func_177226_a:(Lnet/minecraft/block/properties/IProperty;Ljava/lang/Comparable;)Lnet/minecraft/block/state/IBlockState;
+     175: invokevirtual #477                // Method net/minecraft/client/multiplayer/WorldClient.func_175656_a:(Lnet/minecraft/util/BlockPos;Lnet/minecraft/block/state/IBlockState;)Z
+     178: pop
+     179: iinc          4, 1
+     182: goto          25
+     185: iinc          3, 1
+     188: goto          12
+     191: iinc          2, 1
+     194: goto          2
+     197: return
+
+  static {};
+    Code:
+       0: bipush        8
+       2: putstatic     #95                 // Field RADAR_RANGE_1:I
+       5: bipush        20
+       7: putstatic     #100                // Field RADAR_RANGE_2:I
+      10: sipush        -9999
+      13: putstatic     #60                 // Field basePosX:I
+      16: sipush        -9999
+      19: putstatic     #62                 // Field basePosY:I
+      22: sipush        -9999
+      25: putstatic     #64                 // Field basePosZ:I
+      28: getstatic     #74                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.NONE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      31: putstatic     #76                 // Field mod_team_color:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      34: sipush        10000
+      37: putstatic     #316                // Field RADAR_TIME_TRESHOLD:I
+      40: getstatic     #491                // Field com/dimchig/bedwarsbro/MyChatListener.PREFIX_HINT_RADAR:Ljava/lang/String;
+      43: putstatic     #125                // Field prefix:Ljava/lang/String;
+      46: lconst_0
+      47: putstatic     #388                // Field time_last_message_sent_for_team:J
+      50: return
+}

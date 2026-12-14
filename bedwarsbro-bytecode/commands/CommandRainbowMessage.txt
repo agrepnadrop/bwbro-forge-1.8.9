@@ -1,0 +1,457 @@
+Compiled from "CommandRainbowMessage.java"
+public class com.dimchig.bedwarsbro.commands.CommandRainbowMessage extends net.minecraft.command.CommandBase {
+  public static java.lang.String command_text;
+
+  public static java.lang.String[] color_codes;
+
+  public static int MAX_MESSAGE_LENGTH;
+
+  public com.dimchig.bedwarsbro.commands.CommandRainbowMessage(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #21                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: aload_1
+       7: ldc           #23                 // String /
+       9: ldc           #25                 // String
+      11: invokevirtual #31                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      14: putstatic     #33                 // Field command_text:Ljava/lang/String;
+      17: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #33                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #46                 // String Makes message rainbow
+       2: areturn
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: aload_2
+       1: arraylength
+       2: ifgt          11
+       5: ldc           #52                 // String ?????? &e/r &a?????
+       7: invokestatic  #57                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      10: return
+      11: ldc           #25                 // String
+      13: astore_3
+      14: aload_2
+      15: astore        4
+      17: aload         4
+      19: arraylength
+      20: istore        5
+      22: iconst_0
+      23: istore        6
+      25: iload         6
+      27: iload         5
+      29: if_icmpge     70
+      32: aload         4
+      34: iload         6
+      36: aaload
+      37: astore        7
+      39: new           #62                 // class java/lang/StringBuilder
+      42: dup
+      43: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+      46: aload_3
+      47: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      50: aload         7
+      52: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      55: ldc           #69                 // String
+      57: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      60: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      63: astore_3
+      64: iinc          6, 1
+      67: goto          25
+      70: aload_3
+      71: invokevirtual #75                 // Method java/lang/String.trim:()Ljava/lang/String;
+      74: astore_3
+      75: aload_3
+      76: invokevirtual #79                 // Method java/lang/String.length:()I
+      79: ifgt          83
+      82: return
+      83: getstatic     #83                 // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_MESSAGE_GLOBAL:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      86: invokestatic  #87                 // Method com/dimchig/bedwarsbro/Main.getConfigBool:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Z
+      89: istore        4
+      91: aload_3
+      92: ldc           #89                 // String !
+      94: invokevirtual #93                 // Method java/lang/String.startsWith:(Ljava/lang/String;)Z
+      97: ifeq          113
+     100: iconst_1
+     101: istore        4
+     103: aload_3
+     104: iconst_1
+     105: aload_3
+     106: invokevirtual #79                 // Method java/lang/String.length:()I
+     109: invokevirtual #97                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     112: astore_3
+     113: getstatic     #100                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_MESSAGE_MODE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     116: invokestatic  #104                // Method com/dimchig/bedwarsbro/Main.getConfigInt:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)I
+     119: istore        5
+     121: getstatic     #107                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_MESSAGE_REPLACE_CHARS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+     124: invokestatic  #111                // Method com/dimchig/bedwarsbro/Main.getConfigString:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Ljava/lang/String;
+     127: ldc           #113                // String =
+     129: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     132: astore        6
+     134: aload         6
+     136: arraylength
+     137: iconst_2
+     138: if_icmpne     154
+     141: aload_3
+     142: aload         6
+     144: iconst_0
+     145: aaload
+     146: aload         6
+     148: iconst_1
+     149: aaload
+     150: invokevirtual #31                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     153: astore_3
+     154: aload_3
+     155: iconst_1
+     156: iload         5
+     158: invokestatic  #121                // Method generateRainbowMessage:(Ljava/lang/String;II)Ljava/lang/String;
+     161: astore        7
+     163: aload         7
+     165: ifnonnull     174
+     168: ldc           #123                // String &c????????? ??????? ???????!
+     170: invokestatic  #57                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     173: return
+     174: new           #62                 // class java/lang/StringBuilder
+     177: dup
+     178: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     181: ldc           #25                 // String
+     183: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     186: aload         7
+     188: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     191: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     194: astore_3
+     195: getstatic     #127                // Field com/dimchig/bedwarsbro/Main.shopManager:Lcom/dimchig/bedwarsbro/stuff/ShopManager;
+     198: ldc           #129                // String ???? ?????
+     200: invokevirtual #135                // Method com/dimchig/bedwarsbro/stuff/ShopManager.findItemInInventory:(Ljava/lang/String;)I
+     203: iconst_m1
+     204: if_icmpne     232
+     207: iload         4
+     209: ifeq          232
+     212: new           #62                 // class java/lang/StringBuilder
+     215: dup
+     216: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     219: ldc           #89                 // String !
+     221: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     224: aload_3
+     225: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     228: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     231: astore_3
+     232: invokestatic  #141                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     235: getfield      #145                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     238: aload_3
+     239: invokevirtual #150                // Method net/minecraft/client/entity/EntityPlayerSP.func_71165_d:(Ljava/lang/String;)V
+     242: getstatic     #156                // Field java/lang/System.out:Ljava/io/PrintStream;
+     245: aload_3
+     246: invokevirtual #161                // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+     249: return
+
+  private static void readConfigParams();
+    Code:
+       0: getstatic     #175                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_MESSAGE_COLORS:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+       3: invokestatic  #111                // Method com/dimchig/bedwarsbro/Main.getConfigString:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)Ljava/lang/String;
+       6: astore_0
+       7: aload_0
+       8: ldc           #177                // String ,
+      10: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      13: putstatic     #179                // Field color_codes:[Ljava/lang/String;
+      16: aload_0
+      17: ldc           #181                // String +
+      19: invokevirtual #185                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      22: ifeq          112
+      25: aload_0
+      26: ldc           #181                // String +
+      28: invokestatic  #191                // Method java/util/regex/Pattern.quote:(Ljava/lang/String;)Ljava/lang/String;
+      31: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      34: iconst_0
+      35: aaload
+      36: astore_1
+      37: aload_0
+      38: ldc           #181                // String +
+      40: invokestatic  #191                // Method java/util/regex/Pattern.quote:(Ljava/lang/String;)Ljava/lang/String;
+      43: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+      46: iconst_1
+      47: aaload
+      48: astore_2
+      49: aload_1
+      50: invokevirtual #79                 // Method java/lang/String.length:()I
+      53: anewarray     #27                 // class java/lang/String
+      56: putstatic     #179                // Field color_codes:[Ljava/lang/String;
+      59: iconst_0
+      60: istore_3
+      61: iload_3
+      62: aload_1
+      63: invokevirtual #79                 // Method java/lang/String.length:()I
+      66: if_icmpge     102
+      69: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+      72: iload_3
+      73: new           #62                 // class java/lang/StringBuilder
+      76: dup
+      77: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+      80: aload_1
+      81: iload_3
+      82: invokevirtual #195                // Method java/lang/String.charAt:(I)C
+      85: invokevirtual #198                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+      88: aload_2
+      89: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      92: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      95: aastore
+      96: iinc          3, 1
+      99: goto          61
+     102: goto          130
+     105: astore_1
+     106: ldc           #200                // String &c?????? ?????? ? ???????! &7(&e/bwbro&7)
+     108: invokestatic  #57                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     111: return
+     112: aload_0
+     113: ldc           #177                // String ,
+     115: invokevirtual #185                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     118: ifne          130
+     121: aload_0
+     122: ldc           #25                 // String
+     124: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     127: putstatic     #179                // Field color_codes:[Ljava/lang/String;
+     130: aload_0
+     131: invokevirtual #79                 // Method java/lang/String.length:()I
+     134: ifeq          144
+     137: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     140: arraylength
+     141: ifgt          150
+     144: ldc           #202                // String &c?????? ????? ? ???????! &7(&e/bwbro&7)
+     146: invokestatic  #57                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     149: return
+     150: return
+    Exception table:
+       from    to  target type
+          25   102   105   Class java/lang/Exception
+
+  public static java.lang.String generateRainbowMessage(java.lang.String, int, int);
+    Code:
+       0: invokestatic  #210                // Method readConfigParams:()V
+       3: iload_1
+       4: getstatic     #212                // Field MAX_MESSAGE_LENGTH:I
+       7: if_icmple     12
+      10: aconst_null
+      11: areturn
+      12: iload_2
+      13: iconst_m1
+      14: if_icmpne     24
+      17: getstatic     #100                // Field com/dimchig/bedwarsbro/Main$CONFIG_MSG.RAINBOW_MESSAGE_MODE:Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;
+      20: invokestatic  #104                // Method com/dimchig/bedwarsbro/Main.getConfigInt:(Lcom/dimchig/bedwarsbro/Main$CONFIG_MSG;)I
+      23: istore_2
+      24: aload_0
+      25: ldc           #214                // String ?
+      27: ldc           #216                // String ?
+      29: invokevirtual #31                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      32: astore_0
+      33: ldc           #25                 // String
+      35: astore_3
+      36: iload_1
+      37: invokestatic  #222                // Method com/google/common/base/Splitter.fixedLength:(I)Lcom/google/common/base/Splitter;
+      40: aload_0
+      41: invokevirtual #225                // Method com/google/common/base/Splitter.split:(Ljava/lang/CharSequence;)Ljava/lang/Iterable;
+      44: astore        4
+      46: iload_2
+      47: iconst_1
+      48: if_icmpne     62
+      51: ldc           #69                 // String
+      53: invokestatic  #229                // Method com/google/common/base/Splitter.on:(Ljava/lang/String;)Lcom/google/common/base/Splitter;
+      56: aload_0
+      57: invokevirtual #225                // Method com/google/common/base/Splitter.split:(Ljava/lang/CharSequence;)Ljava/lang/Iterable;
+      60: astore        4
+      62: iconst_m1
+      63: istore        5
+      65: aload         4
+      67: invokeinterface #235,  1          // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+      72: astore        6
+      74: aload         6
+      76: invokeinterface #241,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      81: ifeq          301
+      84: aload         6
+      86: invokeinterface #245,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      91: checkcast     #27                 // class java/lang/String
+      94: astore        7
+      96: aload         7
+      98: astore        8
+     100: iload_2
+     101: iconst_1
+     102: if_icmpne     125
+     105: new           #62                 // class java/lang/StringBuilder
+     108: dup
+     109: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     112: aload_3
+     113: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     116: ldc           #247                // String &0
+     118: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     121: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     124: astore_3
+     125: iload         5
+     127: iconst_1
+     128: iadd
+     129: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     132: arraylength
+     133: irem
+     134: istore        5
+     136: ldc           #25                 // String
+     138: astore        9
+     140: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     143: iload         5
+     145: aaload
+     146: ldc           #25                 // String
+     148: invokevirtual #117                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+     151: astore        10
+     153: aload         10
+     155: arraylength
+     156: istore        11
+     158: iconst_0
+     159: istore        12
+     161: iload         12
+     163: iload         11
+     165: if_icmpge     208
+     168: aload         10
+     170: iload         12
+     172: aaload
+     173: astore        13
+     175: new           #62                 // class java/lang/StringBuilder
+     178: dup
+     179: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     182: aload         9
+     184: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     187: ldc           #249                // String &
+     189: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     192: aload         13
+     194: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     197: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     200: astore        9
+     202: iinc          12, 1
+     205: goto          161
+     208: aload         9
+     210: ldc           #251                // String n
+     212: invokevirtual #185                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     215: ifeq          273
+     218: iload_1
+     219: iconst_1
+     220: if_icmpne     273
+     223: aload         8
+     225: ldc           #69                 // String
+     227: invokevirtual #185                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     230: ifeq          273
+     233: aload         8
+     235: ldc           #69                 // String
+     237: new           #62                 // class java/lang/StringBuilder
+     240: dup
+     241: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     244: ldc           #247                // String &0
+     246: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     249: aload         9
+     251: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     254: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     257: invokevirtual #31                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+     260: astore        8
+     262: iload         5
+     264: iconst_1
+     265: isub
+     266: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     269: arraylength
+     270: irem
+     271: istore        5
+     273: new           #62                 // class java/lang/StringBuilder
+     276: dup
+     277: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     280: aload_3
+     281: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     284: aload         9
+     286: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     289: aload         8
+     291: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     294: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     297: astore_3
+     298: goto          74
+     301: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     304: arraylength
+     305: ifle          340
+     308: new           #62                 // class java/lang/StringBuilder
+     311: dup
+     312: invokespecial #63                 // Method java/lang/StringBuilder."<init>":()V
+     315: aload_3
+     316: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     319: ldc           #249                // String &
+     321: invokevirtual #67                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     324: getstatic     #179                // Field color_codes:[Ljava/lang/String;
+     327: iconst_0
+     328: aaload
+     329: iconst_0
+     330: invokevirtual #195                // Method java/lang/String.charAt:(I)C
+     333: invokevirtual #198                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+     336: invokevirtual #72                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     339: astore_3
+     340: aload_3
+     341: invokevirtual #75                 // Method java/lang/String.trim:()Ljava/lang/String;
+     344: astore_3
+     345: aload_3
+     346: invokevirtual #79                 // Method java/lang/String.length:()I
+     349: getstatic     #212                // Field MAX_MESSAGE_LENGTH:I
+     352: if_icmple     364
+     355: aload_0
+     356: iload_1
+     357: iconst_1
+     358: iadd
+     359: iload_2
+     360: invokestatic  #121                // Method generateRainbowMessage:(Ljava/lang/String;II)Ljava/lang/String;
+     363: areturn
+     364: aload_3
+     365: areturn
+
+  static {};
+    Code:
+       0: ldc_w         #263                // String r
+       3: putstatic     #33                 // Field command_text:Ljava/lang/String;
+       6: bipush        7
+       8: anewarray     #27                 // class java/lang/String
+      11: dup
+      12: iconst_0
+      13: ldc_w         #264                // String c
+      16: aastore
+      17: dup
+      18: iconst_1
+      19: ldc_w         #266                // String 6
+      22: aastore
+      23: dup
+      24: iconst_2
+      25: ldc_w         #268                // String e
+      28: aastore
+      29: dup
+      30: iconst_3
+      31: ldc_w         #270                // String a
+      34: aastore
+      35: dup
+      36: iconst_4
+      37: ldc_w         #272                // String b
+      40: aastore
+      41: dup
+      42: iconst_5
+      43: ldc_w         #274                // String 9
+      46: aastore
+      47: dup
+      48: bipush        6
+      50: ldc_w         #276                // String d
+      53: aastore
+      54: putstatic     #179                // Field color_codes:[Ljava/lang/String;
+      57: bipush        100
+      59: putstatic     #212                // Field MAX_MESSAGE_LENGTH:I
+      62: return
+}

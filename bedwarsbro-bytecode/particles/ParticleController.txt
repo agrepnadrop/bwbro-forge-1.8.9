@@ -1,0 +1,449 @@
+Compiled from "ParticleController.java"
+public class com.dimchig.bedwarsbro.particles.ParticleController {
+  static boolean isActive;
+
+  public void updateBooleans();
+    Code:
+       0: invokestatic  #20                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isParticlesActive:()Z
+       3: putstatic     #22                 // Field isActive:Z
+       6: return
+
+  public com.dimchig.bedwarsbro.particles.ParticleController();
+    Code:
+       0: aload_0
+       1: invokespecial #27                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: invokevirtual #29                 // Method updateBooleans:()V
+       8: return
+
+  public static void spawnFinalKillParticles(double, double, double, com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: getstatic     #22                 // Field isActive:Z
+       3: ifne          7
+       6: return
+       7: new           #33                 // class java/util/Random
+      10: dup
+      11: invokespecial #34                 // Method java/util/Random."<init>":()V
+      14: astore        7
+      16: sipush        150
+      19: istore        8
+      21: ldc           #35                 // float 0.2f
+      23: fstore        9
+      25: ldc           #36                 // float 0.1f
+      27: fstore        10
+      29: aload         6
+      31: invokestatic  #40                 // Method getParticleColorForTeam:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/awt/Color;
+      34: astore        11
+      36: aload         11
+      38: invokevirtual #46                 // Method java/awt/Color.getRed:()I
+      41: i2f
+      42: ldc           #47                 // float 255.0f
+      44: fdiv
+      45: fstore        12
+      47: aload         11
+      49: invokevirtual #50                 // Method java/awt/Color.getGreen:()I
+      52: i2f
+      53: ldc           #47                 // float 255.0f
+      55: fdiv
+      56: fstore        13
+      58: aload         11
+      60: invokevirtual #53                 // Method java/awt/Color.getBlue:()I
+      63: i2f
+      64: ldc           #47                 // float 255.0f
+      66: fdiv
+      67: fstore        14
+      69: iconst_0
+      70: istore        15
+      72: iload         15
+      74: iload         8
+      76: if_icmpge     107
+      79: fload         9
+      81: f2d
+      82: fload         10
+      84: f2d
+      85: dload_0
+      86: dload_2
+      87: dload         4
+      89: aload         7
+      91: fload         12
+      93: fload         13
+      95: fload         14
+      97: iconst_0
+      98: invokestatic  #57                 // Method spawnColorParticle:(DDDDDLjava/util/Random;FFFZ)V
+     101: iinc          15, 1
+     104: goto          72
+     107: return
+
+  public static java.awt.Color getParticleColorForTeam(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: aload_0
+       1: getstatic     #79                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+       4: if_acmpne     20
+       7: new           #42                 // class java/awt/Color
+      10: dup
+      11: sipush        255
+      14: iconst_0
+      15: iconst_0
+      16: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      19: areturn
+      20: aload_0
+      21: getstatic     #85                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      24: if_acmpne     42
+      27: new           #42                 // class java/awt/Color
+      30: dup
+      31: sipush        255
+      34: sipush        255
+      37: iconst_0
+      38: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      41: areturn
+      42: aload_0
+      43: getstatic     #88                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      46: if_acmpne     62
+      49: new           #42                 // class java/awt/Color
+      52: dup
+      53: iconst_0
+      54: sipush        255
+      57: iconst_0
+      58: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      61: areturn
+      62: aload_0
+      63: getstatic     #91                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      66: if_acmpne     84
+      69: new           #42                 // class java/awt/Color
+      72: dup
+      73: iconst_0
+      74: sipush        255
+      77: sipush        255
+      80: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      83: areturn
+      84: aload_0
+      85: getstatic     #94                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      88: if_acmpne     104
+      91: new           #42                 // class java/awt/Color
+      94: dup
+      95: iconst_0
+      96: iconst_0
+      97: sipush        255
+     100: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+     103: areturn
+     104: aload_0
+     105: getstatic     #97                 // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     108: if_acmpne     126
+     111: new           #42                 // class java/awt/Color
+     114: dup
+     115: sipush        255
+     118: iconst_0
+     119: sipush        255
+     122: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+     125: areturn
+     126: aload_0
+     127: getstatic     #100                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     130: if_acmpne     150
+     133: new           #42                 // class java/awt/Color
+     136: dup
+     137: sipush        128
+     140: sipush        128
+     143: sipush        128
+     146: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+     149: areturn
+     150: aload_0
+     151: aload_0
+     152: pop
+     153: getstatic     #103                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     156: if_acmpne     176
+     159: new           #42                 // class java/awt/Color
+     162: dup
+     163: sipush        255
+     166: sipush        255
+     169: sipush        255
+     172: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+     175: areturn
+     176: new           #42                 // class java/awt/Color
+     179: dup
+     180: iconst_0
+     181: iconst_0
+     182: iconst_0
+     183: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+     186: areturn
+
+  public static void spawnGenDiamondParticles(double, double, double, int);
+    Code:
+       0: getstatic     #22                 // Field isActive:Z
+       3: ifne          7
+       6: return
+       7: new           #33                 // class java/util/Random
+      10: dup
+      11: invokespecial #34                 // Method java/util/Random."<init>":()V
+      14: astore        7
+      16: bipush        100
+      18: bipush        50
+      20: iload         6
+      22: imul
+      23: iadd
+      24: istore        8
+      26: ldc           #35                 // float 0.2f
+      28: fstore        9
+      30: fconst_0
+      31: fstore        10
+      33: new           #42                 // class java/awt/Color
+      36: dup
+      37: iconst_0
+      38: sipush        255
+      41: sipush        255
+      44: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      47: astore        11
+      49: aload         11
+      51: invokevirtual #46                 // Method java/awt/Color.getRed:()I
+      54: i2f
+      55: ldc           #47                 // float 255.0f
+      57: fdiv
+      58: fstore        12
+      60: aload         11
+      62: invokevirtual #50                 // Method java/awt/Color.getGreen:()I
+      65: i2f
+      66: ldc           #47                 // float 255.0f
+      68: fdiv
+      69: fstore        13
+      71: aload         11
+      73: invokevirtual #53                 // Method java/awt/Color.getBlue:()I
+      76: i2f
+      77: ldc           #47                 // float 255.0f
+      79: fdiv
+      80: fstore        14
+      82: iconst_0
+      83: istore        15
+      85: iload         15
+      87: iload         8
+      89: if_icmpge     120
+      92: fload         9
+      94: f2d
+      95: fload         10
+      97: f2d
+      98: dload_0
+      99: dload_2
+     100: dload         4
+     102: aload         7
+     104: fload         12
+     106: fload         13
+     108: fload         14
+     110: iconst_1
+     111: invokestatic  #57                 // Method spawnColorParticle:(DDDDDLjava/util/Random;FFFZ)V
+     114: iinc          15, 1
+     117: goto          85
+     120: return
+
+  public static void spawnGenEmeraldParticles(double, double, double, int);
+    Code:
+       0: getstatic     #22                 // Field isActive:Z
+       3: ifne          7
+       6: return
+       7: new           #33                 // class java/util/Random
+      10: dup
+      11: invokespecial #34                 // Method java/util/Random."<init>":()V
+      14: astore        7
+      16: bipush        100
+      18: bipush        50
+      20: iload         6
+      22: imul
+      23: iadd
+      24: istore        8
+      26: ldc           #108                // float 0.3f
+      28: fstore        9
+      30: fconst_0
+      31: fstore        10
+      33: new           #42                 // class java/awt/Color
+      36: dup
+      37: iconst_0
+      38: sipush        255
+      41: iconst_0
+      42: invokespecial #82                 // Method java/awt/Color."<init>":(III)V
+      45: astore        11
+      47: aload         11
+      49: invokevirtual #46                 // Method java/awt/Color.getRed:()I
+      52: i2f
+      53: ldc           #47                 // float 255.0f
+      55: fdiv
+      56: fstore        12
+      58: aload         11
+      60: invokevirtual #50                 // Method java/awt/Color.getGreen:()I
+      63: i2f
+      64: ldc           #47                 // float 255.0f
+      66: fdiv
+      67: fstore        13
+      69: aload         11
+      71: invokevirtual #53                 // Method java/awt/Color.getBlue:()I
+      74: i2f
+      75: ldc           #47                 // float 255.0f
+      77: fdiv
+      78: fstore        14
+      80: iconst_0
+      81: istore        15
+      83: iload         15
+      85: iload         8
+      87: if_icmpge     118
+      90: fload         9
+      92: f2d
+      93: fload         10
+      95: f2d
+      96: dload_0
+      97: dload_2
+      98: dload         4
+     100: aload         7
+     102: fload         12
+     104: fload         13
+     106: fload         14
+     108: iconst_1
+     109: invokestatic  #57                 // Method spawnColorParticle:(DDDDDLjava/util/Random;FFFZ)V
+     112: iinc          15, 1
+     115: goto          83
+     118: return
+
+  public static void spawnColorParticle(double, double, double, double, double, java.util.Random, float, float, float, boolean);
+    Code:
+       0: dload         4
+       2: aload         10
+       4: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+       7: dload_2
+       8: dmul
+       9: dadd
+      10: dstore        4
+      12: dload         6
+      14: aload         10
+      16: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+      19: dload_2
+      20: dmul
+      21: dadd
+      22: dstore        6
+      24: dload         8
+      26: aload         10
+      28: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+      31: dload_2
+      32: dmul
+      33: dadd
+      34: dstore        8
+      36: aload         10
+      38: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+      41: dload_0
+      42: dmul
+      43: dstore        15
+      45: aload         10
+      47: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+      50: dload_0
+      51: dmul
+      52: dstore        17
+      54: aload         10
+      56: invokevirtual #113                // Method java/util/Random.nextGaussian:()D
+      59: dload_0
+      60: dmul
+      61: dstore        19
+      63: dload_0
+      64: ldc2_w        #114                // double -1000.0d
+      67: dcmpl
+      68: ifne          86
+      71: ldc2_w        #114                // double -1000.0d
+      74: dstore        15
+      76: ldc2_w        #114                // double -1000.0d
+      79: dstore        17
+      81: ldc2_w        #114                // double -1000.0d
+      84: dstore        19
+      86: iload         14
+      88: iconst_1
+      89: if_icmpne     99
+      92: dload         17
+      94: invokestatic  #121                // Method java/lang/Math.abs:(D)D
+      97: dstore        17
+      99: dload         4
+     101: dload         6
+     103: dload         8
+     105: dload         15
+     107: dload         17
+     109: dload         19
+     111: fload         11
+     113: fload         12
+     115: fload         13
+     117: invokestatic  #124                // Method spawnColorParticle:(DDDDDDFFF)V
+     120: return
+
+  public static void spawnColorParticle(double, double, double, double, double, double, float, float, float);
+    Code:
+       0: new           #132                // class com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect
+       3: dup
+       4: invokestatic  #138                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: getfield      #142                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      10: dload_0
+      11: dload_2
+      12: dload         4
+      14: invokespecial #145                // Method com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect."<init>":(Lnet/minecraft/world/World;DDD)V
+      17: astore        15
+      19: dload         6
+      21: ldc2_w        #114                // double -1000.0d
+      24: dcmpl
+      25: ifeq          35
+      28: aload         15
+      30: dload         6
+      32: putfield      #148                // Field com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect.field_70159_w:D
+      35: dload         8
+      37: ldc2_w        #114                // double -1000.0d
+      40: dcmpl
+      41: ifeq          51
+      44: aload         15
+      46: dload         8
+      48: putfield      #151                // Field com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect.field_70181_x:D
+      51: dload         10
+      53: ldc2_w        #114                // double -1000.0d
+      56: dcmpl
+      57: ifeq          67
+      60: aload         15
+      62: dload         10
+      64: putfield      #154                // Field com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect.field_70179_y:D
+      67: aload         15
+      69: fload         12
+      71: fload         13
+      73: fload         14
+      75: invokevirtual #158                // Method com/dimchig/bedwarsbro/particles/ParticleFinalKillEffect.func_70538_b:(FFF)V
+      78: invokestatic  #138                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      81: getfield      #162                // Field net/minecraft/client/Minecraft.field_71452_i:Lnet/minecraft/client/particle/EffectRenderer;
+      84: aload         15
+      86: invokevirtual #168                // Method net/minecraft/client/particle/EffectRenderer.func_78873_a:(Lnet/minecraft/client/particle/EntityFX;)V
+      89: return
+
+  public static void spawnColorParticleSharpness(double, double, double, double, double, double, float, float, float);
+    Code:
+       0: getstatic     #22                 // Field isActive:Z
+       3: ifne          7
+       6: return
+       7: new           #173                // class com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect
+      10: dup
+      11: invokestatic  #138                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      14: getfield      #142                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      17: dload_0
+      18: dload_2
+      19: dload         4
+      21: invokespecial #174                // Method com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect."<init>":(Lnet/minecraft/world/World;DDD)V
+      24: astore        15
+      26: aload         15
+      28: dload         6
+      30: putfield      #175                // Field com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect.field_70159_w:D
+      33: aload         15
+      35: dload         8
+      37: putfield      #176                // Field com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect.field_70181_x:D
+      40: aload         15
+      42: dload         10
+      44: putfield      #177                // Field com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect.field_70179_y:D
+      47: aload         15
+      49: fload         12
+      51: fload         13
+      53: fload         14
+      55: invokevirtual #178                // Method com/dimchig/bedwarsbro/particles/ParticleSharpnessEffect.func_70538_b:(FFF)V
+      58: invokestatic  #138                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      61: getfield      #162                // Field net/minecraft/client/Minecraft.field_71452_i:Lnet/minecraft/client/particle/EffectRenderer;
+      64: aload         15
+      66: invokevirtual #168                // Method net/minecraft/client/particle/EffectRenderer.func_78873_a:(Lnet/minecraft/client/particle/EntityFX;)V
+      69: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #22                 // Field isActive:Z
+       4: return
+}

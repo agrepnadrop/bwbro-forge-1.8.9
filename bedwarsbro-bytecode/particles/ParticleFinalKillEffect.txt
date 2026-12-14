@@ -1,0 +1,40 @@
+Compiled from "ParticleFinalKillEffect.java"
+public class com.dimchig.bedwarsbro.particles.ParticleFinalKillEffect extends net.minecraft.client.particle.EntityAuraFX {
+  public com.dimchig.bedwarsbro.particles.ParticleFinalKillEffect(net.minecraft.world.World, double, double, double);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: dload_2
+       3: dload         4
+       5: dload         6
+       7: dconst_0
+       8: dconst_0
+       9: dconst_0
+      10: invokespecial #10                 // Method net/minecraft/client/particle/EntityAuraFX."<init>":(Lnet/minecraft/world/World;DDDDDD)V
+      13: new           #12                 // class scala/util/Random
+      16: dup
+      17: invokespecial #15                 // Method scala/util/Random."<init>":()V
+      20: astore        8
+      22: aload_0
+      23: bipush        65
+      25: invokevirtual #19                 // Method func_70536_a:(I)V
+      28: aload_0
+      29: ldc           #20                 // float 1.2f
+      31: putfield      #24                 // Field field_70544_f:F
+      34: aload_0
+      35: fconst_1
+      36: fconst_1
+      37: fconst_1
+      38: invokevirtual #28                 // Method func_70538_b:(FFF)V
+      41: aload_0
+      42: bipush        50
+      44: aload         8
+      46: bipush        30
+      48: invokevirtual #32                 // Method scala/util/Random.nextInt:(I)I
+      51: iadd
+      52: putfield      #36                 // Field field_70547_e:I
+      55: aload_0
+      56: ldc           #37                 // float 1000.0f
+      58: putfield      #40                 // Field field_70545_g:F
+      61: return
+}

@@ -1,0 +1,293 @@
+Compiled from "GuiResourceHologram.java"
+public class com.dimchig.bedwarsbro.gui.GuiResourceHologram {
+  static net.minecraft.client.Minecraft mc;
+
+  private int[] last_item_cnt;
+
+  private int[] last_item_time_counter;
+
+  public com.dimchig.bedwarsbro.gui.GuiResourceHologram();
+    Code:
+       0: aload_0
+       1: invokespecial #19                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_4
+       6: newarray       int
+       8: dup
+       9: iconst_0
+      10: iconst_0
+      11: iastore
+      12: dup
+      13: iconst_1
+      14: iconst_0
+      15: iastore
+      16: dup
+      17: iconst_2
+      18: iconst_0
+      19: iastore
+      20: dup
+      21: iconst_3
+      22: iconst_0
+      23: iastore
+      24: putfield      #21                 // Field last_item_cnt:[I
+      27: aload_0
+      28: iconst_4
+      29: newarray       int
+      31: dup
+      32: iconst_0
+      33: iconst_0
+      34: iastore
+      35: dup
+      36: iconst_1
+      37: iconst_0
+      38: iastore
+      39: dup
+      40: iconst_2
+      41: iconst_0
+      42: iastore
+      43: dup
+      44: iconst_3
+      45: iconst_0
+      46: iastore
+      47: putfield      #23                 // Field last_item_time_counter:[I
+      50: invokestatic  #29                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      53: putstatic     #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+      56: return
+
+  public void draw(net.minecraft.util.Vec3);
+    Code:
+       0: getstatic     #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+       3: getfield      #39                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+       6: getfield      #45                 // Field net/minecraft/client/multiplayer/WorldClient.field_72996_f:Ljava/util/List;
+       9: astore_2
+      10: new           #47                 // class java/util/ArrayList
+      13: dup
+      14: invokespecial #48                 // Method java/util/ArrayList."<init>":()V
+      17: astore_3
+      18: iconst_0
+      19: istore        4
+      21: iconst_0
+      22: istore        5
+      24: aload_2
+      25: invokeinterface #54,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      30: astore        6
+      32: aload         6
+      34: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      39: ifeq          317
+      42: aload         6
+      44: invokeinterface #66,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      49: checkcast     #68                 // class net/minecraft/entity/Entity
+      52: astore        7
+      54: aload         7
+      56: instanceof    #70                 // class net/minecraft/entity/item/EntityItem
+      59: ifeq          314
+      62: aload         7
+      64: checkcast     #70                 // class net/minecraft/entity/item/EntityItem
+      67: astore        8
+      69: aload         8
+      71: invokevirtual #74                 // Method net/minecraft/entity/item/EntityItem.func_92059_d:()Lnet/minecraft/item/ItemStack;
+      74: invokevirtual #80                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      77: astore        9
+      79: aload         9
+      81: ifnonnull     87
+      84: goto          32
+      87: iconst_m1
+      88: istore        10
+      90: aload         9
+      92: getstatic     #88                 // Field net/minecraft/init/Items.field_151166_bC:Lnet/minecraft/item/Item;
+      95: if_acmpne     104
+      98: iconst_0
+      99: istore        10
+     101: goto          143
+     104: aload         9
+     106: getstatic     #91                 // Field net/minecraft/init/Items.field_151045_i:Lnet/minecraft/item/Item;
+     109: if_acmpne     118
+     112: iconst_1
+     113: istore        10
+     115: goto          143
+     118: aload         9
+     120: getstatic     #94                 // Field net/minecraft/init/Items.field_151043_k:Lnet/minecraft/item/Item;
+     123: if_acmpne     132
+     126: iconst_2
+     127: istore        10
+     129: goto          143
+     132: aload         9
+     134: getstatic     #97                 // Field net/minecraft/init/Items.field_151042_j:Lnet/minecraft/item/Item;
+     137: if_acmpne     143
+     140: iconst_3
+     141: istore        10
+     143: aload         8
+     145: invokevirtual #74                 // Method net/minecraft/entity/item/EntityItem.func_92059_d:()Lnet/minecraft/item/ItemStack;
+     148: getfield      #101                // Field net/minecraft/item/ItemStack.field_77994_a:I
+     151: istore        11
+     153: aload         7
+     155: getfield      #105                // Field net/minecraft/entity/Entity.field_70128_L:Z
+     158: ifeq          164
+     161: goto          32
+     164: iconst_0
+     165: istore        12
+     167: aload_3
+     168: invokevirtual #106                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     171: astore        13
+     173: aload         13
+     175: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     180: ifeq          278
+     183: aload         13
+     185: invokeinterface #66,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     190: checkcast     #7                  // class com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem
+     193: astore        14
+     195: aload         14
+     197: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     200: iload         10
+     202: if_icmpeq     208
+     205: goto          173
+     208: aload         14
+     210: getfield      #113                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.x:D
+     213: aload         7
+     215: getfield      #116                // Field net/minecraft/entity/Entity.field_70165_t:D
+     218: dsub
+     219: ldc2_w        #117                // double 2.0d
+     222: invokestatic  #124                // Method java/lang/Math.pow:(DD)D
+     225: aload         14
+     227: getfield      #127                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.z:D
+     230: aload         7
+     232: getfield      #130                // Field net/minecraft/entity/Entity.field_70161_v:D
+     235: dsub
+     236: ldc2_w        #117                // double 2.0d
+     239: invokestatic  #124                // Method java/lang/Math.pow:(DD)D
+     242: dadd
+     243: invokestatic  #134                // Method java/lang/Math.sqrt:(D)D
+     246: dstore        15
+     248: dload         15
+     250: ldc2_w        #135                // double 3.0d
+     253: dcmpg
+     254: ifge          275
+     257: aload         14
+     259: dup
+     260: getfield      #139                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.cnt:I
+     263: iload         11
+     265: iadd
+     266: putfield      #139                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.cnt:I
+     269: iconst_1
+     270: istore        12
+     272: goto          278
+     275: goto          173
+     278: iload         12
+     280: ifne          314
+     283: aload_3
+     284: new           #7                  // class com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem
+     287: dup
+     288: aload         7
+     290: getfield      #116                // Field net/minecraft/entity/Entity.field_70165_t:D
+     293: aload         7
+     295: getfield      #142                // Field net/minecraft/entity/Entity.field_70163_u:D
+     298: aload         7
+     300: getfield      #130                // Field net/minecraft/entity/Entity.field_70161_v:D
+     303: iload         10
+     305: iload         11
+     307: invokespecial #145                // Method com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem."<init>":(DDDII)V
+     310: invokevirtual #149                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     313: pop
+     314: goto          32
+     317: aload_3
+     318: invokevirtual #106                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     321: astore        6
+     323: aload         6
+     325: invokeinterface #62,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     330: ifeq          539
+     333: aload         6
+     335: invokeinterface #66,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     340: checkcast     #7                  // class com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem
+     343: astore        7
+     345: aload         7
+     347: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     350: ifge          356
+     353: goto          323
+     356: new           #151                // class java/awt/Color
+     359: dup
+     360: fconst_1
+     361: fconst_1
+     362: fconst_1
+     363: fconst_1
+     364: invokespecial #154                // Method java/awt/Color."<init>":(FFFF)V
+     367: astore        8
+     369: aload         7
+     371: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     374: iconst_3
+     375: if_icmpne     397
+     378: new           #151                // class java/awt/Color
+     381: dup
+     382: ldc           #155                // float 0.5f
+     384: ldc           #155                // float 0.5f
+     386: ldc           #155                // float 0.5f
+     388: fconst_1
+     389: invokespecial #154                // Method java/awt/Color."<init>":(FFFF)V
+     392: astore        8
+     394: goto          469
+     397: aload         7
+     399: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     402: iconst_2
+     403: if_icmpne     423
+     406: new           #151                // class java/awt/Color
+     409: dup
+     410: fconst_1
+     411: ldc           #156                // float 0.85f
+     413: fconst_0
+     414: fconst_1
+     415: invokespecial #154                // Method java/awt/Color."<init>":(FFFF)V
+     418: astore        8
+     420: goto          469
+     423: aload         7
+     425: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     428: iconst_1
+     429: if_icmpne     448
+     432: new           #151                // class java/awt/Color
+     435: dup
+     436: fconst_0
+     437: fconst_1
+     438: fconst_1
+     439: fconst_1
+     440: invokespecial #154                // Method java/awt/Color."<init>":(FFFF)V
+     443: astore        8
+     445: goto          469
+     448: aload         7
+     450: getfield      #109                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.type:I
+     453: ifne          469
+     456: new           #151                // class java/awt/Color
+     459: dup
+     460: fconst_0
+     461: fconst_1
+     462: fconst_0
+     463: fconst_1
+     464: invokespecial #154                // Method java/awt/Color."<init>":(FFFF)V
+     467: astore        8
+     469: getstatic     #162                // Field com/dimchig/bedwarsbro/Main.draw3DText:Lcom/dimchig/bedwarsbro/gui/Draw3DText;
+     472: aload_1
+     473: new           #56                 // class net/minecraft/util/Vec3
+     476: dup
+     477: aload         7
+     479: getfield      #113                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.x:D
+     482: aload         7
+     484: getfield      #165                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.y:D
+     487: ldc2_w        #166                // double 1.5d
+     490: dadd
+     491: aload         7
+     493: getfield      #127                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.z:D
+     496: invokespecial #170                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     499: getstatic     #31                 // Field mc:Lnet/minecraft/client/Minecraft;
+     502: getfield      #174                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     505: new           #176                // class java/lang/StringBuilder
+     508: dup
+     509: invokespecial #177                // Method java/lang/StringBuilder."<init>":()V
+     512: ldc           #179                // String
+     514: invokevirtual #183                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     517: aload         7
+     519: getfield      #139                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$PosItem.cnt:I
+     522: invokevirtual #186                // Method java/lang/StringBuilder.append:(I)Ljava/lang/StringBuilder;
+     525: invokevirtual #190                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     528: aload         8
+     530: invokevirtual #194                // Method java/awt/Color.getRGB:()I
+     533: invokevirtual #200                // Method com/dimchig/bedwarsbro/gui/Draw3DText.drawText:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;Lnet/minecraft/client/entity/EntityPlayerSP;Ljava/lang/String;I)V
+     536: goto          323
+     539: return
+}

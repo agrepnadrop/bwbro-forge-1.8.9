@@ -1,0 +1,103 @@
+Compiled from "BWBed.java"
+class com.dimchig.bedwarsbro.stuff.BWBed$1 extends java.util.TimerTask {
+  final com.dimchig.bedwarsbro.stuff.BWBed$DefenceLayer val$layer;
+
+  final java.util.ArrayList val$pops;
+
+  final net.minecraft.world.World val$world;
+
+  final com.dimchig.bedwarsbro.stuff.BWBed this$0;
+
+  com.dimchig.bedwarsbro.stuff.BWBed$1(com.dimchig.bedwarsbro.stuff.BWBed, com.dimchig.bedwarsbro.stuff.BWBed$DefenceLayer, java.util.ArrayList, net.minecraft.world.World);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: putfield      #28                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+       5: aload_0
+       6: aload_2
+       7: putfield      #30                 // Field val$layer:Lcom/dimchig/bedwarsbro/stuff/BWBed$DefenceLayer;
+      10: aload_0
+      11: aload_3
+      12: putfield      #32                 // Field val$pops:Ljava/util/ArrayList;
+      15: aload_0
+      16: aload         4
+      18: putfield      #34                 // Field val$world:Lnet/minecraft/world/World;
+      21: aload_0
+      22: invokespecial #37                 // Method java/util/TimerTask."<init>":()V
+      25: return
+
+  public void run();
+    Code:
+       0: aload_0
+       1: getfield      #30                 // Field val$layer:Lcom/dimchig/bedwarsbro/stuff/BWBed$DefenceLayer;
+       4: getfield      #43                 // Field com/dimchig/bedwarsbro/stuff/BWBed$DefenceLayer.arr:Ljava/util/ArrayList;
+       7: invokevirtual #49                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      10: astore_1
+      11: aload_1
+      12: invokeinterface #55,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      17: ifeq          173
+      20: aload_1
+      21: invokeinterface #59,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      26: checkcast     #61                 // class net/minecraft/util/BlockPos
+      29: astore_2
+      30: aload_0
+      31: getfield      #32                 // Field val$pops:Ljava/util/ArrayList;
+      34: invokevirtual #49                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      37: astore_3
+      38: aload_3
+      39: invokeinterface #55,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      44: ifeq          170
+      47: aload_3
+      48: invokeinterface #59,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      53: checkcast     #15                 // class com/dimchig/bedwarsbro/stuff/BWBed$1Pop
+      56: astore        4
+      58: aload         4
+      60: getfield      #65                 // Field com/dimchig/bedwarsbro/stuff/BWBed$1Pop.pos:Lnet/minecraft/util/BlockPos;
+      63: invokevirtual #69                 // Method net/minecraft/util/BlockPos.func_177958_n:()I
+      66: aload_2
+      67: invokevirtual #69                 // Method net/minecraft/util/BlockPos.func_177958_n:()I
+      70: if_icmpne     167
+      73: aload         4
+      75: getfield      #65                 // Field com/dimchig/bedwarsbro/stuff/BWBed$1Pop.pos:Lnet/minecraft/util/BlockPos;
+      78: invokevirtual #72                 // Method net/minecraft/util/BlockPos.func_177956_o:()I
+      81: aload_2
+      82: invokevirtual #72                 // Method net/minecraft/util/BlockPos.func_177956_o:()I
+      85: if_icmpne     167
+      88: aload         4
+      90: getfield      #65                 // Field com/dimchig/bedwarsbro/stuff/BWBed$1Pop.pos:Lnet/minecraft/util/BlockPos;
+      93: invokevirtual #75                 // Method net/minecraft/util/BlockPos.func_177952_p:()I
+      96: aload_2
+      97: invokevirtual #75                 // Method net/minecraft/util/BlockPos.func_177952_p:()I
+     100: if_icmpne     167
+     103: aload_0
+     104: getfield      #34                 // Field val$world:Lnet/minecraft/world/World;
+     107: aload_2
+     108: aload_0
+     109: getfield      #34                 // Field val$world:Lnet/minecraft/world/World;
+     112: aload_2
+     113: invokevirtual #81                 // Method net/minecraft/world/World.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+     116: invokeinterface #87,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     121: iconst_0
+     122: iconst_1
+     123: invokevirtual #91                 // Method net/minecraft/world/World.func_175654_a:(Lnet/minecraft/util/BlockPos;Lnet/minecraft/block/Block;II)V
+     126: aload_0
+     127: getfield      #34                 // Field val$world:Lnet/minecraft/world/World;
+     130: aload_2
+     131: invokevirtual #81                 // Method net/minecraft/world/World.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+     134: invokeinterface #87,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     139: invokevirtual #97                 // Method net/minecraft/block/Block.func_149732_F:()Ljava/lang/String;
+     142: ldc           #99                 // String air
+     144: invokevirtual #105                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     147: ifeq          167
+     150: aload_0
+     151: getfield      #28                 // Field this$0:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     154: aload_0
+     155: getfield      #34                 // Field val$world:Lnet/minecraft/world/World;
+     158: aload_2
+     159: aload         4
+     161: getfield      #109                // Field com/dimchig/bedwarsbro/stuff/BWBed$1Pop.state:Lnet/minecraft/block/state/IBlockState;
+     164: invokevirtual #113                // Method com/dimchig/bedwarsbro/stuff/BWBed.setBlock:(Lnet/minecraft/world/World;Lnet/minecraft/util/BlockPos;Lnet/minecraft/block/state/IBlockState;)V
+     167: goto          38
+     170: goto          11
+     173: return
+}

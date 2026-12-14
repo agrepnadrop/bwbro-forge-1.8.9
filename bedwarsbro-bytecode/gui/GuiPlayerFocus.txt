@@ -1,0 +1,1162 @@
+Compiled from "GuiPlayerFocus.java"
+public class com.dimchig.bedwarsbro.gui.GuiPlayerFocus {
+  static net.minecraft.client.Minecraft mc;
+
+  public static boolean STATE;
+
+  public static boolean isAutoWaterDropActive;
+
+  public static boolean isInvulnerableTimerActive;
+
+  public static boolean isInvulnerableTimerSoundsActive;
+
+  public static boolean isNamePlateActive;
+
+  public static boolean isNamePlateRainbowActive;
+
+  public static boolean isNamePlateTeamColorActive;
+
+  public static boolean isResourcesHologramActive;
+
+  public static int rainbowSpeed;
+
+  public static java.lang.String namePlateCustomColor;
+
+  public static boolean isT_Active;
+
+  public static boolean isLookAtBaseActive;
+
+  private java.util.ArrayList<com.dimchig.bedwarsbro.gui.GuiPlayerFocus$MyLine> lines;
+
+  private static boolean cflag;
+
+  private static java.util.ArrayList<java.lang.Long> cps;
+
+  public com.dimchig.bedwarsbro.gui.GuiPlayerFocus();
+    Code:
+       0: aload_0
+       1: invokespecial #40                 // Method java/lang/Object."<init>":()V
+       4: invokestatic  #46                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       7: putstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+      10: aload_0
+      11: new           #50                 // class java/util/ArrayList
+      14: dup
+      15: invokespecial #51                 // Method java/util/ArrayList."<init>":()V
+      18: putfield      #53                 // Field lines:Ljava/util/ArrayList;
+      21: aload_0
+      22: invokevirtual #56                 // Method updateBooleans:()V
+      25: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: pop
+       2: invokestatic  #63                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isAutoWaterDropActive:()Z
+       5: putstatic     #65                 // Field isAutoWaterDropActive:Z
+       8: aload_0
+       9: pop
+      10: invokestatic  #67                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isInvulnerableTimerActive:()Z
+      13: putstatic     #69                 // Field isInvulnerableTimerActive:Z
+      16: aload_0
+      17: pop
+      18: invokestatic  #71                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isInvulnerableTimerSoundsActive:()Z
+      21: putstatic     #73                 // Field isInvulnerableTimerSoundsActive:Z
+      24: aload_0
+      25: pop
+      26: invokestatic  #75                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isNamePlateActive:()Z
+      29: putstatic     #77                 // Field isNamePlateActive:Z
+      32: aload_0
+      33: pop
+      34: invokestatic  #79                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isNamePlateRainbowActive:()Z
+      37: putstatic     #81                 // Field isNamePlateRainbowActive:Z
+      40: aload_0
+      41: pop
+      42: invokestatic  #85                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.getRainbowSpeed:()I
+      45: putstatic     #87                 // Field rainbowSpeed:I
+      48: aload_0
+      49: pop
+      50: invokestatic  #91                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.getNamePlateCustomColor:()Ljava/lang/String;
+      53: putstatic     #93                 // Field namePlateCustomColor:Ljava/lang/String;
+      56: aload_0
+      57: pop
+      58: invokestatic  #96                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.getNamePlateTeamColor:()Z
+      61: putstatic     #98                 // Field isNamePlateTeamColorActive:Z
+      64: aload_0
+      65: pop
+      66: invokestatic  #100                // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isResourcesHologramActive:()Z
+      69: putstatic     #102                // Field isResourcesHologramActive:Z
+      72: return
+
+  public void onRenderWorldLastEvent(net.minecraftforge.client.event.RenderWorldLastEvent);
+    Code:
+       0: aload_1
+       1: getfield      #111                // Field net/minecraftforge/client/event/RenderWorldLastEvent.partialTicks:F
+       4: fstore_2
+       5: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+       8: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      11: astore_3
+      12: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+      15: getfield      #119                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      18: astore        4
+      20: aload_3
+      21: ifnull        29
+      24: aload         4
+      26: ifnonnull     30
+      29: return
+      30: aload_3
+      31: getfield      #127                // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      34: aload_3
+      35: getfield      #130                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+      38: aload_3
+      39: getfield      #127                // Field net/minecraft/client/entity/EntityPlayerSP.field_70169_q:D
+      42: dsub
+      43: fload_2
+      44: f2d
+      45: dmul
+      46: dadd
+      47: dstore        5
+      49: aload_3
+      50: getfield      #133                // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+      53: aload_3
+      54: getfield      #136                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+      57: aload_3
+      58: getfield      #133                // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+      61: dsub
+      62: fload_2
+      63: f2d
+      64: dmul
+      65: dadd
+      66: dstore        7
+      68: aload_3
+      69: getfield      #139                // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+      72: aload_3
+      73: getfield      #142                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+      76: aload_3
+      77: getfield      #139                // Field net/minecraft/client/entity/EntityPlayerSP.field_70166_s:D
+      80: dsub
+      81: fload_2
+      82: f2d
+      83: dmul
+      84: dadd
+      85: dstore        9
+      87: new           #144                // class net/minecraft/util/Vec3
+      90: dup
+      91: dload         5
+      93: dload         7
+      95: dload         9
+      97: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     100: astore        11
+     102: aload_0
+     103: pop
+     104: getstatic     #65                 // Field isAutoWaterDropActive:Z
+     107: ifeq          119
+     110: getstatic     #153                // Field com/dimchig/bedwarsbro/Main.autoWaterDrop:Lcom/dimchig/bedwarsbro/AutoWaterDrop;
+     113: aload_3
+     114: aload         11
+     116: invokevirtual #159                // Method com/dimchig/bedwarsbro/AutoWaterDrop.check:(Lnet/minecraft/client/entity/EntityPlayerSP;Lnet/minecraft/util/Vec3;)V
+     119: aload_0
+     120: pop
+     121: getstatic     #69                 // Field isInvulnerableTimerActive:Z
+     124: ifeq          151
+     127: getstatic     #164                // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+     130: ifeq          151
+     133: getstatic     #168                // Field com/dimchig/bedwarsbro/Main.invulnerableTime:Lcom/dimchig/bedwarsbro/stuff/InvulnerableTime;
+     136: pop
+     137: aload         4
+     139: getfield      #172                // Field net/minecraft/world/World.field_73010_i:Ljava/util/List;
+     142: aload         11
+     144: fload_2
+     145: getstatic     #73                 // Field isInvulnerableTimerSoundsActive:Z
+     148: invokestatic  #178                // Method com/dimchig/bedwarsbro/stuff/InvulnerableTime.scan:(Ljava/util/List;Lnet/minecraft/util/Vec3;FZ)V
+     151: aload_0
+     152: pop
+     153: getstatic     #69                 // Field isInvulnerableTimerActive:Z
+     156: ifeq          183
+     159: getstatic     #164                // Field com/dimchig/bedwarsbro/MyChatListener.IS_IN_GAME:Z
+     162: ifeq          183
+     165: getstatic     #168                // Field com/dimchig/bedwarsbro/Main.invulnerableTime:Lcom/dimchig/bedwarsbro/stuff/InvulnerableTime;
+     168: pop
+     169: aload         4
+     171: getfield      #172                // Field net/minecraft/world/World.field_73010_i:Ljava/util/List;
+     174: aload         11
+     176: fload_2
+     177: getstatic     #73                 // Field isInvulnerableTimerSoundsActive:Z
+     180: invokestatic  #178                // Method com/dimchig/bedwarsbro/stuff/InvulnerableTime.scan:(Ljava/util/List;Lnet/minecraft/util/Vec3;FZ)V
+     183: aload_0
+     184: pop
+     185: getstatic     #77                 // Field isNamePlateActive:Z
+     188: ifeq          211
+     191: getstatic     #182                // Field com/dimchig/bedwarsbro/Main.namePlate:Lcom/dimchig/bedwarsbro/stuff/NamePlate;
+     194: aload         11
+     196: getstatic     #81                 // Field isNamePlateRainbowActive:Z
+     199: getstatic     #98                 // Field isNamePlateTeamColorActive:Z
+     202: getstatic     #87                 // Field rainbowSpeed:I
+     205: getstatic     #93                 // Field namePlateCustomColor:Ljava/lang/String;
+     208: invokevirtual #188                // Method com/dimchig/bedwarsbro/stuff/NamePlate.draw:(Lnet/minecraft/util/Vec3;ZZILjava/lang/String;)V
+     211: getstatic     #190                // Field isLookAtBaseActive:Z
+     214: ifeq          325
+     217: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     220: pop
+     221: getstatic     #198                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     224: ifnonnull     277
+     227: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     230: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     233: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     236: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     239: getfield      #201                // Field net/minecraft/client/entity/EntityPlayerSP.field_71109_bG:F
+     242: ldc           #202                // float 360.0f
+     244: fsub
+     245: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     248: getfield      #119                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     251: getfield      #208                // Field net/minecraft/client/multiplayer/WorldClient.field_73012_v:Ljava/util/Random;
+     254: sipush        720
+     257: invokevirtual #214                // Method java/util/Random.nextInt:(I)I
+     260: i2f
+     261: fadd
+     262: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     265: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     268: getfield      #217                // Field net/minecraft/client/entity/EntityPlayerSP.field_70726_aT:F
+     271: invokevirtual #221                // Method net/minecraft/client/entity/EntityPlayerSP.func_70082_c:(FF)V
+     274: goto          325
+     277: dload         5
+     279: dload         7
+     281: aload_3
+     282: invokevirtual #225                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+     285: f2d
+     286: dadd
+     287: dload         9
+     289: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     292: pop
+     293: getstatic     #198                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     296: getfield      #230                // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posX:I
+     299: i2d
+     300: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     303: pop
+     304: getstatic     #198                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     307: getfield      #233                // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posY:I
+     310: i2d
+     311: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     314: pop
+     315: getstatic     #198                // Field com/dimchig/bedwarsbro/MyChatListener.GAME_BED:Lcom/dimchig/bedwarsbro/stuff/BWBed;
+     318: getfield      #236                // Field com/dimchig/bedwarsbro/stuff/BWBed.part1_posZ:I
+     321: i2d
+     322: invokestatic  #242                // Method com/dimchig/bedwarsbro/stuff/HintsFinder.lookAtPlayer:(DDDDDD)V
+     325: getstatic     #246                // Field com/dimchig/bedwarsbro/Main.rotateBind:Lcom/dimchig/bedwarsbro/stuff/RotateBind;
+     328: invokevirtual #251                // Method com/dimchig/bedwarsbro/stuff/RotateBind.rotate:()V
+     331: aload_0
+     332: pop
+     333: getstatic     #102                // Field isResourcesHologramActive:Z
+     336: ifeq          347
+     339: getstatic     #255                // Field com/dimchig/bedwarsbro/Main.guiResourceHologram:Lcom/dimchig/bedwarsbro/gui/GuiResourceHologram;
+     342: aload         11
+     344: invokevirtual #260                // Method com/dimchig/bedwarsbro/gui/GuiResourceHologram.draw:(Lnet/minecraft/util/Vec3;)V
+     347: getstatic     #264                // Field com/dimchig/bedwarsbro/Main.tntjump:Lcom/dimchig/bedwarsbro/stuff/TNTJump;
+     350: aload         11
+     352: fload_2
+     353: invokevirtual #269                // Method com/dimchig/bedwarsbro/stuff/TNTJump.draw:(Lnet/minecraft/util/Vec3;F)V
+     356: getstatic     #271                // Field STATE:Z
+     359: ifne          363
+     362: return
+     363: invokestatic  #46                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     366: getfield      #275                // Field net/minecraft/client/Minecraft.field_71474_y:Lnet/minecraft/client/settings/GameSettings;
+     369: getfield      #281                // Field net/minecraft/client/settings/GameSettings.field_152399_aq:Lnet/minecraft/client/settings/KeyBinding;
+     372: invokevirtual #286                // Method net/minecraft/client/settings/KeyBinding.func_151468_f:()Z
+     375: ifeq          422
+     378: getstatic     #288                // Field isT_Active:Z
+     381: ifne          388
+     384: iconst_1
+     385: goto          389
+     388: iconst_0
+     389: putstatic     #288                // Field isT_Active:Z
+     392: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     395: pop
+     396: getstatic     #288                // Field isT_Active:Z
+     399: ifeq          412
+     402: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     405: pop
+     406: getstatic     #291                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_PARTY_CHAT:Ljava/lang/String;
+     409: goto          419
+     412: getstatic     #194                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     415: pop
+     416: getstatic     #294                // Field com/dimchig/bedwarsbro/MyChatListener.SOUND_REJECT:Ljava/lang/String;
+     419: invokestatic  #300                // Method com/dimchig/bedwarsbro/MyChatListener.playSound:(Ljava/lang/String;)V
+     422: invokestatic  #305                // Method org/lwjgl/opengl/GL11.glPushMatrix:()V
+     425: sipush        8192
+     428: invokestatic  #309                // Method org/lwjgl/opengl/GL11.glPushAttrib:(I)V
+     431: aload         11
+     433: getfield      #312                // Field net/minecraft/util/Vec3.field_72450_a:D
+     436: dneg
+     437: aload         11
+     439: getfield      #315                // Field net/minecraft/util/Vec3.field_72448_b:D
+     442: dneg
+     443: aload         11
+     445: getfield      #318                // Field net/minecraft/util/Vec3.field_72449_c:D
+     448: dneg
+     449: invokestatic  #321                // Method org/lwjgl/opengl/GL11.glTranslated:(DDD)V
+     452: sipush        2896
+     455: invokestatic  #324                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     458: sipush        3553
+     461: invokestatic  #324                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     464: sipush        2929
+     467: invokestatic  #324                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+     470: invokestatic  #329                // Method net/minecraft/client/renderer/GlStateManager.func_179084_k:()V
+     473: fconst_1
+     474: invokestatic  #333                // Method org/lwjgl/opengl/GL11.glLineWidth:(F)V
+     477: invokestatic  #46                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     480: getfield      #119                // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+     483: getfield      #334                // Field net/minecraft/client/multiplayer/WorldClient.field_73010_i:Ljava/util/List;
+     486: astore        12
+     488: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     491: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     494: getfield      #136                // Field net/minecraft/client/entity/EntityPlayerSP.field_70163_u:D
+     497: getstatic     #48                 // Field mc:Lnet/minecraft/client/Minecraft;
+     500: getfield      #115                // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     503: getfield      #133                // Field net/minecraft/client/entity/EntityPlayerSP.field_70167_r:D
+     506: dsub
+     507: dstore        13
+     509: aload         12
+     511: invokeinterface #340,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     516: astore        15
+     518: aload         15
+     520: invokeinterface #345,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     525: ifeq          816
+     528: aload         15
+     530: invokeinterface #349,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     535: checkcast     #351                // class net/minecraft/entity/player/EntityPlayer
+     538: astore        16
+     540: aload         16
+     542: ifnonnull     548
+     545: goto          518
+     548: aload         16
+     550: aload_3
+     551: if_acmpne     557
+     554: goto          518
+     557: aload         16
+     559: invokevirtual #355                // Method net/minecraft/entity/player/EntityPlayer.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+     562: aload_3
+     563: invokevirtual #356                // Method net/minecraft/client/entity/EntityPlayerSP.func_96124_cp:()Lnet/minecraft/scoreboard/Team;
+     566: if_acmpne     572
+     569: goto          518
+     572: aload         16
+     574: getfield      #357                // Field net/minecraft/entity/player/EntityPlayer.field_70169_q:D
+     577: aload         16
+     579: getfield      #358                // Field net/minecraft/entity/player/EntityPlayer.field_70165_t:D
+     582: aload         16
+     584: getfield      #357                // Field net/minecraft/entity/player/EntityPlayer.field_70169_q:D
+     587: dsub
+     588: fload_2
+     589: f2d
+     590: dmul
+     591: dadd
+     592: dstore        17
+     594: aload         16
+     596: getfield      #359                // Field net/minecraft/entity/player/EntityPlayer.field_70167_r:D
+     599: aload         16
+     601: getfield      #360                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     604: aload         16
+     606: getfield      #359                // Field net/minecraft/entity/player/EntityPlayer.field_70167_r:D
+     609: dsub
+     610: fload_2
+     611: f2d
+     612: dmul
+     613: dadd
+     614: dstore        19
+     616: aload         16
+     618: getfield      #361                // Field net/minecraft/entity/player/EntityPlayer.field_70166_s:D
+     621: aload         16
+     623: getfield      #362                // Field net/minecraft/entity/player/EntityPlayer.field_70161_v:D
+     626: aload         16
+     628: getfield      #361                // Field net/minecraft/entity/player/EntityPlayer.field_70166_s:D
+     631: dsub
+     632: fload_2
+     633: f2d
+     634: dmul
+     635: dadd
+     636: dstore        21
+     638: dload         17
+     640: aload         16
+     642: getfield      #365                // Field net/minecraft/entity/player/EntityPlayer.field_70130_N:F
+     645: fconst_2
+     646: fdiv
+     647: f2d
+     648: dsub
+     649: dstore        23
+     651: dload         21
+     653: aload         16
+     655: getfield      #365                // Field net/minecraft/entity/player/EntityPlayer.field_70130_N:F
+     658: fconst_2
+     659: fdiv
+     660: f2d
+     661: dsub
+     662: dstore        25
+     664: dload         17
+     666: aload         16
+     668: getfield      #365                // Field net/minecraft/entity/player/EntityPlayer.field_70130_N:F
+     671: fconst_2
+     672: fdiv
+     673: f2d
+     674: dadd
+     675: dstore        27
+     677: dload         21
+     679: aload         16
+     681: getfield      #365                // Field net/minecraft/entity/player/EntityPlayer.field_70130_N:F
+     684: fconst_2
+     685: fdiv
+     686: f2d
+     687: dadd
+     688: dstore        29
+     690: aload         16
+     692: invokestatic  #369                // Method com/dimchig/bedwarsbro/MyChatListener.getEntityTeamColor:(Lnet/minecraft/entity/player/EntityPlayer;)Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     695: astore        31
+     697: aload_0
+     698: aload_0
+     699: aload         31
+     701: invokevirtual #373                // Method getColorByTeam:(Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;)Ljava/awt/Color;
+     704: invokespecial #377                // Method setLineColor:(Ljava/awt/Color;)V
+     707: aload_0
+     708: dload         23
+     710: dload         19
+     712: dload         25
+     714: dload         27
+     716: dload         19
+     718: aload         16
+     720: getfield      #380                // Field net/minecraft/entity/player/EntityPlayer.field_70131_O:F
+     723: f2d
+     724: dadd
+     725: dload         29
+     727: invokevirtual #383                // Method drawBox:(DDDDDD)V
+     730: aload         16
+     732: getfield      #360                // Field net/minecraft/entity/player/EntityPlayer.field_70163_u:D
+     735: aload         16
+     737: getfield      #359                // Field net/minecraft/entity/player/EntityPlayer.field_70167_r:D
+     740: dsub
+     741: dstore        32
+     743: getstatic     #288                // Field isT_Active:Z
+     746: ifeq          813
+     749: dload         32
+     751: ldc2_w        #384                // double -1.0d
+     754: dcmpl
+     755: ifle          813
+     758: dload         13
+     760: ldc2_w        #384                // double -1.0d
+     763: dcmpl
+     764: ifle          813
+     767: new           #144                // class net/minecraft/util/Vec3
+     770: dup
+     771: dload         5
+     773: dload         7
+     775: aload_3
+     776: invokevirtual #225                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+     779: f2d
+     780: dadd
+     781: dload         9
+     783: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     786: astore        34
+     788: aload         34
+     790: new           #144                // class net/minecraft/util/Vec3
+     793: dup
+     794: dload         17
+     796: dload         19
+     798: aload         16
+     800: getfield      #388                // Field net/minecraft/entity/player/EntityPlayer.eyeHeight:F
+     803: f2d
+     804: dadd
+     805: dload         21
+     807: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     810: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     813: goto          518
+     816: aload_0
+     817: getfield      #53                 // Field lines:Ljava/util/ArrayList;
+     820: invokevirtual #395                // Method java/util/ArrayList.size:()I
+     823: ifle          912
+     826: aload_0
+     827: getfield      #53                 // Field lines:Ljava/util/ArrayList;
+     830: invokevirtual #396                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     833: astore        15
+     835: aload         15
+     837: invokeinterface #345,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     842: ifeq          912
+     845: aload         15
+     847: invokeinterface #349,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     852: checkcast     #7                  // class com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine
+     855: astore        16
+     857: aload         16
+     859: getfield      #400                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine.pos1:Lnet/minecraft/util/Vec3;
+     862: astore        17
+     864: aload         17
+     866: ifnonnull     890
+     869: new           #144                // class net/minecraft/util/Vec3
+     872: dup
+     873: dload         5
+     875: dload         7
+     877: aload_3
+     878: invokevirtual #225                // Method net/minecraft/client/entity/EntityPlayerSP.func_70047_e:()F
+     881: f2d
+     882: dadd
+     883: dload         9
+     885: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     888: astore        17
+     890: aload_0
+     891: aload         16
+     893: getfield      #404                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine.color:Ljava/awt/Color;
+     896: invokespecial #377                // Method setLineColor:(Ljava/awt/Color;)V
+     899: aload         17
+     901: aload         16
+     903: getfield      #407                // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine.pos2:Lnet/minecraft/util/Vec3;
+     906: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     909: goto          835
+     912: aload_0
+     913: new           #409                // class java/awt/Color
+     916: dup
+     917: fconst_1
+     918: fconst_1
+     919: fconst_1
+     920: fconst_1
+     921: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+     924: invokespecial #377                // Method setLineColor:(Ljava/awt/Color;)V
+     927: invokestatic  #415                // Method org/lwjgl/opengl/GL11.glPopAttrib:()V
+     930: invokestatic  #418                // Method org/lwjgl/opengl/GL11.glPopMatrix:()V
+     933: return
+
+  public java.awt.Color getColorByTeam(com.dimchig.bedwarsbro.CustomScoreboard$TEAM_COLOR);
+    Code:
+       0: new           #409                // class java/awt/Color
+       3: dup
+       4: fconst_0
+       5: fconst_0
+       6: fconst_0
+       7: fconst_1
+       8: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+      11: astore_2
+      12: aload_1
+      13: getstatic     #449                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.RED:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      16: if_acmpne     34
+      19: new           #409                // class java/awt/Color
+      22: dup
+      23: fconst_1
+      24: fconst_0
+      25: fconst_0
+      26: fconst_1
+      27: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+      30: astore_2
+      31: goto          191
+      34: aload_1
+      35: getstatic     #452                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.YELLOW:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      38: if_acmpne     56
+      41: new           #409                // class java/awt/Color
+      44: dup
+      45: fconst_1
+      46: fconst_1
+      47: fconst_0
+      48: fconst_1
+      49: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+      52: astore_2
+      53: goto          191
+      56: aload_1
+      57: getstatic     #455                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GREEN:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      60: if_acmpne     78
+      63: new           #409                // class java/awt/Color
+      66: dup
+      67: fconst_0
+      68: fconst_1
+      69: fconst_0
+      70: fconst_1
+      71: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+      74: astore_2
+      75: goto          191
+      78: aload_1
+      79: getstatic     #458                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.AQUA:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+      82: if_acmpne     100
+      85: new           #409                // class java/awt/Color
+      88: dup
+      89: fconst_0
+      90: fconst_1
+      91: fconst_1
+      92: fconst_1
+      93: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+      96: astore_2
+      97: goto          191
+     100: aload_1
+     101: getstatic     #461                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.BLUE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     104: if_acmpne     122
+     107: new           #409                // class java/awt/Color
+     110: dup
+     111: fconst_0
+     112: fconst_0
+     113: fconst_1
+     114: fconst_1
+     115: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+     118: astore_2
+     119: goto          191
+     122: aload_1
+     123: getstatic     #464                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.PINK:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     126: if_acmpne     144
+     129: new           #409                // class java/awt/Color
+     132: dup
+     133: fconst_1
+     134: fconst_0
+     135: fconst_1
+     136: fconst_1
+     137: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+     140: astore_2
+     141: goto          191
+     144: aload_1
+     145: getstatic     #467                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.WHITE:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     148: if_acmpne     166
+     151: new           #409                // class java/awt/Color
+     154: dup
+     155: fconst_1
+     156: fconst_1
+     157: fconst_1
+     158: fconst_1
+     159: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+     162: astore_2
+     163: goto          191
+     166: aload_1
+     167: getstatic     #470                // Field com/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR.GRAY:Lcom/dimchig/bedwarsbro/CustomScoreboard$TEAM_COLOR;
+     170: if_acmpne     191
+     173: new           #409                // class java/awt/Color
+     176: dup
+     177: ldc_w         #471                // float 0.6f
+     180: ldc_w         #471                // float 0.6f
+     183: ldc_w         #471                // float 0.6f
+     186: fconst_1
+     187: invokespecial #412                // Method java/awt/Color."<init>":(FFFF)V
+     190: astore_2
+     191: aload_2
+     192: areturn
+
+  private void setLineColor(java.awt.Color);
+    Code:
+       0: aload_1
+       1: invokevirtual #474                // Method java/awt/Color.getRed:()I
+       4: i2f
+       5: aload_1
+       6: invokevirtual #477                // Method java/awt/Color.getGreen:()I
+       9: i2f
+      10: aload_1
+      11: invokevirtual #480                // Method java/awt/Color.getBlue:()I
+      14: i2f
+      15: fconst_1
+      16: invokestatic  #483                // Method org/lwjgl/opengl/GL11.glColor4f:(FFFF)V
+      19: return
+
+  public void addLine(net.minecraft.util.Vec3, net.minecraft.util.Vec3, java.awt.Color);
+    Code:
+       0: aload_0
+       1: getfield      #53                 // Field lines:Ljava/util/ArrayList;
+       4: new           #7                  // class com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine
+       7: dup
+       8: aload_0
+       9: aload_1
+      10: aload_2
+      11: aload_3
+      12: invokespecial #488                // Method com/dimchig/bedwarsbro/gui/GuiPlayerFocus$MyLine."<init>":(Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;Ljava/awt/Color;)V
+      15: invokevirtual #492                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      18: pop
+      19: return
+
+  public void clearLines();
+    Code:
+       0: aload_0
+       1: getfield      #53                 // Field lines:Ljava/util/ArrayList;
+       4: invokevirtual #496                // Method java/util/ArrayList.clear:()V
+       7: return
+
+  public void drawFilledSquare(double, double, double, double, double, double);
+    Code:
+       0: sipush        2896
+       3: invokestatic  #324                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+       6: sipush        3042
+       9: invokestatic  #500                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      12: sipush        770
+      15: sipush        771
+      18: invokestatic  #504                // Method org/lwjgl/opengl/GL11.glBlendFunc:(II)V
+      21: bipush        7
+      23: invokestatic  #507                // Method org/lwjgl/opengl/GL11.glBegin:(I)V
+      26: dload_1
+      27: dload_3
+      28: dload         5
+      30: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      33: dload         7
+      35: dload_3
+      36: dload         5
+      38: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      41: dload         7
+      43: dload         9
+      45: dload         11
+      47: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      50: dload_1
+      51: dload         9
+      53: dload         11
+      55: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      58: dload_1
+      59: dload         9
+      61: dload         11
+      63: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      66: dload         7
+      68: dload         9
+      70: dload         11
+      72: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      75: dload         7
+      77: dload_3
+      78: dload         5
+      80: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      83: dload_1
+      84: dload_3
+      85: dload         5
+      87: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      90: invokestatic  #513                // Method org/lwjgl/opengl/GL11.glEnd:()V
+      93: return
+
+  public void drawFilledBox(double, double, double, double, double, double);
+    Code:
+       0: sipush        2896
+       3: invokestatic  #324                // Method org/lwjgl/opengl/GL11.glDisable:(I)V
+       6: sipush        3042
+       9: invokestatic  #500                // Method org/lwjgl/opengl/GL11.glEnable:(I)V
+      12: sipush        770
+      15: sipush        771
+      18: invokestatic  #504                // Method org/lwjgl/opengl/GL11.glBlendFunc:(II)V
+      21: bipush        7
+      23: invokestatic  #507                // Method org/lwjgl/opengl/GL11.glBegin:(I)V
+      26: dload_1
+      27: dload_3
+      28: dload         5
+      30: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      33: dload_1
+      34: dload_3
+      35: dload         11
+      37: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      40: dload_1
+      41: dload         9
+      43: dload         5
+      45: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      48: dload_1
+      49: dload         9
+      51: dload         11
+      53: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      56: dload         7
+      58: dload_3
+      59: dload         5
+      61: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      64: dload         7
+      66: dload_3
+      67: dload         11
+      69: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      72: dload         7
+      74: dload         9
+      76: dload         5
+      78: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      81: dload         7
+      83: dload         9
+      85: dload         11
+      87: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      90: dload         7
+      92: dload         9
+      94: dload         11
+      96: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      99: dload         7
+     101: dload         9
+     103: dload         5
+     105: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     108: dload         7
+     110: dload_3
+     111: dload         11
+     113: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     116: dload         7
+     118: dload_3
+     119: dload         5
+     121: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     124: dload_1
+     125: dload         9
+     127: dload         11
+     129: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     132: dload_1
+     133: dload         9
+     135: dload         5
+     137: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     140: dload_1
+     141: dload_3
+     142: dload         11
+     144: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     147: dload_1
+     148: dload_3
+     149: dload         5
+     151: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     154: dload_1
+     155: dload_3
+     156: dload         5
+     158: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     161: dload         7
+     163: dload_3
+     164: dload         5
+     166: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     169: dload_1
+     170: dload         9
+     172: dload         5
+     174: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     177: dload         7
+     179: dload         9
+     181: dload         5
+     183: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     186: dload_1
+     187: dload_3
+     188: dload         11
+     190: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     193: dload         7
+     195: dload_3
+     196: dload         11
+     198: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     201: dload_1
+     202: dload         9
+     204: dload         11
+     206: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     209: dload         7
+     211: dload         9
+     213: dload         11
+     215: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     218: dload         7
+     220: dload         9
+     222: dload         5
+     224: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     227: dload_1
+     228: dload         9
+     230: dload         5
+     232: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     235: dload         7
+     237: dload_3
+     238: dload         5
+     240: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     243: dload_1
+     244: dload_3
+     245: dload         5
+     247: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     250: dload         7
+     252: dload         9
+     254: dload         11
+     256: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     259: dload_1
+     260: dload         9
+     262: dload         11
+     264: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     267: dload         7
+     269: dload_3
+     270: dload         11
+     272: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     275: dload_1
+     276: dload_3
+     277: dload         11
+     279: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     282: dload_1
+     283: dload_3
+     284: dload         5
+     286: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     289: dload_1
+     290: dload_3
+     291: dload         11
+     293: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     296: dload         7
+     298: dload_3
+     299: dload         5
+     301: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     304: dload         7
+     306: dload_3
+     307: dload         11
+     309: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     312: dload         7
+     314: dload_3
+     315: dload         11
+     317: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     320: dload         7
+     322: dload_3
+     323: dload         5
+     325: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     328: dload_1
+     329: dload_3
+     330: dload         11
+     332: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     335: dload_1
+     336: dload_3
+     337: dload         5
+     339: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     342: dload_1
+     343: dload         9
+     345: dload         5
+     347: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     350: dload_1
+     351: dload         9
+     353: dload         11
+     355: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     358: dload         7
+     360: dload         9
+     362: dload         5
+     364: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     367: dload         7
+     369: dload         9
+     371: dload         11
+     373: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     376: dload         7
+     378: dload         9
+     380: dload         11
+     382: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     385: dload         7
+     387: dload         9
+     389: dload         5
+     391: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     394: dload_1
+     395: dload         9
+     397: dload         11
+     399: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     402: dload_1
+     403: dload         9
+     405: dload         5
+     407: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+     410: invokestatic  #513                // Method org/lwjgl/opengl/GL11.glEnd:()V
+     413: return
+
+  public void drawBox(double, double, double, double, double, double);
+    Code:
+       0: new           #144                // class net/minecraft/util/Vec3
+       3: dup
+       4: dload_1
+       5: dload_3
+       6: dload         5
+       8: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      11: new           #144                // class net/minecraft/util/Vec3
+      14: dup
+      15: dload         7
+      17: dload_3
+      18: dload         5
+      20: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      23: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+      26: new           #144                // class net/minecraft/util/Vec3
+      29: dup
+      30: dload         7
+      32: dload_3
+      33: dload         5
+      35: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      38: new           #144                // class net/minecraft/util/Vec3
+      41: dup
+      42: dload         7
+      44: dload_3
+      45: dload         11
+      47: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      50: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+      53: new           #144                // class net/minecraft/util/Vec3
+      56: dup
+      57: dload         7
+      59: dload_3
+      60: dload         11
+      62: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      65: new           #144                // class net/minecraft/util/Vec3
+      68: dup
+      69: dload_1
+      70: dload_3
+      71: dload         11
+      73: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      76: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+      79: new           #144                // class net/minecraft/util/Vec3
+      82: dup
+      83: dload_1
+      84: dload_3
+      85: dload         11
+      87: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+      90: new           #144                // class net/minecraft/util/Vec3
+      93: dup
+      94: dload_1
+      95: dload_3
+      96: dload         5
+      98: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     101: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     104: new           #144                // class net/minecraft/util/Vec3
+     107: dup
+     108: dload_1
+     109: dload         9
+     111: dload         5
+     113: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     116: new           #144                // class net/minecraft/util/Vec3
+     119: dup
+     120: dload         7
+     122: dload         9
+     124: dload         5
+     126: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     129: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     132: new           #144                // class net/minecraft/util/Vec3
+     135: dup
+     136: dload         7
+     138: dload         9
+     140: dload         5
+     142: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     145: new           #144                // class net/minecraft/util/Vec3
+     148: dup
+     149: dload         7
+     151: dload         9
+     153: dload         11
+     155: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     158: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     161: new           #144                // class net/minecraft/util/Vec3
+     164: dup
+     165: dload         7
+     167: dload         9
+     169: dload         11
+     171: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     174: new           #144                // class net/minecraft/util/Vec3
+     177: dup
+     178: dload_1
+     179: dload         9
+     181: dload         11
+     183: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     186: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     189: new           #144                // class net/minecraft/util/Vec3
+     192: dup
+     193: dload_1
+     194: dload         9
+     196: dload         11
+     198: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     201: new           #144                // class net/minecraft/util/Vec3
+     204: dup
+     205: dload_1
+     206: dload         9
+     208: dload         5
+     210: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     213: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     216: new           #144                // class net/minecraft/util/Vec3
+     219: dup
+     220: dload_1
+     221: dload_3
+     222: dload         5
+     224: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     227: new           #144                // class net/minecraft/util/Vec3
+     230: dup
+     231: dload_1
+     232: dload         9
+     234: dload         5
+     236: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     239: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     242: new           #144                // class net/minecraft/util/Vec3
+     245: dup
+     246: dload_1
+     247: dload_3
+     248: dload         11
+     250: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     253: new           #144                // class net/minecraft/util/Vec3
+     256: dup
+     257: dload_1
+     258: dload         9
+     260: dload         11
+     262: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     265: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     268: new           #144                // class net/minecraft/util/Vec3
+     271: dup
+     272: dload         7
+     274: dload_3
+     275: dload         5
+     277: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     280: new           #144                // class net/minecraft/util/Vec3
+     283: dup
+     284: dload         7
+     286: dload         9
+     288: dload         5
+     290: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     293: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     296: new           #144                // class net/minecraft/util/Vec3
+     299: dup
+     300: dload         7
+     302: dload_3
+     303: dload         11
+     305: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     308: new           #144                // class net/minecraft/util/Vec3
+     311: dup
+     312: dload         7
+     314: dload         9
+     316: dload         11
+     318: invokespecial #147                // Method net/minecraft/util/Vec3."<init>":(DDD)V
+     321: invokestatic  #392                // Method drawLineWithGL:(Lnet/minecraft/util/Vec3;Lnet/minecraft/util/Vec3;)V
+     324: return
+
+  public void drawBoxAroundBlock(double, double, double, double, double, double, double, double, double);
+    Code:
+       0: aload_0
+       1: dload_1
+       2: dload         7
+       4: dadd
+       5: dload_3
+       6: dload         9
+       8: dadd
+       9: dload         5
+      11: dload         11
+      13: dadd
+      14: dload_1
+      15: dload         13
+      17: dadd
+      18: dconst_1
+      19: dsub
+      20: dload_3
+      21: dload         15
+      23: dadd
+      24: dconst_1
+      25: dsub
+      26: dload         5
+      28: dload         17
+      30: dadd
+      31: dconst_1
+      32: dsub
+      33: invokevirtual #524                // Method drawFilledBox:(DDDDDD)V
+      36: return
+
+  public static void drawLineWithGL(net.minecraft.util.Vec3, net.minecraft.util.Vec3);
+    Code:
+       0: iconst_3
+       1: invokestatic  #507                // Method org/lwjgl/opengl/GL11.glBegin:(I)V
+       4: aload_0
+       5: getfield      #312                // Field net/minecraft/util/Vec3.field_72450_a:D
+       8: aload_0
+       9: getfield      #315                // Field net/minecraft/util/Vec3.field_72448_b:D
+      12: aload_0
+      13: getfield      #318                // Field net/minecraft/util/Vec3.field_72449_c:D
+      16: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      19: aload_1
+      20: getfield      #312                // Field net/minecraft/util/Vec3.field_72450_a:D
+      23: aload_1
+      24: getfield      #315                // Field net/minecraft/util/Vec3.field_72448_b:D
+      27: aload_1
+      28: getfield      #318                // Field net/minecraft/util/Vec3.field_72449_c:D
+      31: invokestatic  #510                // Method org/lwjgl/opengl/GL11.glVertex3d:(DDD)V
+      34: invokestatic  #513                // Method org/lwjgl/opengl/GL11.glEnd:()V
+      37: return
+
+  static {};
+    Code:
+       0: iconst_0
+       1: putstatic     #271                // Field STATE:Z
+       4: iconst_0
+       5: putstatic     #65                 // Field isAutoWaterDropActive:Z
+       8: iconst_0
+       9: putstatic     #69                 // Field isInvulnerableTimerActive:Z
+      12: iconst_0
+      13: putstatic     #73                 // Field isInvulnerableTimerSoundsActive:Z
+      16: iconst_0
+      17: putstatic     #77                 // Field isNamePlateActive:Z
+      20: iconst_0
+      21: putstatic     #81                 // Field isNamePlateRainbowActive:Z
+      24: iconst_0
+      25: putstatic     #98                 // Field isNamePlateTeamColorActive:Z
+      28: iconst_0
+      29: putstatic     #102                // Field isResourcesHologramActive:Z
+      32: iconst_1
+      33: putstatic     #87                 // Field rainbowSpeed:I
+      36: ldc_w         #532                // String
+      39: putstatic     #93                 // Field namePlateCustomColor:Ljava/lang/String;
+      42: iconst_0
+      43: putstatic     #288                // Field isT_Active:Z
+      46: iconst_0
+      47: putstatic     #190                // Field isLookAtBaseActive:Z
+      50: iconst_0
+      51: putstatic     #534                // Field cflag:Z
+      54: new           #50                 // class java/util/ArrayList
+      57: dup
+      58: invokespecial #51                 // Method java/util/ArrayList."<init>":()V
+      61: putstatic     #536                // Field cps:Ljava/util/ArrayList;
+      64: return
+}

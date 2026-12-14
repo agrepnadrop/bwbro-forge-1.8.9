@@ -1,0 +1,94 @@
+Compiled from "BWItemsHandler.java"
+public final class com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel extends java.lang.Enum<com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel> {
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel NONE;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel LEATHER;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel CHAIN;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel IRON;
+
+  public static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel DIAMOND;
+
+  private static final com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel[] $VALUES;
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel[] values();
+    Code:
+       0: getstatic     #21                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+       3: invokevirtual #26                 // Method "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;".clone:()Ljava/lang/Object;
+       6: checkcast     #22                 // class "[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;"
+       9: areturn
+
+  public static com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel valueOf(java.lang.String);
+    Code:
+       0: ldc           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+       2: aload_0
+       3: invokestatic  #31                 // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+       6: checkcast     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+       9: areturn
+
+  private com.dimchig.bedwarsbro.stuff.BWItemsHandler$BWItemArmourLevel();
+    Code:
+       0: aload_0
+       1: aload_1
+       2: iload_2
+       3: invokespecial #37                 // Method java/lang/Enum."<init>":(Ljava/lang/String;I)V
+       6: return
+
+  static {};
+    Code:
+       0: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+       3: dup
+       4: ldc           #41                 // String NONE
+       6: iconst_0
+       7: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      10: putstatic     #44                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      13: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+      16: dup
+      17: ldc           #45                 // String LEATHER
+      19: iconst_1
+      20: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      23: putstatic     #47                 // Field LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      26: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+      29: dup
+      30: ldc           #48                 // String CHAIN
+      32: iconst_2
+      33: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      36: putstatic     #50                 // Field CHAIN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      39: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+      42: dup
+      43: ldc           #51                 // String IRON
+      45: iconst_3
+      46: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      49: putstatic     #53                 // Field IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      52: new           #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+      55: dup
+      56: ldc           #54                 // String DIAMOND
+      58: iconst_4
+      59: invokespecial #42                 // Method "<init>":(Ljava/lang/String;I)V
+      62: putstatic     #56                 // Field DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      65: iconst_5
+      66: anewarray     #2                  // class com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel
+      69: dup
+      70: iconst_0
+      71: getstatic     #44                 // Field NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      74: aastore
+      75: dup
+      76: iconst_1
+      77: getstatic     #47                 // Field LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      80: aastore
+      81: dup
+      82: iconst_2
+      83: getstatic     #50                 // Field CHAIN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      86: aastore
+      87: dup
+      88: iconst_3
+      89: getstatic     #53                 // Field IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      92: aastore
+      93: dup
+      94: iconst_4
+      95: getstatic     #56                 // Field DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      98: aastore
+      99: putstatic     #21                 // Field $VALUES:[Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     102: return
+}

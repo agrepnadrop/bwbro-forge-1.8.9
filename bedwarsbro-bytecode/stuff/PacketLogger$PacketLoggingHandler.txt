@@ -1,0 +1,32 @@
+Compiled from "PacketLogger.java"
+class com.dimchig.bedwarsbro.stuff.PacketLogger$PacketLoggingHandler extends io.netty.channel.ChannelDuplexHandler {
+  private com.dimchig.bedwarsbro.stuff.PacketLogger$PacketLoggingHandler();
+    Code:
+       0: aload_0
+       1: invokespecial #14                 // Method io/netty/channel/ChannelDuplexHandler."<init>":()V
+       4: return
+
+  public void write(io.netty.channel.ChannelHandlerContext, java.lang.Object, io.netty.channel.ChannelPromise) throws java.lang.Exception;
+    Code:
+       0: aload_2
+       1: instanceof    #22                 // class net/minecraft/network/Packet
+       4: ifeq          20
+       7: aload_2
+       8: instanceof    #24                 // class net/minecraft/network/play/client/C0EPacketClickWindow
+      11: ifeq          20
+      14: aload_2
+      15: checkcast     #24                 // class net/minecraft/network/play/client/C0EPacketClickWindow
+      18: astore        4
+      20: aload_0
+      21: aload_1
+      22: aload_2
+      23: aload_3
+      24: invokespecial #26                 // Method io/netty/channel/ChannelDuplexHandler.write:(Lio/netty/channel/ChannelHandlerContext;Ljava/lang/Object;Lio/netty/channel/ChannelPromise;)V
+      27: return
+
+  com.dimchig.bedwarsbro.stuff.PacketLogger$PacketLoggingHandler(com.dimchig.bedwarsbro.stuff.PacketLogger$1);
+    Code:
+       0: aload_0
+       1: invokespecial #34                 // Method "<init>":()V
+       4: return
+}

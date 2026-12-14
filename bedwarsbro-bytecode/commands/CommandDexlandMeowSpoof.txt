@@ -1,0 +1,464 @@
+Compiled from "CommandDexlandMeowSpoof.java"
+public class com.dimchig.bedwarsbro.commands.CommandDexlandMeowSpoof extends net.minecraft.command.CommandBase {
+  public static java.lang.String command_text;
+
+  public com.dimchig.bedwarsbro.commands.CommandDexlandMeowSpoof();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: aload_0
+       7: pop
+       8: getstatic     #13                 // Field command_text:Ljava/lang/String;
+      11: ldc           #15                 // String /
+      13: ldc           #17                 // String
+      15: invokevirtual #23                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      18: putstatic     #13                 // Field command_text:Ljava/lang/String;
+      21: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #35                 // String Makes message rainbow setter
+       2: areturn
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: iconst_5
+       1: anewarray     #19                 // class java/lang/String
+       4: dup
+       5: iconst_0
+       6: ldc           #41                 // String kill
+       8: aastore
+       9: dup
+      10: iconst_1
+      11: ldc           #43                 // String death
+      13: aastore
+      14: dup
+      15: iconst_2
+      16: ldc           #45                 // String bed
+      18: aastore
+      19: dup
+      20: iconst_3
+      21: ldc           #47                 // String join
+      23: aastore
+      24: dup
+      25: iconst_4
+      26: ldc           #49                 // String win
+      28: aastore
+      29: astore_3
+      30: ldc           #17                 // String
+      32: astore        4
+      34: aload_3
+      35: astore        5
+      37: aload         5
+      39: arraylength
+      40: istore        6
+      42: iconst_0
+      43: istore        7
+      45: iload         7
+      47: iload         6
+      49: if_icmpge     97
+      52: aload         5
+      54: iload         7
+      56: aaload
+      57: astore        8
+      59: new           #55                 // class java/lang/StringBuilder
+      62: dup
+      63: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+      66: aload         4
+      68: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      71: ldc           #62                 // String &b
+      73: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      76: aload         8
+      78: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      81: ldc           #64                 // String &7/
+      83: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      86: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      89: astore        4
+      91: iinc          7, 1
+      94: goto          45
+      97: aload         4
+      99: iconst_0
+     100: aload         4
+     102: invokevirtual #71                 // Method java/lang/String.length:()I
+     105: iconst_3
+     106: isub
+     107: invokevirtual #75                 // Method java/lang/String.substring:(II)Ljava/lang/String;
+     110: astore        4
+     112: aload_2
+     113: arraylength
+     114: iconst_2
+     115: if_icmpge     222
+     118: new           #55                 // class java/lang/StringBuilder
+     121: dup
+     122: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     125: ldc           #77                 // String &d?????????? ??? 5 ?????????:\n  /
+     127: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     130: aload_0
+     131: pop
+     132: getstatic     #13                 // Field command_text:Ljava/lang/String;
+     135: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     138: ldc           #79                 // String  &e??? &a?????????
+     140: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     143: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     146: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     149: new           #55                 // class java/lang/StringBuilder
+     152: dup
+     153: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     156: ldc           #87                 // String &d?????????? ???? ?????????:\n&f  /
+     158: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     161: aload_0
+     162: pop
+     163: getstatic     #13                 // Field command_text:Ljava/lang/String;
+     166: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     169: ldc           #89                 // String
+     171: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     174: aload         4
+     176: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     179: ldc           #91                 // String  &e??? &a?????????\n     &7(????? ????? %player% ??? &bkill&7)
+     181: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     184: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     187: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     190: new           #55                 // class java/lang/StringBuilder
+     193: dup
+     194: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     197: ldc           #93                 // String &d????????? ??????? ?????????:\n&f  /
+     199: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     202: aload_0
+     203: pop
+     204: getstatic     #13                 // Field command_text:Ljava/lang/String;
+     207: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     210: ldc           #95                 // String  &cfake&bdeath&7/&cfake&bjoin&7/&cfake&bwin &e???
+     212: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     215: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     218: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     221: return
+     222: iconst_1
+     223: istore        5
+     225: ldc           #97                 // String all
+     227: astore        6
+     229: aload_2
+     230: iconst_0
+     231: aaload
+     232: astore        7
+     234: ldc           #17                 // String
+     236: astore        8
+     238: aload_3
+     239: astore        9
+     241: aload         9
+     243: arraylength
+     244: istore        10
+     246: iconst_0
+     247: istore        11
+     249: iload         11
+     251: iload         10
+     253: if_icmpge     358
+     256: aload         9
+     258: iload         11
+     260: aaload
+     261: astore        12
+     263: aload_2
+     264: iconst_0
+     265: aaload
+     266: aload         12
+     268: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     271: ifeq          296
+     274: aload_2
+     275: arraylength
+     276: iconst_3
+     277: if_icmpge     281
+     280: return
+     281: aload         12
+     283: astore        6
+     285: aload_2
+     286: iconst_1
+     287: aaload
+     288: astore        7
+     290: iconst_2
+     291: istore        5
+     293: goto          352
+     296: aload_2
+     297: iconst_0
+     298: aaload
+     299: ldc           #103                // String fake
+     301: invokevirtual #107                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     304: ifeq          352
+     307: aload_2
+     308: iconst_0
+     309: aaload
+     310: aload         12
+     312: invokevirtual #107                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     315: ifeq          352
+     318: new           #55                 // class java/lang/StringBuilder
+     321: dup
+     322: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     325: ldc           #103                // String fake
+     327: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     330: aload         12
+     332: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     335: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     338: astore        6
+     340: aload         12
+     342: astore        8
+     344: aload_2
+     345: iconst_1
+     346: aaload
+     347: astore        7
+     349: iconst_m1
+     350: istore        5
+     352: iinc          11, 1
+     355: goto          249
+     358: aload         6
+     360: ldc           #103                // String fake
+     362: invokevirtual #107                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     365: ifeq          499
+     368: new           #55                 // class java/lang/StringBuilder
+     371: dup
+     372: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     375: ldc           #109                // String ?????? ????????? &e
+     377: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     380: aload         8
+     382: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     385: ldc           #111                // String &f...
+     387: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     390: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     393: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     396: ldc           #17                 // String
+     398: astore        9
+     400: aload         8
+     402: ldc           #43                 // String death
+     404: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     407: ifeq          440
+     410: new           #55                 // class java/lang/StringBuilder
+     413: dup
+     414: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     417: ldc           #113                // String ????,
+     419: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     422: aload         7
+     424: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     427: ldc           #115                // String  ???? ? ??????, ?? ???????
+     429: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     432: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     435: astore        9
+     437: goto          479
+     440: aload         8
+     442: ldc           #47                 // String join
+     444: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     447: ifeq          457
+     450: ldc           #117                // String ???? ??????! ??????? ?????? ????, ?????????? ???????!
+     452: astore        9
+     454: goto          479
+     457: aload         8
+     459: ldc           #49                 // String win
+     461: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     464: ifeq          474
+     467: ldc           #119                // String ?????, ?? ?????, ??? ???????????? ??????? ????? 10 ??????!
+     469: astore        9
+     471: goto          479
+     474: ldc           #121                // String &c??? ????????? ?????? ??????????!\n&c????? ?????? &bdeath&7, &bjoin&7, &bwin
+     476: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     479: aload         9
+     481: invokevirtual #71                 // Method java/lang/String.length:()I
+     484: ifne          488
+     487: return
+     488: getstatic     #127                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     491: pop
+     492: aload         9
+     494: iconst_0
+     495: invokestatic  #133                // Method com/dimchig/bedwarsbro/MyChatListener.addBedwarsMeowMessageToQuee:(Ljava/lang/String;Z)V
+     498: return
+     499: ldc           #17                 // String
+     501: astore        9
+     503: iload         5
+     505: istore        10
+     507: iload         10
+     509: aload_2
+     510: arraylength
+     511: if_icmpge     549
+     514: new           #55                 // class java/lang/StringBuilder
+     517: dup
+     518: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     521: aload         9
+     523: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     526: aload_2
+     527: iload         10
+     529: aaload
+     530: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     533: ldc           #89                 // String
+     535: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     538: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     541: astore        9
+     543: iinc          10, 1
+     546: goto          507
+     549: aload         9
+     551: invokevirtual #136                // Method java/lang/String.trim:()Ljava/lang/String;
+     554: astore        9
+     556: iconst_5
+     557: anewarray     #19                 // class java/lang/String
+     560: dup
+     561: iconst_0
+     562: ldc           #138                // String setkillmsg
+     564: aastore
+     565: dup
+     566: iconst_1
+     567: ldc           #140                // String setdeathmsg
+     569: aastore
+     570: dup
+     571: iconst_2
+     572: ldc           #142                // String setbedmsg
+     574: aastore
+     575: dup
+     576: iconst_3
+     577: ldc           #144                // String setjoinmsg
+     579: aastore
+     580: dup
+     581: iconst_4
+     582: ldc           #146                // String setwinmsg
+     584: aastore
+     585: astore        10
+     587: aload_3
+     588: astore        11
+     590: aload         11
+     592: arraylength
+     593: istore        12
+     595: iconst_0
+     596: istore        13
+     598: iload         13
+     600: iload         12
+     602: if_icmpge     662
+     605: aload         11
+     607: iload         13
+     609: aaload
+     610: astore        14
+     612: aload         6
+     614: aload         14
+     616: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     619: ifeq          656
+     622: iconst_1
+     623: anewarray     #19                 // class java/lang/String
+     626: dup
+     627: iconst_0
+     628: new           #55                 // class java/lang/StringBuilder
+     631: dup
+     632: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     635: ldc           #148                // String set
+     637: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     640: aload         14
+     642: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     645: ldc           #150                // String msg
+     647: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     650: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     653: aastore
+     654: astore        10
+     656: iinc          13, 1
+     659: goto          598
+     662: iconst_0
+     663: istore        11
+     665: invokestatic  #156                // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+     668: invokevirtual #160                // Method net/minecraft/client/Minecraft.func_147114_u:()Lnet/minecraft/client/network/NetHandlerPlayClient;
+     671: invokevirtual #166                // Method net/minecraft/client/network/NetHandlerPlayClient.func_175106_d:()Ljava/util/Collection;
+     674: astore        12
+     676: iconst_0
+     677: istore        13
+     679: aload         12
+     681: invokeinterface #172,  1          // InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;
+     686: astore        14
+     688: aload         14
+     690: invokeinterface #178,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     695: ifeq          763
+     698: aload         14
+     700: invokeinterface #182,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     705: checkcast     #184                // class net/minecraft/client/network/NetworkPlayerInfo
+     708: astore        15
+     710: aload         15
+     712: ifnull        688
+     715: aload         15
+     717: invokevirtual #188                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     720: ifnonnull     726
+     723: goto          688
+     726: aload         15
+     728: invokevirtual #188                // Method net/minecraft/client/network/NetworkPlayerInfo.func_178845_a:()Lcom/mojang/authlib/GameProfile;
+     731: invokevirtual #193                // Method com/mojang/authlib/GameProfile.getName:()Ljava/lang/String;
+     734: astore        16
+     736: aload         16
+     738: ifnonnull     744
+     741: goto          688
+     744: aload         16
+     746: aload         7
+     748: invokevirtual #101                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     751: ifeq          760
+     754: iconst_1
+     755: istore        11
+     757: goto          763
+     760: goto          688
+     763: iload         11
+     765: ifne          797
+     768: new           #55                 // class java/lang/StringBuilder
+     771: dup
+     772: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     775: ldc           #195                // String &c????? &c\"&e
+     777: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     780: aload         7
+     782: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     785: ldc           #197                // String &c\" &c ?? ??????!
+     787: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     790: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     793: invokestatic  #85                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+     796: return
+     797: aload         10
+     799: astore        14
+     801: aload         14
+     803: arraylength
+     804: istore        15
+     806: iconst_0
+     807: istore        16
+     809: iload         16
+     811: iload         15
+     813: if_icmpge     876
+     816: aload         14
+     818: iload         16
+     820: aaload
+     821: astore        17
+     823: new           #55                 // class java/lang/StringBuilder
+     826: dup
+     827: invokespecial #56                 // Method java/lang/StringBuilder."<init>":()V
+     830: aload         7
+     832: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     835: ldc           #199                // String  .
+     837: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     840: aload         17
+     842: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     845: ldc           #89                 // String
+     847: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     850: aload         9
+     852: invokevirtual #60                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+     855: invokevirtual #67                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+     858: astore        18
+     860: getstatic     #127                // Field com/dimchig/bedwarsbro/Main.chatListener:Lcom/dimchig/bedwarsbro/MyChatListener;
+     863: pop
+     864: aload         18
+     866: iconst_0
+     867: invokestatic  #133                // Method com/dimchig/bedwarsbro/MyChatListener.addBedwarsMeowMessageToQuee:(Ljava/lang/String;Z)V
+     870: iinc          16, 1
+     873: goto          809
+     876: return
+
+  static {};
+    Code:
+       0: ldc           #224                // String meowspoof
+       2: putstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: return
+}

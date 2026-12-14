@@ -1,0 +1,23 @@
+Compiled from "MyChatListener.java"
+final class com.dimchig.bedwarsbro.MyChatListener$4 extends java.util.TimerTask {
+  com.dimchig.bedwarsbro.MyChatListener$4();
+    Code:
+       0: aload_0
+       1: invokespecial #18                 // Method java/util/TimerTask."<init>":()V
+       4: return
+
+  public void run();
+    Code:
+       0: getstatic     #27                 // Field com/dimchig/bedwarsbro/Main.bedwarsMeow:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow;
+       3: getstatic     #31                 // Field com/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase.GAME_START:Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;
+       6: ldc           #33                 // String
+       8: invokevirtual #37                 // Method com/dimchig/bedwarsbro/stuff/BedwarsMeow.getNextMessage:(Lcom/dimchig/bedwarsbro/stuff/BedwarsMeow$MsgCase;Ljava/lang/String;)Ljava/lang/String;
+      11: astore_1
+      12: aload_1
+      13: ifnonnull     17
+      16: return
+      17: aload_1
+      18: iconst_1
+      19: invokestatic  #43                 // Method com/dimchig/bedwarsbro/MyChatListener.addBedwarsMeowMessageToQuee:(Ljava/lang/String;Z)V
+      22: return
+}

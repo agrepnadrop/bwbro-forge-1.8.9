@@ -1,0 +1,80 @@
+Compiled from "HintsItemTracker.java"
+public class com.dimchig.bedwarsbro.stuff.HintsItemTracker {
+  public com.dimchig.bedwarsbro.stuff.HintsItemTracker();
+    Code:
+       0: aload_0
+       1: invokespecial #9                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public void scan();
+    Code:
+       0: invokestatic  #18                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+       3: getfield      #22                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+       6: getfield      #28                 // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+       9: getfield      #34                 // Field net/minecraft/entity/player/InventoryPlayer.field_70462_a:[Lnet/minecraft/item/ItemStack;
+      12: astore_1
+      13: iconst_0
+      14: istore_2
+      15: iconst_0
+      16: istore_3
+      17: iconst_0
+      18: istore        4
+      20: aload_1
+      21: astore        5
+      23: aload         5
+      25: arraylength
+      26: istore        6
+      28: iconst_0
+      29: istore        7
+      31: iload         7
+      33: iload         6
+      35: if_icmpge     121
+      38: aload         5
+      40: iload         7
+      42: aaload
+      43: astore        8
+      45: aload         8
+      47: ifnull        115
+      50: aload         8
+      52: invokevirtual #41                 // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+      55: ldc           #43                 // String item.diamond
+      57: invokevirtual #49                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      60: ifeq          71
+      63: iload_3
+      64: aload         8
+      66: getfield      #53                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      69: iadd
+      70: istore_3
+      71: aload         8
+      73: invokevirtual #41                 // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+      76: ldc           #55                 // String item.emerald
+      78: invokevirtual #49                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      81: ifeq          92
+      84: iload_2
+      85: aload         8
+      87: getfield      #53                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+      90: iadd
+      91: istore_2
+      92: aload         8
+      94: invokevirtual #41                 // Method net/minecraft/item/ItemStack.func_77977_a:()Ljava/lang/String;
+      97: ldc           #57                 // String cloth
+      99: invokevirtual #61                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     102: ifeq          115
+     105: iload         4
+     107: aload         8
+     109: getfield      #53                 // Field net/minecraft/item/ItemStack.field_77994_a:I
+     112: iadd
+     113: istore        4
+     115: iinc          7, 1
+     118: goto          31
+     121: getstatic     #67                 // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     124: iload_3
+     125: invokevirtual #73                 // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setDiamonds:(I)V
+     128: getstatic     #67                 // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     131: iload_2
+     132: invokevirtual #76                 // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setEmeralds:(I)V
+     135: getstatic     #67                 // Field com/dimchig/bedwarsbro/Main.guiOnScreen:Lcom/dimchig/bedwarsbro/gui/GuiOnScreen;
+     138: iload         4
+     140: invokevirtual #79                 // Method com/dimchig/bedwarsbro/gui/GuiOnScreen.setBlocks:(I)V
+     143: return
+}

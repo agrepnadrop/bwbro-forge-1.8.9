@@ -1,0 +1,297 @@
+Compiled from "BedAutoTool.java"
+public class com.dimchig.bedwarsbro.stuff.BedAutoTool {
+  static net.minecraft.client.Minecraft mc;
+
+  public boolean isActive;
+
+  public com.dimchig.bedwarsbro.stuff.BedAutoTool();
+    Code:
+       0: aload_0
+       1: invokespecial #23                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: putfield      #25                 // Field isActive:Z
+       9: invokestatic  #31                 // Method net/minecraft/client/Minecraft.func_71410_x:()Lnet/minecraft/client/Minecraft;
+      12: putstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+      15: aload_0
+      16: invokevirtual #36                 // Method updateBooleans:()V
+      19: return
+
+  public void updateBooleans();
+    Code:
+       0: aload_0
+       1: invokestatic  #44                 // Method com/dimchig/bedwarsbro/stuff/HintsValidator.isBedAutoToolActive:()Z
+       4: putfield      #25                 // Field isActive:Z
+       7: return
+
+  public void handleTools();
+    Code:
+       0: aload_0
+       1: getfield      #25                 // Field isActive:Z
+       4: ifne          8
+       7: return
+       8: iconst_0
+       9: invokestatic  #51                 // Method org/lwjgl/input/Mouse.isButtonDown:(I)Z
+      12: ifne          16
+      15: return
+      16: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+      19: getfield      #55                 // Field net/minecraft/client/Minecraft.field_71476_x:Lnet/minecraft/util/MovingObjectPosition;
+      22: astore_1
+      23: aload_1
+      24: ifnull        37
+      27: aload_1
+      28: getfield      #59                 // Field net/minecraft/util/MovingObjectPosition.field_72313_a:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+      31: getstatic     #62                 // Field net/minecraft/util/MovingObjectPosition$MovingObjectType.BLOCK:Lnet/minecraft/util/MovingObjectPosition$MovingObjectType;
+      34: if_acmpeq     38
+      37: return
+      38: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+      41: getfield      #66                 // Field net/minecraft/client/Minecraft.field_71441_e:Lnet/minecraft/client/multiplayer/WorldClient;
+      44: aload_1
+      45: invokevirtual #70                 // Method net/minecraft/util/MovingObjectPosition.func_178782_a:()Lnet/minecraft/util/BlockPos;
+      48: invokevirtual #76                 // Method net/minecraft/client/multiplayer/WorldClient.func_180495_p:(Lnet/minecraft/util/BlockPos;)Lnet/minecraft/block/state/IBlockState;
+      51: astore_2
+      52: aload_2
+      53: ifnull        65
+      56: aload_2
+      57: invokeinterface #82,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+      62: ifnonnull     66
+      65: return
+      66: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+      69: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+      72: invokevirtual #92                 // Method net/minecraft/client/entity/EntityPlayerSP.func_71045_bC:()Lnet/minecraft/item/ItemStack;
+      75: astore_3
+      76: aload_3
+      77: ifnull        87
+      80: aload_3
+      81: invokevirtual #98                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      84: ifnonnull     88
+      87: return
+      88: aload_3
+      89: invokevirtual #98                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+      92: invokevirtual #104                // Method net/minecraft/item/Item.func_77658_a:()Ljava/lang/String;
+      95: astore        4
+      97: aload         4
+      99: ldc           #106                // String pickaxe
+     101: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     104: ifne          128
+     107: aload         4
+     109: ldc           #114                // String hatchet
+     111: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     114: ifne          128
+     117: aload         4
+     119: ldc           #116                // String shears
+     121: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     124: ifne          128
+     127: return
+     128: ldc2_w        #117                // double 99999.0d
+     131: dstore        5
+     133: getstatic     #124                // Field com/dimchig/bedwarsbro/Main.minimap:Lcom/dimchig/bedwarsbro/gui/GuiMinimap;
+     136: pop
+     137: getstatic     #128                // Field com/dimchig/bedwarsbro/gui/GuiMinimap.bedsFound:Ljava/util/ArrayList;
+     140: invokevirtual #134                // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+     143: astore        7
+     145: aload         7
+     147: invokeinterface #139,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     152: ifeq          238
+     155: aload         7
+     157: invokeinterface #143,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     162: checkcast     #7                  // class com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed
+     165: astore        8
+     167: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+     170: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     173: getfield      #147                // Field net/minecraft/client/entity/EntityPlayerSP.field_70165_t:D
+     176: aload         8
+     178: getfield      #151                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos:Lnet/minecraft/util/BlockPos;
+     181: invokevirtual #157                // Method net/minecraft/util/BlockPos.func_177958_n:()I
+     184: i2d
+     185: dsub
+     186: ldc2_w        #158                // double 2.0d
+     189: invokestatic  #165                // Method java/lang/Math.pow:(DD)D
+     192: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+     195: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     198: getfield      #168                // Field net/minecraft/client/entity/EntityPlayerSP.field_70161_v:D
+     201: aload         8
+     203: getfield      #151                // Field com/dimchig/bedwarsbro/gui/GuiMinimap$MyBed.pos:Lnet/minecraft/util/BlockPos;
+     206: invokevirtual #171                // Method net/minecraft/util/BlockPos.func_177952_p:()I
+     209: i2d
+     210: dsub
+     211: ldc2_w        #158                // double 2.0d
+     214: invokestatic  #165                // Method java/lang/Math.pow:(DD)D
+     217: dadd
+     218: invokestatic  #175                // Method java/lang/Math.sqrt:(D)D
+     221: dstore        9
+     223: dload         9
+     225: dload         5
+     227: dcmpg
+     228: ifge          235
+     231: dload         9
+     233: dstore        5
+     235: goto          145
+     238: dload         5
+     240: ldc2_w        #176                // double 20.0d
+     243: dcmpl
+     244: ifle          248
+     247: return
+     248: aload_2
+     249: invokeinterface #82,  1           // InterfaceMethod net/minecraft/block/state/IBlockState.func_177230_c:()Lnet/minecraft/block/Block;
+     254: astore        7
+     256: bipush        6
+     258: anewarray     #179                // class net/minecraft/block/Block
+     261: dup
+     262: iconst_0
+     263: getstatic     #185                // Field net/minecraft/init/Blocks.field_150325_L:Lnet/minecraft/block/Block;
+     266: aastore
+     267: dup
+     268: iconst_1
+     269: getstatic     #188                // Field net/minecraft/init/Blocks.field_150344_f:Lnet/minecraft/block/Block;
+     272: aastore
+     273: dup
+     274: iconst_2
+     275: getstatic     #191                // Field net/minecraft/init/Blocks.field_150468_ap:Lnet/minecraft/block/Block;
+     278: aastore
+     279: dup
+     280: iconst_3
+     281: getstatic     #194                // Field net/minecraft/init/Blocks.field_150406_ce:Lnet/minecraft/block/Block;
+     284: aastore
+     285: dup
+     286: iconst_4
+     287: getstatic     #197                // Field net/minecraft/init/Blocks.field_150377_bs:Lnet/minecraft/block/Block;
+     290: aastore
+     291: dup
+     292: iconst_5
+     293: getstatic     #200                // Field net/minecraft/init/Blocks.field_150343_Z:Lnet/minecraft/block/Block;
+     296: aastore
+     297: astore        8
+     299: iconst_0
+     300: istore        9
+     302: aload         8
+     304: astore        10
+     306: aload         10
+     308: arraylength
+     309: istore        11
+     311: iconst_0
+     312: istore        12
+     314: iload         12
+     316: iload         11
+     318: if_icmpge     347
+     321: aload         10
+     323: iload         12
+     325: aaload
+     326: astore        13
+     328: aload         13
+     330: aload         7
+     332: if_acmpne     341
+     335: iconst_1
+     336: istore        9
+     338: goto          347
+     341: iinc          12, 1
+     344: goto          314
+     347: iload         9
+     349: ifne          353
+     352: return
+     353: iconst_m1
+     354: istore        10
+     356: iconst_m1
+     357: istore        11
+     359: iconst_m1
+     360: istore        12
+     362: iconst_0
+     363: istore        13
+     365: iload         13
+     367: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+     370: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     373: getfield      #206                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     376: pop
+     377: invokestatic  #211                // Method net/minecraft/entity/player/InventoryPlayer.func_70451_h:()I
+     380: if_icmpge     491
+     383: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+     386: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     389: getfield      #206                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     392: getfield      #215                // Field net/minecraft/entity/player/InventoryPlayer.field_70462_a:[Lnet/minecraft/item/ItemStack;
+     395: iload         13
+     397: aaload
+     398: astore        14
+     400: aload         14
+     402: ifnonnull     408
+     405: goto          485
+     408: aload         14
+     410: invokevirtual #98                 // Method net/minecraft/item/ItemStack.func_77973_b:()Lnet/minecraft/item/Item;
+     413: astore        15
+     415: aload         15
+     417: ifnonnull     423
+     420: goto          485
+     423: aload         14
+     425: invokevirtual #218                // Method net/minecraft/item/ItemStack.func_82833_r:()Ljava/lang/String;
+     428: ifnonnull     434
+     431: goto          485
+     434: aload         15
+     436: invokevirtual #104                // Method net/minecraft/item/Item.func_77658_a:()Ljava/lang/String;
+     439: ldc           #106                // String pickaxe
+     441: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     444: ifeq          451
+     447: iload         13
+     449: istore        10
+     451: aload         15
+     453: invokevirtual #104                // Method net/minecraft/item/Item.func_77658_a:()Ljava/lang/String;
+     456: ldc           #114                // String hatchet
+     458: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     461: ifeq          468
+     464: iload         13
+     466: istore        11
+     468: aload         15
+     470: invokevirtual #104                // Method net/minecraft/item/Item.func_77658_a:()Ljava/lang/String;
+     473: ldc           #116                // String shears
+     475: invokevirtual #112                // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     478: ifeq          485
+     481: iload         13
+     483: istore        12
+     485: iinc          13, 1
+     488: goto          365
+     491: iconst_m1
+     492: istore        13
+     494: iload         12
+     496: iconst_m1
+     497: if_icmpeq     515
+     500: aload         7
+     502: getstatic     #185                // Field net/minecraft/init/Blocks.field_150325_L:Lnet/minecraft/block/Block;
+     505: if_acmpne     515
+     508: iload         12
+     510: istore        13
+     512: goto          578
+     515: iload         10
+     517: iconst_m1
+     518: if_icmpeq     552
+     521: aload         7
+     523: getstatic     #197                // Field net/minecraft/init/Blocks.field_150377_bs:Lnet/minecraft/block/Block;
+     526: if_acmpeq     545
+     529: aload         7
+     531: getstatic     #200                // Field net/minecraft/init/Blocks.field_150343_Z:Lnet/minecraft/block/Block;
+     534: if_acmpeq     545
+     537: aload         7
+     539: getstatic     #194                // Field net/minecraft/init/Blocks.field_150406_ce:Lnet/minecraft/block/Block;
+     542: if_acmpne     552
+     545: iload         10
+     547: istore        13
+     549: goto          578
+     552: iload         11
+     554: iconst_m1
+     555: if_icmpeq     578
+     558: aload         7
+     560: getstatic     #188                // Field net/minecraft/init/Blocks.field_150344_f:Lnet/minecraft/block/Block;
+     563: if_acmpeq     574
+     566: aload         7
+     568: getstatic     #191                // Field net/minecraft/init/Blocks.field_150468_ap:Lnet/minecraft/block/Block;
+     571: if_acmpne     578
+     574: iload         11
+     576: istore        13
+     578: iload         13
+     580: iconst_m1
+     581: if_icmpne     585
+     584: return
+     585: getstatic     #33                 // Field mc:Lnet/minecraft/client/Minecraft;
+     588: getfield      #86                 // Field net/minecraft/client/Minecraft.field_71439_g:Lnet/minecraft/client/entity/EntityPlayerSP;
+     591: getfield      #206                // Field net/minecraft/client/entity/EntityPlayerSP.field_71071_by:Lnet/minecraft/entity/player/InventoryPlayer;
+     594: iload         13
+     596: putfield      #222                // Field net/minecraft/entity/player/InventoryPlayer.field_70461_c:I
+     599: return
+}

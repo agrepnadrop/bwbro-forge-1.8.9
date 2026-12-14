@@ -1,0 +1,83 @@
+Compiled from "CommandEnableESP.java"
+public class com.dimchig.bedwarsbro.commands.CommandEnableESP extends net.minecraft.command.CommandBase {
+  public static java.lang.String command_text;
+
+  public com.dimchig.bedwarsbro.commands.CommandEnableESP();
+    Code:
+       0: aload_0
+       1: invokespecial #11                 // Method net/minecraft/command/CommandBase."<init>":()V
+       4: aload_0
+       5: pop
+       6: aload_0
+       7: pop
+       8: getstatic     #13                 // Field command_text:Ljava/lang/String;
+      11: ldc           #15                 // String /
+      13: ldc           #17                 // String
+      15: invokevirtual #23                 // Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+      18: putstatic     #13                 // Field command_text:Ljava/lang/String;
+      21: return
+
+  public boolean func_71519_b(net.minecraft.command.ICommandSender);
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  public java.lang.String func_71517_b();
+    Code:
+       0: aload_0
+       1: pop
+       2: getstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: areturn
+
+  public java.lang.String func_71518_a(net.minecraft.command.ICommandSender);
+    Code:
+       0: ldc           #35                 // String Toggle bwesp
+       2: areturn
+
+  public void func_71515_b(net.minecraft.command.ICommandSender, java.lang.String[]) throws net.minecraft.command.CommandException;
+    Code:
+       0: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+       3: pop
+       4: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+       7: pop
+       8: getstatic     #51                 // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+      11: ifne          18
+      14: iconst_1
+      15: goto          19
+      18: iconst_0
+      19: putstatic     #51                 // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+      22: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      25: pop
+      26: iconst_0
+      27: putstatic     #54                 // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.isT_Active:Z
+      30: new           #56                 // class java/lang/StringBuilder
+      33: dup
+      34: invokespecial #57                 // Method java/lang/StringBuilder."<init>":()V
+      37: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      40: pop
+      41: getstatic     #51                 // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+      44: ifeq          52
+      47: ldc           #59                 // String &a
+      49: goto          54
+      52: ldc           #61                 // String &c
+      54: invokevirtual #69                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      57: ldc           #71                 // String ESP
+      59: invokevirtual #69                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      62: getstatic     #45                 // Field com/dimchig/bedwarsbro/Main.playerFocus:Lcom/dimchig/bedwarsbro/gui/GuiPlayerFocus;
+      65: pop
+      66: getstatic     #51                 // Field com/dimchig/bedwarsbro/gui/GuiPlayerFocus.STATE:Z
+      69: ifeq          77
+      72: ldc           #73                 // String ???????
+      74: goto          79
+      77: ldc           #75                 // String ????????
+      79: invokevirtual #69                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      82: invokevirtual #78                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+      85: invokestatic  #84                 // Method com/dimchig/bedwarsbro/ChatSender.addText:(Ljava/lang/String;)V
+      88: return
+
+  static {};
+    Code:
+       0: ldc           #88                 // String bwesp
+       2: putstatic     #13                 // Field command_text:Ljava/lang/String;
+       5: return
+}

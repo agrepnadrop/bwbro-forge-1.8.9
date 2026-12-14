@@ -1,0 +1,78 @@
+Compiled from "MyChatListener.java"
+public class com.dimchig.bedwarsbro.MyChatListener$MyStatistic {
+  public java.lang.String player;
+
+  public int category_kills_cnt;
+
+  public int category_kills_place;
+
+  public int category_deathes_cnt;
+
+  public int category_deathes_place;
+
+  public int category_games_cnt;
+
+  public int category_games_place;
+
+  public int category_wins_cnt;
+
+  public int category_wins_place;
+
+  public int category_beds_cnt;
+
+  public int category_beds_place;
+
+  public float percentage_kill_to_death;
+
+  public float percentage_games_to_wins;
+
+  public int best_ranking;
+
+  public com.dimchig.bedwarsbro.MyChatListener$MyStatistic(java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #30                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #32                 // Field player:Ljava/lang/String;
+       9: aload_0
+      10: iconst_0
+      11: putfield      #34                 // Field category_kills_cnt:I
+      14: aload_0
+      15: iconst_0
+      16: putfield      #36                 // Field category_kills_place:I
+      19: aload_0
+      20: iconst_0
+      21: putfield      #38                 // Field category_deathes_cnt:I
+      24: aload_0
+      25: iconst_0
+      26: putfield      #40                 // Field category_deathes_place:I
+      29: aload_0
+      30: iconst_0
+      31: putfield      #42                 // Field category_games_cnt:I
+      34: aload_0
+      35: iconst_0
+      36: putfield      #44                 // Field category_games_place:I
+      39: aload_0
+      40: iconst_0
+      41: putfield      #46                 // Field category_wins_cnt:I
+      44: aload_0
+      45: iconst_0
+      46: putfield      #48                 // Field category_wins_place:I
+      49: aload_0
+      50: iconst_0
+      51: putfield      #50                 // Field category_beds_cnt:I
+      54: aload_0
+      55: iconst_0
+      56: putfield      #52                 // Field category_beds_place:I
+      59: aload_0
+      60: ldc           #53                 // float -1.0f
+      62: putfield      #55                 // Field percentage_kill_to_death:F
+      65: aload_0
+      66: ldc           #53                 // float -1.0f
+      68: putfield      #57                 // Field percentage_games_to_wins:F
+      71: aload_0
+      72: iconst_m1
+      73: putfield      #59                 // Field best_ranking:I
+      76: return
+}

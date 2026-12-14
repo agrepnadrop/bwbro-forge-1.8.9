@@ -1,0 +1,23 @@
+Compiled from "GuiMinimapOLD.java"
+public class com.dimchig.bedwarsbro.gui.GuiMinimapOLD$Pos {
+  public double x;
+
+  public double y;
+
+  public double z;
+
+  public com.dimchig.bedwarsbro.gui.GuiMinimapOLD$Pos(double, double, double);
+    Code:
+       0: aload_0
+       1: invokespecial #17                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: dload_1
+       6: putfield      #19                 // Field x:D
+       9: aload_0
+      10: dload_3
+      11: putfield      #21                 // Field y:D
+      14: aload_0
+      15: dload         5
+      17: putfield      #23                 // Field z:D
+      20: return
+}

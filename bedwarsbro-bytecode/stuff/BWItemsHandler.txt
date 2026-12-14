@@ -1,0 +1,767 @@
+Compiled from "BWItemsHandler.java"
+public class com.dimchig.bedwarsbro.stuff.BWItemsHandler {
+  public static java.util.ArrayList<com.dimchig.bedwarsbro.stuff.BWItem> bwitems;
+
+  public com.dimchig.bedwarsbro.stuff.BWItemsHandler();
+    Code:
+       0: aload_0
+       1: invokespecial #27                 // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static com.dimchig.bedwarsbro.stuff.BWItem findItem(java.lang.String, java.lang.String);
+    Code:
+       0: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+       3: invokevirtual #39                 // Method java/util/ArrayList.size:()I
+       6: ifne          12
+       9: invokestatic  #42                 // Method initBWItems:()V
+      12: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      15: invokevirtual #46                 // Method java/util/ArrayList.iterator:()Ljava/util/Iterator;
+      18: astore_2
+      19: aload_2
+      20: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      25: ifeq          327
+      28: aload_2
+      29: invokeinterface #56,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      34: checkcast     #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+      37: astore_3
+      38: aload_0
+      39: aload_3
+      40: getfield      #62                 // Field com/dimchig/bedwarsbro/stuff/BWItem.local_name:Ljava/lang/String;
+      43: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      46: ifeq          324
+      49: aload_1
+      50: aload_3
+      51: getfield      #71                 // Field com/dimchig/bedwarsbro/stuff/BWItem.display_name:Ljava/lang/String;
+      54: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      57: ifeq          324
+      60: aload_3
+      61: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      64: getstatic     #78                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_WOOL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      67: if_acmpeq     80
+      70: aload_3
+      71: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      74: getstatic     #81                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_CLAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      77: if_acmpne     232
+      80: getstatic     #85                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.WHITE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      83: astore        4
+      85: aload_0
+      86: ldc           #87                 // String .red
+      88: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+      91: ifeq          102
+      94: getstatic     #90                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.RED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+      97: astore        4
+      99: goto          201
+     102: aload_0
+     103: ldc           #92                 // String .yellow
+     105: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     108: ifeq          119
+     111: getstatic     #95                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.YELLOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     114: astore        4
+     116: goto          201
+     119: aload_0
+     120: ldc           #97                 // String .lime
+     122: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     125: ifeq          136
+     128: getstatic     #100                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.GREEN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     131: astore        4
+     133: goto          201
+     136: aload_0
+     137: ldc           #102                // String .lightBlue
+     139: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     142: ifeq          153
+     145: getstatic     #105                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.AQUA:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     148: astore        4
+     150: goto          201
+     153: aload_0
+     154: ldc           #107                // String .blue
+     156: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     159: ifeq          170
+     162: getstatic     #110                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.BLUE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     165: astore        4
+     167: goto          201
+     170: aload_0
+     171: ldc           #112                // String .pink
+     173: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     176: ifeq          187
+     179: getstatic     #115                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.PINK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     182: astore        4
+     184: goto          201
+     187: aload_0
+     188: ldc           #117                // String .gray
+     190: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     193: ifeq          201
+     196: getstatic     #120                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor.GRAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     199: astore        4
+     201: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     204: dup
+     205: aload_0
+     206: aload_1
+     207: aload_3
+     208: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     211: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     214: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     217: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     220: astore        5
+     222: aload         5
+     224: aload         4
+     226: putfield      #133                // Field com/dimchig/bedwarsbro/stuff/BWItem.color:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemColor;
+     229: aload         5
+     231: areturn
+     232: aload_3
+     233: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     236: getstatic     #136                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_REGENERATION:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     239: if_acmpne     262
+     242: aload_1
+     243: ldc           #138                // String ????????
+     245: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     248: ifne          260
+     251: aload_1
+     252: ldc           #140                // String egeneratio
+     254: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     257: ifeq          19
+     260: aload_3
+     261: areturn
+     262: aload_3
+     263: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     266: getstatic     #143                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     269: if_acmpne     292
+     272: aload_1
+     273: ldc           #145                // String ????????????
+     275: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     278: ifne          290
+     281: aload_1
+     282: ldc           #147                // String wiftnes
+     284: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     287: ifeq          19
+     290: aload_3
+     291: areturn
+     292: aload_3
+     293: getfield      #75                 // Field com/dimchig/bedwarsbro/stuff/BWItem.type:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     296: getstatic     #150                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_HEAL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     299: if_acmpne     322
+     302: aload_1
+     303: ldc           #152                // String ??????
+     305: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     308: ifne          320
+     311: aload_1
+     312: ldc           #154                // String ealin
+     314: invokevirtual #68                 // Method java/lang/String.contains:(Ljava/lang/CharSequence;)Z
+     317: ifeq          19
+     320: aload_3
+     321: areturn
+     322: aload_3
+     323: areturn
+     324: goto          19
+     327: aconst_null
+     328: areturn
+
+  public static void initBWItems();
+    Code:
+       0: new           #35                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #158                // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      10: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      13: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+      16: dup
+      17: ldc           #160                // String appleGold
+      19: ldc           #162                // String
+      21: getstatic     #165                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.FOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      24: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+      27: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      30: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+      33: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      36: pop
+      37: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      40: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+      43: dup
+      44: ldc           #171                // String arrow
+      46: ldc           #162                // String
+      48: getstatic     #174                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARROW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      51: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+      54: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      57: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+      60: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      63: pop
+      64: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      67: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+      70: dup
+      71: ldc           #176                // String bootsCloth
+      73: ldc           #162                // String
+      75: getstatic     #179                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+      78: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+      81: getstatic     #182                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+      84: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+      87: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+      90: pop
+      91: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      94: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+      97: dup
+      98: ldc           #184                // String bootsChain
+     100: ldc           #162                // String
+     102: getstatic     #179                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     105: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     108: getstatic     #187                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.CHAIN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     111: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     114: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     117: pop
+     118: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     121: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     124: dup
+     125: ldc           #189                // String bootsIron
+     127: ldc           #162                // String
+     129: getstatic     #179                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     132: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     135: getstatic     #192                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     138: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     141: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     144: pop
+     145: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     148: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     151: dup
+     152: ldc           #194                // String bootsDiamond
+     154: ldc           #162                // String
+     156: getstatic     #179                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_BOOTS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     159: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     162: getstatic     #197                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     165: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     168: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     171: pop
+     172: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     175: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     178: dup
+     179: ldc           #199                // String bow
+     181: ldc           #162                // String
+     183: getstatic     #202                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BOW:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     186: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     189: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     192: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     195: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     198: pop
+     199: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     202: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     205: dup
+     206: ldc           #204                // String bucketWater
+     208: ldc           #162                // String
+     210: getstatic     #207                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BUCKET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     213: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     216: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     219: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     222: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     225: pop
+     226: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     229: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     232: dup
+     233: ldc           #209                // String chestplateCloth
+     235: ldc           #162                // String
+     237: getstatic     #212                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_CHESTPLATE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     240: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     243: getstatic     #182                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     246: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     249: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     252: pop
+     253: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     256: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     259: dup
+     260: ldc           #214                // String helmetCloth
+     262: ldc           #162                // String
+     264: getstatic     #217                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_HELMET:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     267: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     270: getstatic     #182                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     273: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     276: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     279: pop
+     280: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     283: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     286: dup
+     287: ldc           #219                // String clayHardenedStained
+     289: ldc           #162                // String
+     291: getstatic     #81                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_CLAY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     294: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     297: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     300: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     303: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     306: pop
+     307: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     310: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     313: dup
+     314: ldc           #221                // String cloth
+     316: ldc           #162                // String
+     318: getstatic     #78                 // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_WOOL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     321: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     324: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     327: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     330: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     333: pop
+     334: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     337: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     340: dup
+     341: ldc           #223                // String compass
+     343: ldc           #225                // String ?a?????? ???????
+     345: getstatic     #228                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.COMPASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     348: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     351: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     354: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     357: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     360: pop
+     361: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     364: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     367: dup
+     368: ldc           #230                // String diamond
+     370: ldc           #162                // String
+     372: getstatic     #232                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     375: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     378: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     381: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     384: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     387: pop
+     388: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     391: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     394: dup
+     395: ldc           #234                // String egg
+     397: ldc           #236                // String ?a??????? ?????
+     399: getstatic     #239                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BRIDGE_EGG:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     402: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     405: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     408: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     411: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     414: pop
+     415: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     418: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     421: dup
+     422: ldc           #241                // String emerald
+     424: ldc           #162                // String
+     426: getstatic     #244                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.EMERALD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     429: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     432: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     435: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     438: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     441: pop
+     442: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     445: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     448: dup
+     449: ldc           #246                // String enderPearl
+     451: ldc           #162                // String
+     453: getstatic     #249                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.PEARL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     456: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     459: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     462: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     465: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     468: pop
+     469: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     472: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     475: dup
+     476: ldc           #251                // String fireball
+     478: ldc           #162                // String
+     480: getstatic     #254                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.FIREBALL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     483: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     486: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     489: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     492: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     495: pop
+     496: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     499: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     502: dup
+     503: ldc_w         #256                // String glass
+     506: ldc           #162                // String
+     508: getstatic     #259                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_GLASS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     511: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     514: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     517: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     520: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     523: pop
+     524: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     527: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     530: dup
+     531: ldc_w         #261                // String glassBottle
+     534: ldc           #162                // String
+     536: getstatic     #264                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_EMPTY:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     539: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     542: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     545: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     548: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     551: pop
+     552: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     555: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     558: dup
+     559: ldc_w         #266                // String hatchetWood
+     562: ldc           #162                // String
+     564: getstatic     #269                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     567: getstatic     #272                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     570: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     573: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     576: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     579: pop
+     580: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     583: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     586: dup
+     587: ldc_w         #274                // String hatchetStone
+     590: ldc           #162                // String
+     592: getstatic     #269                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     595: getstatic     #277                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.STONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     598: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     601: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     604: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     607: pop
+     608: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     611: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     614: dup
+     615: ldc_w         #279                // String hatchetIron
+     618: ldc           #162                // String
+     620: getstatic     #269                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     623: getstatic     #281                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     626: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     629: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     632: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     635: pop
+     636: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     639: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     642: dup
+     643: ldc_w         #283                // String hatchetDiamond
+     646: ldc           #162                // String
+     648: getstatic     #269                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.AXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     651: getstatic     #285                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     654: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     657: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     660: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     663: pop
+     664: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     667: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     670: dup
+     671: ldc_w         #287                // String ingotGold
+     674: ldc           #162                // String
+     676: getstatic     #290                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.GOLD_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     679: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     682: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     685: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     688: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     691: pop
+     692: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     695: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     698: dup
+     699: ldc_w         #292                // String ingotIron
+     702: ldc           #162                // String
+     704: getstatic     #295                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.IRON_INGOT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     707: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     710: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     713: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     716: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     719: pop
+     720: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     723: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     726: dup
+     727: ldc_w         #297                // String ladder
+     730: ldc           #162                // String
+     732: getstatic     #300                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_LADDER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     735: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     738: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     741: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     744: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     747: pop
+     748: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     751: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     754: dup
+     755: ldc_w         #302                // String leggingsChain
+     758: ldc           #162                // String
+     760: getstatic     #305                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     763: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     766: getstatic     #187                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.CHAIN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     769: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     772: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     775: pop
+     776: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     779: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     782: dup
+     783: ldc_w         #307                // String leggingsCloth
+     786: ldc           #162                // String
+     788: getstatic     #305                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     791: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     794: getstatic     #182                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.LEATHER:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     797: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     800: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     803: pop
+     804: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     807: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     810: dup
+     811: ldc_w         #309                // String leggingsDiamond
+     814: ldc           #162                // String
+     816: getstatic     #305                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     819: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     822: getstatic     #197                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     825: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     828: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     831: pop
+     832: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     835: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     838: dup
+     839: ldc_w         #311                // String leggingsIron
+     842: ldc           #162                // String
+     844: getstatic     #305                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.ARMOUR_LEGGINGS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     847: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     850: getstatic     #192                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     853: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     856: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     859: pop
+     860: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     863: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     866: dup
+     867: ldc_w         #313                // String obsidian
+     870: ldc           #162                // String
+     872: getstatic     #316                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_OBSIDIAN:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     875: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     878: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     881: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     884: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     887: pop
+     888: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     891: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     894: dup
+     895: ldc_w         #318                // String pickaxeWood
+     898: ldc           #162                // String
+     900: getstatic     #321                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     903: getstatic     #272                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     906: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     909: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     912: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     915: pop
+     916: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     919: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     922: dup
+     923: ldc_w         #323                // String pickaxeStone
+     926: ldc           #162                // String
+     928: getstatic     #321                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     931: getstatic     #277                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.STONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     934: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     937: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     940: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     943: pop
+     944: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     947: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     950: dup
+     951: ldc_w         #325                // String pickaxeIron
+     954: ldc           #162                // String
+     956: getstatic     #321                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     959: getstatic     #281                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     962: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     965: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     968: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     971: pop
+     972: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+     975: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+     978: dup
+     979: ldc_w         #327                // String pickaxeDiamond
+     982: ldc           #162                // String
+     984: getstatic     #321                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.PICKAXE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+     987: getstatic     #285                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+     990: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+     993: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+     996: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+     999: pop
+    1000: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1003: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1006: dup
+    1007: ldc_w         #329                // String potion
+    1010: ldc_w         #331                // String ?f????? ????
+    1013: getstatic     #334                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_STRENGTH:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1016: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1019: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1022: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1025: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1028: pop
+    1029: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1032: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1035: dup
+    1036: ldc_w         #329                // String potion
+    1039: ldc_w         #336                // String ?f????? ??????????
+    1042: getstatic     #339                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_JUMP:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1045: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1048: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1051: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1054: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1057: pop
+    1058: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1061: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1064: dup
+    1065: ldc_w         #329                // String potion
+    1068: ldc           #162                // String
+    1070: getstatic     #143                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_SPEED:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1073: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1076: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1079: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1082: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1085: pop
+    1086: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1089: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1092: dup
+    1093: ldc_w         #329                // String potion
+    1096: ldc           #162                // String
+    1098: getstatic     #136                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_REGENERATION:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1101: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1104: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1107: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1110: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1113: pop
+    1114: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1117: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1120: dup
+    1121: ldc_w         #329                // String potion
+    1124: ldc           #162                // String
+    1126: getstatic     #150                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.POTION_HEAL:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1129: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1132: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1135: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1138: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1141: pop
+    1142: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1145: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1148: dup
+    1149: ldc_w         #341                // String shears
+    1152: ldc           #162                // String
+    1154: getstatic     #344                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SHEARS:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1157: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1160: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1163: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1166: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1169: pop
+    1170: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1173: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1176: dup
+    1177: ldc_w         #346                // String sponge
+    1180: ldc           #162                // String
+    1182: getstatic     #349                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SPONGE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1185: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1188: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1191: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1194: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1197: pop
+    1198: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1201: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1204: dup
+    1205: ldc_w         #351                // String stick
+    1208: ldc           #162                // String
+    1210: getstatic     #354                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.STICK:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1213: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1216: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1219: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1222: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1225: pop
+    1226: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1229: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1232: dup
+    1233: ldc_w         #356                // String swordWood
+    1236: ldc           #162                // String
+    1238: getstatic     #359                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1241: getstatic     #272                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1244: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1247: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1250: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1253: pop
+    1254: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1257: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1260: dup
+    1261: ldc_w         #361                // String swordStone
+    1264: ldc           #162                // String
+    1266: getstatic     #359                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1269: getstatic     #277                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.STONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1272: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1275: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1278: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1281: pop
+    1282: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1285: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1288: dup
+    1289: ldc_w         #363                // String swordIron
+    1292: ldc           #162                // String
+    1294: getstatic     #359                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1297: getstatic     #281                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.IRON:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1300: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1303: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1306: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1309: pop
+    1310: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1313: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1316: dup
+    1317: ldc_w         #365                // String swordDiamond
+    1320: ldc           #162                // String
+    1322: getstatic     #359                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.SWORD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1325: getstatic     #285                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.DIAMOND:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1328: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1331: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1334: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1337: pop
+    1338: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1341: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1344: dup
+    1345: ldc_w         #367                // String tnt
+    1348: ldc           #162                // String
+    1350: getstatic     #370                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.TNT:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1353: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1356: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1359: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1362: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1365: pop
+    1366: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1369: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1372: dup
+    1373: ldc_w         #372                // String whiteStone
+    1376: ldc           #162                // String
+    1378: getstatic     #375                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_ENDSTONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1381: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1384: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1387: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1390: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1393: pop
+    1394: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1397: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1400: dup
+    1401: ldc_w         #377                // String wood
+    1404: ldc           #162                // String
+    1406: getstatic     #380                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.BLOCK_WOOD:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1409: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1412: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1415: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1418: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1421: pop
+    1422: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1425: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1428: dup
+    1429: ldc           #223                // String compass
+    1431: ldc_w         #382                // String ?????????? ?? ????????
+    1434: getstatic     #385                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.IGNORE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1437: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1440: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1443: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1446: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1449: pop
+    1450: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1453: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1456: dup
+    1457: ldc           #246                // String enderPearl
+    1459: ldc_w         #387                // String ?????? ????? ????
+    1462: getstatic     #385                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.IGNORE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1465: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1468: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1471: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1474: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1477: pop
+    1478: getstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+    1481: new           #58                 // class com/dimchig/bedwarsbro/stuff/BWItem
+    1484: dup
+    1485: ldc_w         #389                // String bed
+    1488: ldc_w         #391                // String ????? ? ?????
+    1491: getstatic     #385                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType.IGNORE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;
+    1494: getstatic     #124                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;
+    1497: getstatic     #127                // Field com/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel.NONE:Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;
+    1500: invokespecial #130                // Method com/dimchig/bedwarsbro/stuff/BWItem."<init>":(Ljava/lang/String;Ljava/lang/String;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemType;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemToolLevel;Lcom/dimchig/bedwarsbro/stuff/BWItemsHandler$BWItemArmourLevel;)V
+    1503: invokevirtual #169                // Method java/util/ArrayList.add:(Ljava/lang/Object;)Z
+    1506: pop
+    1507: return
+
+  static {};
+    Code:
+       0: new           #35                 // class java/util/ArrayList
+       3: dup
+       4: invokespecial #158                // Method java/util/ArrayList."<init>":()V
+       7: putstatic     #33                 // Field bwitems:Ljava/util/ArrayList;
+      10: return
+}
